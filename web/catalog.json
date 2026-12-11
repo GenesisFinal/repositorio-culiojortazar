@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:16:06Z",
+  "updated_at": "2026-12-11T23:18:07Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -21,10 +21,10 @@
     3
   ],
   "stats": {
-    "total_posts": 336,
+    "total_posts": 334,
     "total_efemerides": 254,
-    "total_series": 7,
-    "total_articulos_series": 81
+    "total_series": 6,
+    "total_articulos_series": 79
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -754,7 +754,7 @@
       "month_name": "Octubre",
       "day": 7,
       "title": "Efemérides del 7 de octubre",
-      "subtitle": "El saber no ocupa lugar. ",
+      "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-7-de-octubre",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!wQVP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4c0ba2b-471d-46d7-b29a-d91eecfa7913_1376x768.jpeg",
       "post_date": "2026-10-07"
@@ -1205,7 +1205,7 @@
       "month_name": "Agosto",
       "day": 27,
       "title": "Efemérides del 27 de agosto",
-      "subtitle": "El saber no ocupa lugar. ",
+      "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-27-de-agosto",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!t7gl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14314808-1776-493d-9912-c2b3e17e26b9_1376x768.jpeg",
       "post_date": "2026-08-27"
@@ -1293,7 +1293,7 @@
       "month_name": "Agosto",
       "day": 19,
       "title": "Efemérides del 19 de agosto",
-      "subtitle": "El saber no ocupa lugar. ",
+      "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-19-de-agosto",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!jYmW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F75f9a3b6-3b20-4cd4-a3fd-a2db9f9582d1_1376x768.jpeg",
       "post_date": "2026-08-19"
@@ -1348,7 +1348,7 @@
       "month_name": "Agosto",
       "day": 14,
       "title": "Efemérides del 14 de agosto",
-      "subtitle": "El saber no ocupa lugar. ",
+      "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-14-de-agosto",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!pkn6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25a0a6db-a75a-48c9-bd45-ed539c831b2d_1376x768.jpeg",
       "post_date": "2026-08-14"
@@ -1405,7 +1405,7 @@
       "title": "Efemérides del 9 de agosto",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-9-de-agosto",
-      "cover_image": null,
+      "cover_image": "",
       "post_date": "2026-08-09"
     },
     "08-08": {
@@ -1480,7 +1480,7 @@
       "month_name": "Julio",
       "day": 2,
       "title": "Efemérides del 2 de julio",
-      "subtitle": "El saber no ocupa lugar. ",
+      "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-2-de-agosto",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!20Ff!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fab88c555-1146-4553-9ef7-4b3363b59d8c_2816x1536.jpeg",
       "post_date": "2026-08-02"
@@ -1502,7 +1502,7 @@
       "month_name": "Julio",
       "day": 31,
       "title": "Efemérides del 31 de julio",
-      "subtitle": "El saber no ocupa lugar. ",
+      "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-31-de-julio",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!0Bnb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F81723742-6786-4c80-94cb-7776e7da9772_2816x1536.png",
       "post_date": "2026-07-31"
@@ -1612,7 +1612,7 @@
       "month_name": "Julio",
       "day": 21,
       "title": "Efemérides del 21 de julio",
-      "subtitle": "El saber no ocupa lugar. ",
+      "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-21-de-julio",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!2ihA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33a41e3d-58dc-484d-a6ff-40c91f6fea30_2816x1536.png",
       "post_date": "2026-07-21"
@@ -2777,7 +2777,7 @@
       "month": 4,
       "month_name": "Abril",
       "day": 5,
-      "title": "Efemérides del 5 de abril ",
+      "title": "Efemérides del 5 de abril",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-5-de-abril",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!yNRl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8cea2435-987d-45f8-a2e9-2b9b52a0ddf2_2048x2048.png",
@@ -2810,7 +2810,7 @@
       "month": 4,
       "month_name": "Abril",
       "day": 2,
-      "title": "Efemérides del 2 de Abril ",
+      "title": "Efemérides del 2 de Abril",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-2-de-abril",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!Ro5O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff344aebd-3776-4c66-8cd1-7dc102770f97_2816x1536.png",
@@ -3394,7 +3394,7 @@
       "articulos": [
         {
           "orden": 1,
-          "title": "SEGUNDA GUERRA MUNDIAL Y EL NAZISMO - PARTE 1: EL CALDO DE CULTIVO (1918–1933) ",
+          "title": "SEGUNDA GUERRA MUNDIAL Y EL NAZISMO - PARTE 1: EL CALDO DE CULTIVO (1918–1933)",
           "subtitle": "De Weimar al incendio del Reichstag",
           "url": "https://culiojortazar.substack.com/p/segunda-guerra-mundial-y-el-nazismo",
           "post_date": "2026-09-04",
@@ -3404,7 +3404,7 @@
         {
           "orden": 2,
           "title": "SEGUNDA GUERRA MUNDIAL Y EL NAZISMO - PARTE 2: EL NAZISMO COMO SISTEMA (1933–1939)",
-          "subtitle": "Totalitarismo, economía de rearme y terror estatal ",
+          "subtitle": "Totalitarismo, economía de rearme y terror estatal",
           "url": "https://culiojortazar.substack.com/p/el-nazismo-como-sistema",
           "post_date": "2026-09-05",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!-UFj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17e9e23a-b9f2-4b9e-9c81-b71d476341a5_720x402.jpeg",
@@ -3439,7 +3439,7 @@
         },
         {
           "orden": 6,
-          "title": "SEGUNDA GUERRA MUNDIAL Y EL NAZISMO - PARTE 6: EL PUNTO DE INFLEXIÓN Y LA BATALLA TOTAL (1942–1943) ",
+          "title": "SEGUNDA GUERRA MUNDIAL Y EL NAZISMO - PARTE 6: EL PUNTO DE INFLEXIÓN Y LA BATALLA TOTAL (1942–1943)",
           "subtitle": "De Stalingrado y El Alamein a la Conferencia de Wannsee, Kursk y Teherán",
           "url": "https://culiojortazar.substack.com/p/la-batalla-total",
           "post_date": "2026-09-09",
@@ -3499,7 +3499,7 @@
         {
           "orden": 1,
           "title": "René Gerónimo Favaloro (1923-2000): vida, obra e impacto en la ciencia, la medicina y la sociedad",
-          "subtitle": "El cirujano argentino que sistematizó el bypass coronario y transformó el tratamiento de la principal causa de muerte en el mundo. ",
+          "subtitle": "El cirujano argentino que sistematizó el bypass coronario y transformó el tratamiento de la principal causa de muerte en el mundo.",
           "url": "https://culiojortazar.substack.com/p/rene-geronimo-favaloro-1923-2000",
           "post_date": "2026-07-12",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
@@ -3525,8 +3525,8 @@
         },
         {
           "orden": 4,
-          "title": "La Odisea del Yelcho: El Milagro Antártico del Capitán Luis Pardo y Sir Ernest Shackleton ",
-          "subtitle": "Historia, Exploración y Leyenda ",
+          "title": "La Odisea del Yelcho: El Milagro Antártico del Capitán Luis Pardo y Sir Ernest Shackleton",
+          "subtitle": "Historia, Exploración y Leyenda",
           "url": "https://culiojortazar.substack.com/p/la-odisea-del-yelcho-el-milagro-antartico",
           "post_date": "2026-08-29",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!jB-5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a370701-d25a-4063-a88f-0f49a277121e_1376x768.jpeg",
@@ -3580,7 +3580,7 @@
         {
           "orden": 10,
           "title": "Ambulancias, billetes marcados y metralla: El asalto al Policlínico Bancario y el parto de la guerrilla urbana argentina",
-          "subtitle": "Crónicas de Historia, Violencia Política y Archivo Criminal ",
+          "subtitle": "Crónicas de Historia, Violencia Política y Archivo Criminal",
           "url": "https://culiojortazar.substack.com/p/ambulancias-billetes-marcados-y-metralla",
           "post_date": "2026-09-03",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!WBDM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc394e16-d30e-4df4-9c16-ce8189c6398a_1376x768.jpeg",
@@ -3621,38 +3621,6 @@
           "post_date": "2026-12-08",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!sYJ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11787d19-35b2-4935-bc07-7c3d5e061486_1344x756.png",
           "wordcount": 1715
-        }
-      ]
-    },
-    {
-      "id": "reportes-semanales",
-      "titulo": "Reportes Semanales de Seguros, Finanzas y Mercados",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "descripcion": "Compendios semanales de coyuntura con foco en la industria aseguradora, mercados de capitales, regulación y variables macroeconómicas.",
-      "por_que_es_interesante": "Ofrece una bitácora ordenada de los hechos relevantes del sector financiero y asegurador semana a semana.",
-      "miniatura": "https://substackcdn.com/image/fetch/$s_!MOxM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fc2d856-23e2-4155-b4dc-b2645c34def8_2816x1536.png",
-      "destacada": false,
-      "cantidad_articulos": 2,
-      "ultima_actualizacion": "2026-04-12",
-      "auto_detectada": false,
-      "articulos": [
-        {
-          "orden": 1,
-          "title": "Resumen Semanal de Noticias 03/04/2026",
-          "subtitle": "Seguros, Mercados, Finanzas, Educación e Inclusión Financiera",
-          "url": "https://culiojortazar.substack.com/p/resumen-semanal-de-noticias-03042026",
-          "post_date": "2026-04-03",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!MOxM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fc2d856-23e2-4155-b4dc-b2645c34def8_2816x1536.png",
-          "wordcount": 1998
-        },
-        {
-          "orden": 2,
-          "title": "Resumen Semanal de Noticias 10/04/2026",
-          "subtitle": "Seguros, Mercados, Finanzas, Educación e Inclusión Financiera",
-          "url": "https://culiojortazar.substack.com/p/resumen-semanal-de-noticias-10042026",
-          "post_date": "2026-04-12",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!zhQa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9f9fbf8-80e4-40f1-8f23-8fe3c529f9a9_2816x1536.png",
-          "wordcount": 1993
         }
       ]
     }

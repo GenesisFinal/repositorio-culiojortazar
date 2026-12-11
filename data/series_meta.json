@@ -207,20 +207,6 @@
           "rene-geronimo-favaloro-1923-2000"
         ]
       }
-    },
-    {
-      "id": "reportes-semanales",
-      "titulo": "Reportes Semanales de Seguros, Finanzas y Mercados",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "descripcion": "Compendios semanales de coyuntura con foco en la industria aseguradora, mercados de capitales, regulación y variables macroeconómicas.",
-      "por_que_es_interesante": "Ofrece una bitácora ordenada de los hechos relevantes del sector financiero y asegurador semana a semana.",
-      "destacada": false,
-      "orden_articulos": "asc",
-      "match": {
-        "slug_prefixes": ["resumen-semanal-de-noticias", "reporte-semanal-de-noticias"],
-        "title_prefixes": ["resumen semanal de noticias", "reporte semanal de noticias"],
-        "slugs": []
-      }
     }
   ]
 }

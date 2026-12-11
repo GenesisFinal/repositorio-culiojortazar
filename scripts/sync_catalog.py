@@ -336,8 +336,8 @@ def build_catalog(posts: list, meta: dict) -> dict:
             }
         )
 
-    # Ordenar series: series principales por fecha más reciente; unitarios y reportes al final en orden curado
-    tail_order = {"cronicas-especiales-unitarias": 0, "reportes-semanales": 1}
+    # Ordenar series: series principales por fecha más reciente; unitarios al final
+    tail_order = {"cronicas-especiales-unitarias": 0}
     main_series = sorted(
         [s for s in series_out if s["id"] not in tail_order],
         key=lambda s: s["ultima_actualizacion"],
