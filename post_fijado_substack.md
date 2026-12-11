@@ -20,11 +20,11 @@ Para que puedas elegir cualquier día del calendario o filtrar por serie temáti
 ## Series principales ya disponibles
 
 - **Domar el azar: Historia del seguro y la probabilidad** *(Finanzas, Riesgo y Probabilidad - 7 entregas)*
-- **Grandes Tragedias Aéreas** *(Ingeniería Forense y Catástrofes - 18 entregas)*
+- **Grandes Tragedias Aéreas** *(Ingeniería Forense y Catástrofes - 17 entregas)*
 - **2008 - La Crisis de la Subprime** *(Finanzas, Riesgo y Probabilidad - 17 entregas)*
 - **11-S: El evento que cambió al mundo moderno** *(Geopolítica e Historia Contemporánea - 14 entregas)*
 - **Segunda Guerra Mundial y el Nazismo** *(Geopolítica e Historia Contemporánea - 10 entregas)*
-- **Crónicas e Investigaciones Especiales** *(Especiales y Ciencia - 13 artículos unitarios)*
+- **Crónicas e Investigaciones Especiales** *(Especiales y Ciencia - 14 artículos unitarios)*
 
 ---
 

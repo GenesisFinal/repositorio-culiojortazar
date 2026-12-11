@@ -253,8 +253,11 @@ def build_catalog(posts: list, meta: dict) -> dict:
         if not items:
             continue
 
-        reverse = sdef.get("orden_articulos", "asc") == "desc"
-        items_sorted = sorted(items, key=lambda x: x.get("post_date", ""), reverse=reverse)
+        # Orden cronológico estricto de publicación: el primero publicado va primero
+        items_sorted = sorted(
+            items,
+            key=lambda x: (x.get("post_date") or "", int(x.get("id") or 0)),
+        )
 
         # Elegir miniatura: la definida en meta, o la primera portada disponible de la serie
         cover = sdef.get("miniatura") or ""
@@ -298,7 +301,10 @@ def build_catalog(posts: list, meta: dict) -> dict:
 
     # Agregar series auto-detectadas nuevas (aún no curadas en series_meta.json)
     for pref, grp in auto_groups.items():
-        grp_sorted = sorted(grp, key=lambda x: x.get("post_date", ""))
+        grp_sorted = sorted(
+            grp,
+            key=lambda x: (x.get("post_date") or "", int(x.get("id") or 0)),
+        )
         cover = next((it["cover_image"] for it in grp_sorted if it.get("cover_image")), "")
         first_sub = grp_sorted[0].get("subtitle") or grp_sorted[0].get("description") or ""
         latest_date = max((it.get("post_date", "")[:10] for it in grp_sorted), default="")

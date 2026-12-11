@@ -31,7 +31,7 @@
       "match": {
         "slug_prefixes": ["grandes-tragedias-aereas", "copy-grandes-tragedias-aereas"],
         "title_prefixes": ["grandes tragedias aéreas", "grandes tragedias aereas"],
-        "slugs": ["anatomia-de-una-tragedia-anunciada"]
+        "slugs": []
       }
     },
     {
@@ -186,7 +186,7 @@
       "descripcion": "Artículos unitarios de largo aliento sobre hitos de la ciencia, la matemática, la medicina, rescates extremos, historia argentina y conflictos contemporáneos.",
       "por_que_es_interesante": "Ideales para entrar al Substack en una sola lectura: desde el Último Teorema de Fermat y el calendario gregoriano hasta Favaloro, el Apolo 11, Shackleton y el RMS Titanic.",
       "destacada": false,
-      "orden_articulos": "desc",
+      "orden_articulos": "asc",
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
@@ -198,6 +198,7 @@
           "ambulancias-billetes-marcados-y-metralla",
           "siete-metros-de-roca-y-un-trozo-de",
           "naufragio-rescate-y-la-odisea-secreta",
+          "anatomia-de-una-tragedia-anunciada",
           "fuego-sobre-la-bahia-el-dia-que-el",
           "la-paradoja-de-norrmalmstorg-el-nacimiento",
           "la-odisea-del-yelcho-el-milagro-antartico",
@@ -214,7 +215,7 @@
       "descripcion": "Compendios semanales de coyuntura con foco en la industria aseguradora, mercados de capitales, regulación y variables macroeconómicas.",
       "por_que_es_interesante": "Ofrece una bitácora ordenada de los hechos relevantes del sector financiero y asegurador semana a semana.",
       "destacada": false,
-      "orden_articulos": "desc",
+      "orden_articulos": "asc",
       "match": {
         "slug_prefixes": ["resumen-semanal-de-noticias", "reporte-semanal-de-noticias"],
         "title_prefixes": ["resumen semanal de noticias", "reporte semanal de noticias"],

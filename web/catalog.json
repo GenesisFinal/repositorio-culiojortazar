@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:13:47Z",
+  "updated_at": "2026-12-11T23:16:06Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -2912,23 +2912,14 @@
       "eje_tematico": "Ingeniería Forense y Catástrofes",
       "descripcion": "Investigación forense de los accidentes más determinantes de la aviación comercial —de Tenerife 1977, Japan Airlines 123 y Air France 447 hasta el 737 MAX, LAPA 3142 y Austral 2553— y las fallas sistémicas que los provocaron.",
       "por_que_es_interesante": "Explica cómo cada tragedia rediseñó la ingeniería, la psicología de cabina y las normas internacionales que convirtieron a la aviación en el medio de transporte más seguro de la historia.",
-      "miniatura": "https://substackcdn.com/image/fetch/$s_!d1vR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6011cc1b-31d3-48d2-aeb8-1b9f0bb46ffa_1376x768.jpeg",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!31sD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31340278-cdd1-4eea-96cb-a2360285d6aa_1376x768.jpeg",
       "destacada": true,
-      "cantidad_articulos": 18,
+      "cantidad_articulos": 17,
       "ultima_actualizacion": "2026-11-17",
       "auto_detectada": false,
       "articulos": [
         {
           "orden": 1,
-          "title": "Anatomía de una tragedia anunciada: La historia del vuelo 3142 de LAPA",
-          "subtitle": "Investigación Periodística, Aviación y Justicia",
-          "url": "https://culiojortazar.substack.com/p/anatomia-de-una-tragedia-anunciada",
-          "post_date": "2026-08-31",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!d1vR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6011cc1b-31d3-48d2-aeb8-1b9f0bb46ffa_1376x768.jpeg",
-          "wordcount": 1462
-        },
-        {
-          "orden": 2,
           "title": "Grandes Tragedias Aéreas - Las Fuentes: La Ciencia Forense que Rediseñó el Cielo",
           "subtitle": "Radiografía metodológica de la investigación aeronáutica: del magnetófono de alambre a la autopsia del titanio y el modelo del queso suizo",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-las-fuentes",
@@ -2937,7 +2928,7 @@
           "wordcount": 2356
         },
         {
-          "orden": 3,
+          "orden": 2,
           "title": "Grandes Tragedias Aéreas - Tenerife 1977: Choque de Titanes en la Niebla de Los Rodeos",
           "subtitle": "La mayor catástrofe de la historia de la aviación: radiofrecuencias bloqueadas, prisa letal y el nacimiento del Crew Resource Management (CRM)",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-tenerife",
@@ -2946,7 +2937,7 @@
           "wordcount": 2746
         },
         {
-          "orden": 4,
+          "orden": 3,
           "title": "Grandes Tragedias Aéreas - Turkish Airlines 981: El Defecto Oculto del DC-10 y la Tragedia de Ermenonville",
           "subtitle": "La descompresión explosiva que sentenció a 346 personas: el pestillo defectuoso, el 'pacto de caballeros' de la FAA y el memorando que predijo la catástrofe",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-turkish",
@@ -2955,7 +2946,7 @@
           "wordcount": 2532
         },
         {
-          "orden": 5,
+          "orden": 4,
           "title": "Grandes Tragedias Aéreas - Japan Airlines 123: La Agonía del Monte Osutaka y el Remache de Boeing",
           "subtitle": "El peor accidente de un solo avión de la historia: 32 minutos de lucha sin timón ni hidráulicos, cartas de despedida en servilletas y el error de taller que condenó a 520 vidas",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-japan-airlines",
@@ -2964,7 +2955,7 @@
           "wordcount": 2361
         },
         {
-          "orden": 6,
+          "orden": 5,
           "title": "Grandes Tragedias Aéreas - Charkhi Dadri 1996: Colisión en la Noche de Delhi y el Mandato Global del TCAS",
           "subtitle": "La peor colisión aérea de la historia: 349 vidas perdidas a 14.000 pies, la barrera del idioma en un espacio aéreo saturado y el nacimiento del radar anticolisión obligatorio",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-charkhi",
@@ -2973,7 +2964,7 @@
           "wordcount": 2186
         },
         {
-          "orden": 7,
+          "orden": 6,
           "title": "Grandes Tragedias Aéreas - Air France 447: La Caída en el Atlántico y la Trampa de la Automatización",
           "subtitle": "Río-París en la oscuridad del océano: tres minutos y medio de caída libre a 35.000 pies, tubos Pitot congelados y el enigma resuelto a cuatro mil metros de profundidad",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-air-france",
@@ -2982,7 +2973,7 @@
           "wordcount": 2131
         },
         {
-          "orden": 8,
+          "orden": 7,
           "title": "Grandes Tragedias Aéreas - Überlingen 2002: Cuando el Humano y la Máquina se Contradicen",
           "subtitle": "La colisión sobre el lago Constanza: el conflicto irresoluble entre el TCAS y el controlador aéreo, la muerte de 45 niños rusos y la trágica vendetta de Vitaly Kaloyev",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-uberlingen",
@@ -2991,7 +2982,7 @@
           "wordcount": 2081
         },
         {
-          "orden": 9,
+          "orden": 8,
           "title": "Grandes Tragedias Aéreas - ValuJet 592: Fuego en los Everglades y la Trampa del Bajo Coste",
           "subtitle": "El infierno a bordo de un DC-9: generadores de oxígeno sin capuchón, subcontratación precaria y el nacimiento de los detectores de humo obligatorios en bodegas",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-valujet",
@@ -3000,7 +2991,7 @@
           "wordcount": 1995
         },
         {
-          "orden": 10,
+          "orden": 9,
           "title": "Grandes Tragedias Aéreas - Delta 191: El Asesino Invisible de Dallas y el Triunfo del Radar Doppler",
           "subtitle": "La trampa atmosférica que desafió a la física aérea: cizalladura extrema a 800 pies, la intuición visionaria de Ted Fujita y los sensores que erradicaron las microrráfagas",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-delta-191",
@@ -3009,7 +3000,7 @@
           "wordcount": 1855
         },
         {
-          "orden": 11,
+          "orden": 10,
           "title": "Grandes Tragedias Aéreas - Fuerza Aérea Uruguaya 571: El Error de Estima en el Techo de América y la Odisea de los Andes",
           "subtitle": "Vuelo controlado contra el terreno: la falacia de la navegación por tiempo en montaña, el tobogán de 725 metros y la revolución del sistema de alerta de proximidad al suelo (GPWS/TAWS)",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-fuerza-aerea",
@@ -3018,7 +3009,7 @@
           "wordcount": 3154
         },
         {
-          "orden": 12,
+          "orden": 11,
           "title": "Grandes Tragedias Aéreas - TWA 800: El Enigma Eléctrico de Long Island y la Reconstrucción 3D que Rediseñó los Depósitos de Combustible",
           "subtitle": "La explosión del depósito central a 13.700 pies: la histeria del misil frente a la verdad metalúrgica, el rompecabezas de Calverton y la llegada obligatoria del nitrógeno inerte",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-twa-800",
@@ -3027,7 +3018,7 @@
           "wordcount": 2422
         },
         {
-          "orden": 13,
+          "orden": 12,
           "title": "Grandes Tragedias Aéreas - Malaysia Airlines 370: El Misterio del Océano Índico y las Matemáticas del Retraso Doppler",
           "subtitle": "Desaparición en el silencio de radar, la danza secreta de los siete arcos de Inmarsat y la tecnología satelital ADS-B en tiempo real que promete no volver a perder jamás un avión sobre el planeta",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-malaysia",
@@ -3036,7 +3027,7 @@
           "wordcount": 2086
         },
         {
-          "orden": 14,
+          "orden": 13,
           "title": "Grandes Tragedias Aéreas - Boeing 737 MAX: La Batalla del Algoritmo Oculto y la Delegación del Control",
           "subtitle": "Lion Air 610 y Ethiopian Airlines 302: el sensor AOA averiado, el software MCAS que empujó el morro hacia el abismo, la carrera corporativa frente a Airbus y la mayor crisis de supervisión de la FAA",
           "url": "https://culiojortazar.substack.com/p/copy-grandes-tragedias-aereas-boeing",
@@ -3045,7 +3036,7 @@
           "wordcount": 2289
         },
         {
-          "orden": 15,
+          "orden": 14,
           "title": "Grandes Tragedias Aéreas - Epílogo y Síntesis: La Ciencia Forense que Construyó la Era más Segura de la Humanidad",
           "subtitle": "De la catástrofe al milagro estadístico: cómo la investigación no punitiva, el Anexo 13 y el aprendizaje sistémico forjaron el cielo moderno, y los enigmas de la Inteligencia Artificial",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-epilogo",
@@ -3054,7 +3045,7 @@
           "wordcount": 1276
         },
         {
-          "orden": 16,
+          "orden": 15,
           "title": "Grandes Tragedias Aéreas - Bonus Track 1 - LAPA 3142: La Alarma Ignorada en el Río de la Plata y la Descomposición Institucional",
           "subtitle": "La carrera hacia la nada en Aeroparque: 52 segundos de bocina desestimada, la normalización de la desviación y el juicio histórico a la cultura corporativa",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-bonus-track1",
@@ -3063,7 +3054,7 @@
           "wordcount": 1918
         },
         {
-          "orden": 17,
+          "orden": 16,
           "title": "Grandes Tragedias Aéreas - Bonus Track 2 - Austral 2553: La Falsa Velocidad en Fray Bentos y la Caída Supersónica",
           "subtitle": "La trampa de los tubos Pitot congelados a 35.000 pies: el engaño instrumental que provocó el picado a ciegas, la ruptura alar por slats a 800 km/h y el precedente olvidado de Air France 447",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-bonus-track2",
@@ -3072,7 +3063,7 @@
           "wordcount": 1814
         },
         {
-          "orden": 18,
+          "orden": 17,
           "title": "Grandes Tragedias Aéreas - Bonus Track 3 - Pan Am 103: Lockerbie y el Triunfo de la Arqueología Forense contra el Terrorismo",
           "subtitle": "La descompresión explosiva a 31.000 pies: 340 gramos de Semtex en un radiocasete, los 2.180 km² peinados en Escocia y el nacimiento del cotejo positivo de equipajes",
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-bonus-track3",
@@ -3499,113 +3490,23 @@
       "eje_tematico": "Especiales y Ciencia",
       "descripcion": "Artículos unitarios de largo aliento sobre hitos de la ciencia, la matemática, la medicina, rescates extremos, historia argentina y conflictos contemporáneos.",
       "por_que_es_interesante": "Ideales para entrar al Substack en una sola lectura: desde el Último Teorema de Fermat y el calendario gregoriano hasta Favaloro, el Apolo 11, Shackleton y el RMS Titanic.",
-      "miniatura": "https://substackcdn.com/image/fetch/$s_!sYJ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11787d19-35b2-4935-bc07-7c3d5e061486_1344x756.png",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
       "destacada": false,
-      "cantidad_articulos": 13,
+      "cantidad_articulos": 14,
       "ultima_actualizacion": "2026-12-08",
       "auto_detectada": false,
       "articulos": [
         {
           "orden": 1,
-          "title": "Chamatkarharuko ratna - Gema de los milagros",
-          "subtitle": "Una historia real o ficticia. ¿Importa?",
-          "url": "https://culiojortazar.substack.com/p/chamatkarharuko-ratna-gema-de-los",
-          "post_date": "2026-12-08",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!sYJ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11787d19-35b2-4935-bc07-7c3d5e061486_1344x756.png",
-          "wordcount": 1715
+          "title": "René Gerónimo Favaloro (1923-2000): vida, obra e impacto en la ciencia, la medicina y la sociedad",
+          "subtitle": "El cirujano argentino que sistematizó el bypass coronario y transformó el tratamiento de la principal causa de muerte en el mundo. ",
+          "url": "https://culiojortazar.substack.com/p/rene-geronimo-favaloro-1923-2000",
+          "post_date": "2026-07-12",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
+          "wordcount": 3337
         },
         {
           "orden": 2,
-          "title": "La trampa de los siglos redondos: ¿por qué 1900 no tuvo 29 de febrero y 2000 sí?",
-          "subtitle": "La regla escolar del año bisiesto esconde dos filtros aritméticos, una reforma papal de 1582 y un error deliberado que todavía vive adentro de Microsoft Excel.",
-          "url": "https://culiojortazar.substack.com/p/la-trampa-de-los-siglos-redondos",
-          "post_date": "2026-11-27",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!nMMm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e1d04a5-e909-4e65-baa7-48494d3ced01_1024x572.png",
-          "wordcount": 930
-        },
-        {
-          "orden": 3,
-          "title": "El margen más caro de la historia: 358 años de cacería y siete años en un ático",
-          "subtitle": "Un juez francés dejó una nota de 40 palabras sin resolver en 1637. Tres siglos y medio después, un matemático inglés fingió durante siete años que trabajaba en otra cosa para cerrarla en secreto.",
-          "url": "https://culiojortazar.substack.com/p/el-margen-mas-caro-de-la-historia",
-          "post_date": "2026-11-27",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!uW9R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F281a439f-48a9-4fae-9eec-88e9b3547ace_1024x572.png",
-          "wordcount": 2351
-        },
-        {
-          "orden": 4,
-          "title": "El Señor de los Anillos: Guía geopolítica y narrativa para quienes nunca leerán los libros",
-          "subtitle": "Un análisis estructural sobre la corrupción del poder absoluto, la asimetría militar y el destino final de sus protagonistas según la obra de J. R. R. Tolkien.",
-          "url": "https://culiojortazar.substack.com/p/el-senor-de-los-anillos-guia-geopolitica",
-          "post_date": "2026-11-22",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!6ITi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55ce07bc-768b-4cbe-b156-1756759cbfe6_1376x768.png",
-          "wordcount": 7761
-        },
-        {
-          "orden": 5,
-          "title": "Ambulancias, billetes marcados y metralla: El asalto al Policlínico Bancario y el parto de la guerrilla urbana argentina",
-          "subtitle": "Crónicas de Historia, Violencia Política y Archivo Criminal ",
-          "url": "https://culiojortazar.substack.com/p/ambulancias-billetes-marcados-y-metralla",
-          "post_date": "2026-09-03",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!WBDM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc394e16-d30e-4df4-9c16-ce8189c6398a_1376x768.jpeg",
-          "wordcount": 1283
-        },
-        {
-          "orden": 6,
-          "title": "La epopeya de los 33 mineros de San José",
-          "subtitle": "Investigación, Geología y la Condición Humana",
-          "url": "https://culiojortazar.substack.com/p/siete-metros-de-roca-y-un-trozo-de",
-          "post_date": "2026-09-02",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!MkDv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a0e84cc-da3e-4e35-ad32-827a1d300f52_1376x768.jpeg",
-          "wordcount": 1239
-        },
-        {
-          "orden": 7,
-          "title": "Naufragio, rescate y la odisea secreta tras el hallazgo del RMS Titanic",
-          "subtitle": "Investigación Periodística, Oceanografía e Historia Naval",
-          "url": "https://culiojortazar.substack.com/p/naufragio-rescate-y-la-odisea-secreta",
-          "post_date": "2026-09-01",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!SpKL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F127fb291-0873-45ff-85e5-a25580efe543_1376x768.jpeg",
-          "wordcount": 1393
-        },
-        {
-          "orden": 8,
-          "title": "Fuego sobre la bahía: El día que el IRA ejecutó a la Corona británica y el abismo de «The Troubles»",
-          "subtitle": "Crónicas de Historia, Geopolítica y Conflicto",
-          "url": "https://culiojortazar.substack.com/p/fuego-sobre-la-bahia-el-dia-que-el",
-          "post_date": "2026-08-30",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!vLku!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc41102e0-bcca-471d-8c48-e70cf596bb95_1376x768.jpeg",
-          "wordcount": 1622
-        },
-        {
-          "orden": 9,
-          "title": "La Paradoja de Norrmalmstorg: El Nacimiento del Síndrome de Estocolmo",
-          "subtitle": "Crónicas de Criminología y la Mente Humana",
-          "url": "https://culiojortazar.substack.com/p/la-paradoja-de-norrmalmstorg-el-nacimiento",
-          "post_date": "2026-08-29",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!IQ5x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e4e9119-5852-496f-937c-ff05d367c06e_1376x768.jpeg",
-          "wordcount": 897
-        },
-        {
-          "orden": 10,
-          "title": "La Odisea del Yelcho: El Milagro Antártico del Capitán Luis Pardo y Sir Ernest Shackleton ",
-          "subtitle": "Historia, Exploración y Leyenda ",
-          "url": "https://culiojortazar.substack.com/p/la-odisea-del-yelcho-el-milagro-antartico",
-          "post_date": "2026-08-29",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!jB-5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a370701-d25a-4063-a88f-0f49a277121e_1376x768.jpeg",
-          "wordcount": 1277
-        },
-        {
-          "orden": 11,
-          "title": "Eva Perón: los hechos, el mito y la disputa que no cesa",
-          "subtitle": "¿La primera gran grieta Argentina luego de Unitarios y Federales?",
-          "url": "https://culiojortazar.substack.com/p/eva-peron-los-hechos-el-mito-y-la",
-          "post_date": "2026-07-26",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!YxrS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13107e5e-7b36-48cf-9b72-07c8c5f378b5_1024x559.png",
-          "wordcount": 3684
-        },
-        {
-          "orden": 12,
           "title": "La llegada del hombre a la luna",
           "subtitle": "El día que la Tierra contuvo la respiración: Un análisis técnico, geopolítico y socioeconómico de la hazaña del Apolo 11",
           "url": "https://culiojortazar.substack.com/p/la-llegada-del-hombre-a-la-luna",
@@ -3614,13 +3515,112 @@
           "wordcount": 6142
         },
         {
+          "orden": 3,
+          "title": "Eva Perón: los hechos, el mito y la disputa que no cesa",
+          "subtitle": "¿La primera gran grieta Argentina luego de Unitarios y Federales?",
+          "url": "https://culiojortazar.substack.com/p/eva-peron-los-hechos-el-mito-y-la",
+          "post_date": "2026-07-26",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!YxrS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13107e5e-7b36-48cf-9b72-07c8c5f378b5_1024x559.png",
+          "wordcount": 3684
+        },
+        {
+          "orden": 4,
+          "title": "La Odisea del Yelcho: El Milagro Antártico del Capitán Luis Pardo y Sir Ernest Shackleton ",
+          "subtitle": "Historia, Exploración y Leyenda ",
+          "url": "https://culiojortazar.substack.com/p/la-odisea-del-yelcho-el-milagro-antartico",
+          "post_date": "2026-08-29",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!jB-5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a370701-d25a-4063-a88f-0f49a277121e_1376x768.jpeg",
+          "wordcount": 1277
+        },
+        {
+          "orden": 5,
+          "title": "La Paradoja de Norrmalmstorg: El Nacimiento del Síndrome de Estocolmo",
+          "subtitle": "Crónicas de Criminología y la Mente Humana",
+          "url": "https://culiojortazar.substack.com/p/la-paradoja-de-norrmalmstorg-el-nacimiento",
+          "post_date": "2026-08-29",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!IQ5x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e4e9119-5852-496f-937c-ff05d367c06e_1376x768.jpeg",
+          "wordcount": 897
+        },
+        {
+          "orden": 6,
+          "title": "Fuego sobre la bahía: El día que el IRA ejecutó a la Corona británica y el abismo de «The Troubles»",
+          "subtitle": "Crónicas de Historia, Geopolítica y Conflicto",
+          "url": "https://culiojortazar.substack.com/p/fuego-sobre-la-bahia-el-dia-que-el",
+          "post_date": "2026-08-30",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!vLku!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc41102e0-bcca-471d-8c48-e70cf596bb95_1376x768.jpeg",
+          "wordcount": 1622
+        },
+        {
+          "orden": 7,
+          "title": "Anatomía de una tragedia anunciada: La historia del vuelo 3142 de LAPA",
+          "subtitle": "Investigación Periodística, Aviación y Justicia",
+          "url": "https://culiojortazar.substack.com/p/anatomia-de-una-tragedia-anunciada",
+          "post_date": "2026-08-31",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!d1vR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6011cc1b-31d3-48d2-aeb8-1b9f0bb46ffa_1376x768.jpeg",
+          "wordcount": 1462
+        },
+        {
+          "orden": 8,
+          "title": "Naufragio, rescate y la odisea secreta tras el hallazgo del RMS Titanic",
+          "subtitle": "Investigación Periodística, Oceanografía e Historia Naval",
+          "url": "https://culiojortazar.substack.com/p/naufragio-rescate-y-la-odisea-secreta",
+          "post_date": "2026-09-01",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!SpKL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F127fb291-0873-45ff-85e5-a25580efe543_1376x768.jpeg",
+          "wordcount": 1393
+        },
+        {
+          "orden": 9,
+          "title": "La epopeya de los 33 mineros de San José",
+          "subtitle": "Investigación, Geología y la Condición Humana",
+          "url": "https://culiojortazar.substack.com/p/siete-metros-de-roca-y-un-trozo-de",
+          "post_date": "2026-09-02",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!MkDv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a0e84cc-da3e-4e35-ad32-827a1d300f52_1376x768.jpeg",
+          "wordcount": 1239
+        },
+        {
+          "orden": 10,
+          "title": "Ambulancias, billetes marcados y metralla: El asalto al Policlínico Bancario y el parto de la guerrilla urbana argentina",
+          "subtitle": "Crónicas de Historia, Violencia Política y Archivo Criminal ",
+          "url": "https://culiojortazar.substack.com/p/ambulancias-billetes-marcados-y-metralla",
+          "post_date": "2026-09-03",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!WBDM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc394e16-d30e-4df4-9c16-ce8189c6398a_1376x768.jpeg",
+          "wordcount": 1283
+        },
+        {
+          "orden": 11,
+          "title": "El Señor de los Anillos: Guía geopolítica y narrativa para quienes nunca leerán los libros",
+          "subtitle": "Un análisis estructural sobre la corrupción del poder absoluto, la asimetría militar y el destino final de sus protagonistas según la obra de J. R. R. Tolkien.",
+          "url": "https://culiojortazar.substack.com/p/el-senor-de-los-anillos-guia-geopolitica",
+          "post_date": "2026-11-22",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!6ITi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F55ce07bc-768b-4cbe-b156-1756759cbfe6_1376x768.png",
+          "wordcount": 7761
+        },
+        {
+          "orden": 12,
+          "title": "El margen más caro de la historia: 358 años de cacería y siete años en un ático",
+          "subtitle": "Un juez francés dejó una nota de 40 palabras sin resolver en 1637. Tres siglos y medio después, un matemático inglés fingió durante siete años que trabajaba en otra cosa para cerrarla en secreto.",
+          "url": "https://culiojortazar.substack.com/p/el-margen-mas-caro-de-la-historia",
+          "post_date": "2026-11-27",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!uW9R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F281a439f-48a9-4fae-9eec-88e9b3547ace_1024x572.png",
+          "wordcount": 2351
+        },
+        {
           "orden": 13,
-          "title": "René Gerónimo Favaloro (1923-2000): vida, obra e impacto en la ciencia, la medicina y la sociedad",
-          "subtitle": "El cirujano argentino que sistematizó el bypass coronario y transformó el tratamiento de la principal causa de muerte en el mundo. ",
-          "url": "https://culiojortazar.substack.com/p/rene-geronimo-favaloro-1923-2000",
-          "post_date": "2026-07-12",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
-          "wordcount": 3337
+          "title": "La trampa de los siglos redondos: ¿por qué 1900 no tuvo 29 de febrero y 2000 sí?",
+          "subtitle": "La regla escolar del año bisiesto esconde dos filtros aritméticos, una reforma papal de 1582 y un error deliberado que todavía vive adentro de Microsoft Excel.",
+          "url": "https://culiojortazar.substack.com/p/la-trampa-de-los-siglos-redondos",
+          "post_date": "2026-11-27",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!nMMm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e1d04a5-e909-4e65-baa7-48494d3ced01_1024x572.png",
+          "wordcount": 930
+        },
+        {
+          "orden": 14,
+          "title": "Chamatkarharuko ratna - Gema de los milagros",
+          "subtitle": "Una historia real o ficticia. ¿Importa?",
+          "url": "https://culiojortazar.substack.com/p/chamatkarharuko-ratna-gema-de-los",
+          "post_date": "2026-12-08",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!sYJ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11787d19-35b2-4935-bc07-7c3d5e061486_1344x756.png",
+          "wordcount": 1715
         }
       ]
     },
@@ -3630,7 +3630,7 @@
       "eje_tematico": "Finanzas, Riesgo y Probabilidad",
       "descripcion": "Compendios semanales de coyuntura con foco en la industria aseguradora, mercados de capitales, regulación y variables macroeconómicas.",
       "por_que_es_interesante": "Ofrece una bitácora ordenada de los hechos relevantes del sector financiero y asegurador semana a semana.",
-      "miniatura": "https://substackcdn.com/image/fetch/$s_!zhQa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9f9fbf8-80e4-40f1-8f23-8fe3c529f9a9_2816x1536.png",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!MOxM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fc2d856-23e2-4155-b4dc-b2645c34def8_2816x1536.png",
       "destacada": false,
       "cantidad_articulos": 2,
       "ultima_actualizacion": "2026-04-12",
@@ -3638,21 +3638,21 @@
       "articulos": [
         {
           "orden": 1,
-          "title": "Resumen Semanal de Noticias 10/04/2026",
-          "subtitle": "Seguros, Mercados, Finanzas, Educación e Inclusión Financiera",
-          "url": "https://culiojortazar.substack.com/p/resumen-semanal-de-noticias-10042026",
-          "post_date": "2026-04-12",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!zhQa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9f9fbf8-80e4-40f1-8f23-8fe3c529f9a9_2816x1536.png",
-          "wordcount": 1993
-        },
-        {
-          "orden": 2,
           "title": "Resumen Semanal de Noticias 03/04/2026",
           "subtitle": "Seguros, Mercados, Finanzas, Educación e Inclusión Financiera",
           "url": "https://culiojortazar.substack.com/p/resumen-semanal-de-noticias-03042026",
           "post_date": "2026-04-03",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!MOxM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fc2d856-23e2-4155-b4dc-b2645c34def8_2816x1536.png",
           "wordcount": 1998
+        },
+        {
+          "orden": 2,
+          "title": "Resumen Semanal de Noticias 10/04/2026",
+          "subtitle": "Seguros, Mercados, Finanzas, Educación e Inclusión Financiera",
+          "url": "https://culiojortazar.substack.com/p/resumen-semanal-de-noticias-10042026",
+          "post_date": "2026-04-12",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!zhQa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9f9fbf8-80e4-40f1-8f23-8fe3c529f9a9_2816x1536.png",
+          "wordcount": 1993
         }
       ]
     }
