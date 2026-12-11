@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Repositorio · El Substack del Actuario (@culiojortazar)</title>
+  <meta name="description" content="Archivo interactivo de Efemérides (1 de abril al 31 de marzo) y Biblioteca de Series de El Substack del Actuario (@culiojortazar)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-kicker">REPOSITORIO INTERACTIVO</span>
+        <h1 class="brand-title">El Substack del Actuario</h1>
+        <p class="brand-sub">Por <strong>Culio Jortazar</strong> (<a href="https://culiojortazar.substack.com" target="_blank" rel="noopener">@culiojortazar</a>) · Sincronizado automáticamente con Substack</p>
+      </div>
+      <div class="header-actions">
+        <a class="btn btn-outline" href="https://culiojortazar.substack.com" target="_blank" rel="noopener">
+          Ir a Substack ↗
+        </a>
+      </div>
+    </div>
+
+    <div class="container stats-bar" id="statsBar" aria-label="Estadísticas del archivo">
+      <div class="stat-pill"><strong id="statEfem">—</strong> <span>Efemérides</span></div>
+      <div class="stat-pill"><strong id="statSeries">—</strong> <span>Series y colecciones</span></div>
+      <div class="stat-pill"><strong id="statArticles">—</strong> <span>Artículos temáticos</span></div>
+      <div class="stat-pill stat-updated">Actualizado: <span id="statUpdated">—</span></div>
+    </div>
+
+    <nav class="container main-tabs" role="tablist" aria-label="Secciones del repositorio">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-tab="efemerides" id="tabBtnEfem">
+        📅 Efemérides <span class="tab-badge">1 Abr → 31 Mar</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="series" id="tabBtnSeries">
+        📚 Series y Artículos <span class="tab-badge" id="badgeSeriesCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <!-- SECCIÓN 1: EFEMÉRIDES -->
+    <section id="panelEfemerides" class="tab-panel active" role="tabpanel" aria-labelledby="tabBtnEfem">
+      <div class="efem-hero">
+        <div class="efem-controls-card">
+          <div class="card-header-row">
+            <div>
+              <h2>Buscador de Efemérides</h2>
+              <p class="muted">Elegí cualquier fecha del año editorial (del 1 de abril al 31 de marzo) para ir directo a la entrega de ese día.</p>
+            </div>
+            <div class="cycle-progress" title="Avance del ciclo anual de efemérides">
+              <div class="cycle-progress-label">
+                <span>Ciclo anual</span>
+                <strong id="cyclePct">0 / 365</strong>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="cycleProgressFill" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="date-picker-row">
+            <div class="field-group">
+              <label for="selectMonth">Mes</label>
+              <select id="selectMonth" aria-label="Seleccionar mes"></select>
+            </div>
+            <div class="field-group">
+              <label for="selectDay">Día</label>
+              <select id="selectDay" aria-label="Seleccionar día"></select>
+            </div>
+            <div class="picker-buttons">
+              <button class="btn btn-primary" id="btnToday" type="button">Hoy</button>
+              <button class="btn btn-secondary" id="btnRandom" type="button">Día al azar</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Resultado de la fecha seleccionada -->
+        <div id="efemResult" class="efem-result-card" aria-live="polite">
+          <div class="loading-state">Cargando calendario de efemérides...</div>
+        </div>
+      </div>
+
+      <!-- Explorador visual por mes -->
+      <div class="calendar-explorer">
+        <div class="explorer-header">
+          <h3>Exploración rápida por mes</h3>
+          <span class="muted small">Orden del ciclo anual: Abril → Marzo</span>
+        </div>
+        <div class="month-pills" id="monthPills" role="group" aria-label="Meses del año"></div>
+        <div class="days-grid" id="daysGrid" aria-label="Días del mes seleccionado"></div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: SERIES Y ARTÍCULOS -->
+    <section id="panelSeries" class="tab-panel" role="tabpanel" aria-labelledby="tabBtnSeries" hidden>
+      <div class="series-toolbar">
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="seriesSearch"
+            placeholder="Buscar por serie, eje temático o título de artículo (ej. Subprime, Aviación, Fermat, Seguros)..."
+            autocomplete="off"
+          />
+        </div>
+        <div class="axis-filters" id="axisFilters" role="group" aria-label="Filtrar por eje temático"></div>
+      </div>
+
+      <div id="seriesGrid" class="series-grid">
+        <div class="loading-state">Cargando biblioteca de series...</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL / DETALLE DE SERIE -->
+  <div id="seriesModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Cerrar ficha">✕</button>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>El Substack del Actuario</strong> · Archivo vivo de
+        <a href="https://culiojortazar.substack.com" target="_blank" rel="noopener">culiojortazar.substack.com</a>
+      </p>
+      <p class="muted small">Actualización automática diaria desde el archivo público de Substack.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

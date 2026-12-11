@@ -1,0 +1,225 @@
+{
+  "publication": {
+    "name": "El Substack del Actuario",
+    "author": "Culio Jortazar",
+    "handle": "@culiojortazar",
+    "url": "https://culiojortazar.substack.com"
+  },
+  "series": [
+    {
+      "id": "domar-el-azar",
+      "titulo": "Domar el azar: Historia del seguro y la probabilidad",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Un recorrido de siete entregas desde los préstamos marítimos de Babilonia y el café de Edward Lloyd hasta la matemática actuarial moderna, las tablas de mortalidad y los modelos contemporáneos de riesgo.",
+      "por_que_es_interesante": "Muestra cómo el intento humano de ponerle precio a la incertidumbre construyó el comercio global, el cálculo de probabilidades y los cimientos del sistema financiero actual.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["domar-el-azar", "domar-al-azar"],
+        "title_prefixes": ["domar el azar", "domar al azar"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "grandes-tragedias-aereas",
+      "titulo": "Grandes Tragedias Aéreas",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "descripcion": "Investigación forense de los accidentes más determinantes de la aviación comercial —de Tenerife 1977, Japan Airlines 123 y Air France 447 hasta el 737 MAX, LAPA 3142 y Austral 2553— y las fallas sistémicas que los provocaron.",
+      "por_que_es_interesante": "Explica cómo cada tragedia rediseñó la ingeniería, la psicología de cabina y las normas internacionales que convirtieron a la aviación en el medio de transporte más seguro de la historia.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["grandes-tragedias-aereas", "copy-grandes-tragedias-aereas"],
+        "title_prefixes": ["grandes tragedias aéreas", "grandes tragedias aereas"],
+        "slugs": ["anatomia-de-una-tragedia-anunciada"]
+      }
+    },
+    {
+      "id": "crisis-subprime-2008",
+      "titulo": "2008 — La Crisis de la Subprime",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Autopsia documental y financiera en 17 entregas del derrumbe hipotecario de 2008: desmontaje normativo, hipotecas NINJA, titulización, CDOs, calificadoras, caída de Lehman Brothers, rescate de AIG y mutación regulatoria posterior.",
+      "por_que_es_interesante": "Desarma los lugares comunes sobre 2008 con rigor técnico y actuarial, explicando en lenguaje claro la mecánica real de los derivados, los incentivos rotos y los riesgos que todavía siguen activos.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["2008-la-crisis-de-la-subprime"],
+        "title_prefixes": ["2008 - la crisis de la subprime", "2008 — la crisis de la subprime"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "atentados-11-s",
+      "titulo": "11-S: El evento que cambió al mundo moderno",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "descripcion": "Crónica integral en 14 entregas sobre los atentados del 11 de septiembre de 2001: raíces ideológicas, gestación del plan, financiamiento, fallas de inteligencia, ejecución minuto a minuto, colapso estructural, consecuencias globales y examen forense de las teorías conspirativas.",
+      "por_que_es_interesante": "Conecta los eslabones geopolíticos, económicos, legales y técnicos del evento bisagra del siglo XXI sin sensacionalismo y apoyado en informes oficiales y peritajes.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["11-s-"],
+        "title_prefixes": ["11-s |", "11-s:"],
+        "slugs": [
+          "de-bojinka-a-los-misiles-guiados",
+          "hamburgo-los-19-rastro-del-dinero",
+          "academias-camuflaje-disciplina-silencio-preparacion-y-logistica",
+          "fallas-de-inteligencia",
+          "ejecucion-del-ataque",
+          "derrumbe-comunicaciones-fallidas",
+          "consecuencias-politicas"
+        ]
+      }
+    },
+    {
+      "id": "segunda-guerra-mundial",
+      "titulo": "Segunda Guerra Mundial y el Nazismo",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "descripcion": "Recorrido cronológico completo desde la República de Weimar y el ascenso del régimen nazi hasta el Holocausto, la Blitzkrieg, el Frente Oriental, el Pacífico, Núremberg y el nacimiento del orden de posguerra.",
+      "por_que_es_interesante": "Combina historia política, economía de guerra y estrategia militar en una narrativa ágil que permite seguir el conflicto completo de principio a fin sin perder el hilo estructural.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["segunda-guerra-mundial"],
+        "title_prefixes": ["segunda guerra mundial y el nazismo", "nazismo y la wwii"],
+        "slugs": [
+          "el-nazismo-como-sistema",
+          "la-genesis-del-holocausto",
+          "de-la-remilitarizacion-de-renania-a-la-batalla-de-inglaterra",
+          "de-barbarroja-a-pearl-harbor-y-midway",
+          "la-batalla-total",
+          "liberacion-de-europa",
+          "el-colapso-del-iii-reich",
+          "la-era-atomica",
+          "juicios-memoria-nuevo-orden",
+          "nazismo-y-la-wwii"
+        ]
+      }
+    },
+    {
+      "id": "el-robo-del-siglo",
+      "titulo": "El Robo del Siglo (con otro enfoque)",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Análisis en tres entregas del asalto al Banco Río de Acassuso (2006) más allá del folclore mediático: arquitectura del golpe, seguros, jurisprudencia y secuelas reales.",
+      "por_que_es_interesante": "Cambia el ángulo cinematográfico habitual por una mirada fría sobre la vulnerabilidad operativa, el costo real y las piezas que rara vez se cuentan.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["el-robo-del-siglo"],
+        "title_prefixes": ["el robo del siglo"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "enron-y-andersen",
+      "titulo": "Enron y Arthur Andersen: la contabilidad como ficción",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Anatomía del mayor fraude corporativo de comienzos del siglo XXI y la implosión simultánea de una de las cinco grandes auditoras del mundo.",
+      "por_que_es_interesante": "Muestra cómo sociedades fuera de balance, contabilidad mark-to-market y conflictos de auditoría pueden evaporar decenas de miles de millones en semanas.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["enron"],
+        "title_prefixes": ["enron"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "ltcm-1998",
+      "titulo": "Long-Term Capital Management (1998)",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "El auge y derrumbe del fondo gestionado por premios Nobel de Economía que estuvo a horas de paralizar el sistema financiero mundial.",
+      "por_que_es_interesante": "La lección definitiva sobre el peligro de confundir elegancia matemática con control del riesgo de cola y liquidez.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["ltcm", "long-term-capital"],
+        "title_prefixes": ["ltcm", "long-term capital"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "miercoles-negro-1992",
+      "titulo": "Miércoles Negro (1992): la apuesta contra la libra",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Cómo George Soros, Stanley Druckenmiller y el mercado de divisas quebraron la paridad de la libra esterlina frente al Banco de Inglaterra en una sola jornada.",
+      "por_que_es_interesante": "Retrata con precisión macroeconómica el choque entre política cambiaria rígida y especulación con asimetría casi perfecta.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["miercoles-negro"],
+        "title_prefixes": ["miércoles negro", "miercoles negro"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "golpes-argentina-siglo-xx",
+      "titulo": "Los golpes de Estado en la Argentina del siglo XX",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Recorrido sistemático por las rupturas institucionales argentinas desde 1930 hasta 1976, sus coaliciones civiles y militares, sus programas económicos y sus consecuencias de largo plazo.",
+      "por_que_es_interesante": "Permite leer en perspectiva comparada el patrón de inestabilidad institucional que marcó la historia política y económica del país.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["golpes-de-estado", "golpes-argentina"],
+        "title_prefixes": ["golpes de estado", "los golpes de estado"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "grandes-naufragios",
+      "titulo": "Grandes Naufragios de la Historia",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "descripcion": "Crónica técnica y humana de los siniestros marítimos que transformaron el diseño naval, las comunicaciones en el mar y el derecho marítimo internacional.",
+      "por_que_es_interesante": "Combina narrativa de alto voltaje con análisis de estabilidad, metalurgia, protocolos de evacuación y seguros marítimos.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["grandes-naufragios"],
+        "title_prefixes": ["grandes naufragios"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "cronicas-especiales-unitarias",
+      "titulo": "Crónicas e Investigaciones Especiales",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Artículos unitarios de largo aliento sobre hitos de la ciencia, la matemática, la medicina, rescates extremos, historia argentina y conflictos contemporáneos.",
+      "por_que_es_interesante": "Ideales para entrar al Substack en una sola lectura: desde el Último Teorema de Fermat y el calendario gregoriano hasta Favaloro, el Apolo 11, Shackleton y el RMS Titanic.",
+      "destacada": false,
+      "orden_articulos": "desc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": [
+          "chamatkarharuko-ratna-gema-de-los",
+          "la-trampa-de-los-siglos-redondos",
+          "el-margen-mas-caro-de-la-historia",
+          "el-senor-de-los-anillos-guia-geopolitica",
+          "ambulancias-billetes-marcados-y-metralla",
+          "siete-metros-de-roca-y-un-trozo-de",
+          "naufragio-rescate-y-la-odisea-secreta",
+          "fuego-sobre-la-bahia-el-dia-que-el",
+          "la-paradoja-de-norrmalmstorg-el-nacimiento",
+          "la-odisea-del-yelcho-el-milagro-antartico",
+          "eva-peron-los-hechos-el-mito-y-la",
+          "la-llegada-del-hombre-a-la-luna",
+          "rene-geronimo-favaloro-1923-2000"
+        ]
+      }
+    },
+    {
+      "id": "reportes-semanales",
+      "titulo": "Reportes Semanales de Seguros, Finanzas y Mercados",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Compendios semanales de coyuntura con foco en la industria aseguradora, mercados de capitales, regulación y variables macroeconómicas.",
+      "por_que_es_interesante": "Ofrece una bitácora ordenada de los hechos relevantes del sector financiero y asegurador semana a semana.",
+      "destacada": false,
+      "orden_articulos": "desc",
+      "match": {
+        "slug_prefixes": ["resumen-semanal-de-noticias", "reporte-semanal-de-noticias"],
+        "title_prefixes": ["resumen semanal de noticias", "reporte semanal de noticias"],
+        "slugs": []
+      }
+    }
+  ]
+}
