@@ -1,4 +1,4 @@
-# Repositorio Interactivo — El Substack del Actuario (`@culiojortazar`)
+# Repositorio Interactivo — El Substack de Culio Jortázar (`@culiojortazar`)
 
 Sitio estático interactivo que centraliza:
 1. **Calendario de Efemérides (1 de abril al 31 de marzo):** selector por Mes y Día, botón «Hoy», exploración rápida por mes y enlaces directos a cada entrega en `https://culiojortazar.substack.com`.

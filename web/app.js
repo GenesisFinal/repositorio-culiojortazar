@@ -183,7 +183,7 @@
         <div>
           <span class="efem-date-tag">${currentDay} de ${MONTH_NAMES[currentMonth]}</span>
           <h3 class="efem-result-title">${escapeHtml(entry.title)}</h3>
-          <p class="efem-result-sub">${escapeHtml(entry.subtitle || "Repaso histórico, cultural, científico y deportivo del día en El Substack del Actuario.")}</p>
+          <p class="efem-result-sub">${escapeHtml(entry.subtitle || "Repaso histórico, cultural, científico y deportivo del día en El Substack de Culio Jortázar.")}</p>
           <div class="efem-result-actions">
             <a class="btn btn-primary" href="${escapeHtml(entry.url)}" target="_blank" rel="noopener">
               Leer efemérides en Substack ↗

@@ -1,8 +1,8 @@
 # Repositorio completo: Efemérides y Biblioteca de Series
 
-### Todo lo publicado en El Substack del Actuario, ordenado para encontrar cualquier fecha del año o recorrer cada serie de principio a fin.
+### Todo lo publicado en El Substack de Culio Jortázar, ordenado para encontrar cualquier fecha del año o recorrer cada serie de principio a fin.
 
-Si llegaste hace poco -o si buscás un texto puntual sin tener que rastrear meses de archivo-, este es el punto de entrada ordenado a todo el catálogo de **El Substack del Actuario**.
+Si llegaste hace poco -o si buscás un texto puntual sin tener que rastrear meses de archivo-, este es el punto de entrada ordenado a todo el catálogo de **El Substack de Culio Jortázar**.
 
 Para que puedas elegir cualquier día del calendario o filtrar por serie temática con su descripción y sus entregas ordenadas, armamos un **Repositorio Interactivo** que se sincroniza automáticamente cada vez que sale una publicación nueva:
 
