@@ -19,9 +19,18 @@
         <p class="brand-sub"><a href="https://culiojortazar.substack.com" target="_blank" rel="noopener">@culiojortazar</a> · Sincronizado automáticamente con Substack</p>
       </div>
       <div class="header-actions">
-        <a class="btn btn-outline" href="https://culiojortazar.substack.com" target="_blank" rel="noopener">
-          Ir a Substack ↗
+        <a class="btn btn-primary" href="https://culiojortazar.substack.com/subscribe" target="_blank" rel="noopener">
+          ✉️ Suscribirme gratis
         </a>
+        <a class="btn btn-cafecito" href="https://cafecito.app/elactuario" target="_blank" rel="noopener" title="Apoyar el proyecto con un cafecito">
+          ☕ Invitar un Cafecito
+        </a>
+        <button class="btn btn-outline btn-icon-label" id="btnSharePage" type="button" title="Compartir este repositorio">
+          🔗 Compartir
+        </button>
+        <button class="btn btn-outline btn-icon-label" id="btnBookmarkPage" type="button" title="Guardar esta página en favoritos">
+          ☆ Favoritos
+        </button>
       </div>
     </div>
 
@@ -38,6 +47,9 @@
       </button>
       <button class="tab-btn" role="tab" aria-selected="false" data-tab="series" id="tabBtnSeries">
         📚 Series y Artículos <span class="tab-badge" id="badgeSeriesCount">0</span>
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-tab="proximamente" id="tabBtnUpcoming">
+        ⏳ Lo que viene <span class="tab-badge" id="badgeUpcomingCount">0</span>
       </button>
     </nav>
   </header>
@@ -115,7 +127,59 @@
         <div class="loading-state">Cargando biblioteca de series...</div>
       </div>
     </section>
+
+    <!-- SECCIÓN 3: LO QUE VIENE -->
+    <section id="panelProximamente" class="tab-panel" role="tabpanel" aria-labelledby="tabBtnUpcoming" hidden>
+      <div class="upcoming-intro">
+        <div>
+          <h2>Lo que viene en El Substack de Culio Jortázar</h2>
+          <p class="muted">Próximos estrenos ya programados con fecha cierta. En cuanto se publican en Substack, pasan automáticamente a la biblioteca principal.</p>
+        </div>
+        <a class="btn btn-primary" href="https://culiojortazar.substack.com/subscribe" target="_blank" rel="noopener">
+          ✉️ Suscribirme gratis para recibirlos
+        </a>
+      </div>
+      <div id="upcomingGrid" class="upcoming-grid"></div>
+    </section>
+
+    <!-- BANNER DE SUSCRIPCIÓN GRATUITA Y CAFECITO -->
+    <section class="community-banner" aria-label="Suscripción y apoyo">
+      <div class="community-banner-text">
+        <h3>¿Te sirve este archivo?</h3>
+        <p class="muted">Suscribite <strong>gratis</strong> para recibir cada nueva serie y efeméride en tu correo, o invitame un cafecito para apoyar la investigación y el tiempo detrás de cada entrega.</p>
+      </div>
+      <div class="community-banner-actions">
+        <a class="btn btn-primary" href="https://culiojortazar.substack.com/subscribe" target="_blank" rel="noopener">
+          ✉️ Suscribirme gratis en Substack
+        </a>
+        <a class="btn btn-cafecito" href="https://cafecito.app/elactuario" target="_blank" rel="noopener">
+          ☕ Invitar un Cafecito
+        </a>
+      </div>
+    </section>
   </main>
+
+  <!-- MODAL DE COMPARTIR -->
+  <div id="shareModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <div class="modal-dialog modal-dialog-sm">
+      <button class="modal-close" id="shareModalClose" type="button" aria-label="Cerrar">✕</button>
+      <div class="modal-content-pad">
+        <p class="modal-section-label">Compartir</p>
+        <h3 class="share-modal-title" id="shareModalTitle">Compartir enlace</h3>
+        <div class="share-url-row">
+          <input type="text" id="shareUrlInput" readonly aria-label="Enlace para compartir" />
+          <button type="button" class="btn btn-primary" id="btnCopyShareUrl">Copiar</button>
+        </div>
+        <div class="share-social-row">
+          <a class="btn btn-secondary" id="shareXLink" href="#" target="_blank" rel="noopener">Compartir en X</a>
+          <a class="btn btn-secondary" id="shareWaLink" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <!-- MODAL / DETALLE DE SERIE -->
   <div id="seriesModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">

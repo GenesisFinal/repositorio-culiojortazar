@@ -28,6 +28,7 @@
   const tabBtns = document.querySelectorAll(".tab-btn");
   const panelEfem = document.getElementById("panelEfemerides");
   const panelSeries = document.getElementById("panelSeries");
+  const panelUpcoming = document.getElementById("panelProximamente");
   const selectMonth = document.getElementById("selectMonth");
   const selectDay = document.getElementById("selectDay");
   const btnToday = document.getElementById("btnToday");
@@ -38,9 +39,66 @@
   const axisFilters = document.getElementById("axisFilters");
   const seriesSearch = document.getElementById("seriesSearch");
   const seriesGrid = document.getElementById("seriesGrid");
+  const upcomingGrid = document.getElementById("upcomingGrid");
   const seriesModal = document.getElementById("seriesModal");
   const modalBody = document.getElementById("modalBody");
   const modalClose = document.getElementById("modalClose");
+  const btnSharePage = document.getElementById("btnSharePage");
+  const btnBookmarkPage = document.getElementById("btnBookmarkPage");
+  const shareModal = document.getElementById("shareModal");
+  const shareModalClose = document.getElementById("shareModalClose");
+  const shareModalTitle = document.getElementById("shareModalTitle");
+  const shareUrlInput = document.getElementById("shareUrlInput");
+  const btnCopyShareUrl = document.getElementById("btnCopyShareUrl");
+  const shareXLink = document.getElementById("shareXLink");
+  const shareWaLink = document.getElementById("shareWaLink");
+  const toastEl = document.getElementById("toast");
+  let toastTimer = null;
+
+  function showToast(msg, duration = 3400) {
+    toastEl.textContent = msg;
+    toastEl.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {
+      toastEl.hidden = true;
+    }, duration);
+  }
+
+  async function shareItem({ title, text, url }) {
+    const shareText = text || title;
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, text: shareText, url });
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+      }
+    }
+    shareModalTitle.textContent = title || "Compartir enlace";
+    shareUrlInput.value = url;
+    const encodedUrl = encodeURIComponent(url);
+    const encodedText = encodeURIComponent(`${shareText} `);
+    shareXLink.href = `https://x.com/intent/tweet?text=${encodedText}&url=${encodedUrl}`;
+    shareWaLink.href = `https://wa.me/?text=${encodeURIComponent(`${shareText} ${url}`)}`;
+    shareModal.hidden = false;
+  }
+
+  function closeShareModal() {
+    shareModal.hidden = true;
+  }
+
+  function handleBookmark() {
+    const ua = navigator.userAgent || "";
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(ua);
+    const isMac = /Mac|iPhone|iPad/i.test(navigator.platform || ua);
+    if (isMobile) {
+      showToast("Tocá el menú de tu navegador → «Agregar a favoritos» o «Agregar a pantalla de inicio».", 4800);
+    } else if (isMac) {
+      showToast("Presioná ⌘ + D para guardar este repositorio en tus favoritos.", 4200);
+    } else {
+      showToast("Presioná Ctrl + D para guardar este repositorio en tus favoritos.", 4200);
+    }
+  }
 
   function pad2(n) {
     return String(n).padStart(2, "0");
@@ -76,6 +134,7 @@
     });
     panelEfem.hidden = tabName !== "efemerides";
     panelSeries.hidden = tabName !== "series";
+    panelUpcoming.hidden = tabName !== "proximamente";
   }
 
   // ---- EFEMÉRIDES ----
@@ -188,6 +247,9 @@
             <a class="btn btn-primary" href="${escapeHtml(entry.url)}" target="_blank" rel="noopener">
               Leer efemérides en Substack ↗
             </a>
+            <button type="button" class="btn btn-secondary" id="btnShareEfem" title="Compartir esta efeméride">
+              🔗 Compartir
+            </button>
             <div class="efem-nav-arrows">
               <button type="button" class="btn btn-outline" id="btnPrevDay" title="Día anterior">← Anterior</button>
               <button type="button" class="btn btn-outline" id="btnNextDay" title="Día siguiente">Siguiente →</button>
@@ -197,6 +259,13 @@
       </div>
     `;
 
+    document.getElementById("btnShareEfem").addEventListener("click", () => {
+      shareItem({
+        title: entry.title,
+        text: `${entry.title} — El Substack de Culio Jortázar`,
+        url: entry.url
+      });
+    });
     document.getElementById("btnPrevDay").addEventListener("click", () => shiftDate(-1));
     document.getElementById("btnNextDay").addEventListener("click", () => shiftDate(1));
   }
@@ -331,8 +400,8 @@
 
     const articlesHtml = s.articulos
       .map(
-        (a) => `
-        <li>
+        (a, idx) => `
+        <li class="article-row">
           <a class="article-item" href="${escapeHtml(a.url)}" target="_blank" rel="noopener">
             <span class="article-num">${pad2(a.orden)}</span>
             <div class="article-info">
@@ -341,6 +410,7 @@
             </div>
             <span class="article-arrow">Leer ↗</span>
           </a>
+          <button type="button" class="article-share-btn" data-art-idx="${idx}" title="Compartir este artículo" aria-label="Compartir ${escapeHtml(a.title)}">🔗</button>
         </li>
       `
       )
@@ -352,6 +422,7 @@
         <div class="modal-meta-row">
           <span class="efem-date-tag" style="margin:0;">${escapeHtml(s.eje_tematico)}</span>
           <span class="tab-badge">${s.cantidad_articulos} ${plural}</span>
+          <button type="button" class="btn btn-outline btn-sm" id="btnShareSeries" style="margin-left:auto;">🔗 Compartir serie</button>
         </div>
         <h2 class="modal-title" id="modalTitle">${escapeHtml(s.titulo)}</h2>
 
@@ -363,12 +434,33 @@
           <p>${escapeHtml(s.por_que_es_interesante)}</p>
         </div>
 
-        <p class="modal-section-label">Entregas de la serie (${s.cantidad_articulos})</p>
+        <p class="modal-section-label">Entregas de la serie en orden de lectura (${s.cantidad_articulos})</p>
         <ul class="article-list">
           ${articlesHtml}
         </ul>
       </div>
     `;
+
+    document.getElementById("btnShareSeries").addEventListener("click", () => {
+      const seriesUrl = `${location.origin}${location.pathname}#serie=${encodeURIComponent(s.id)}`;
+      shareItem({
+        title: s.titulo,
+        text: `Serie «${s.titulo}» (${s.cantidad_articulos} ${plural}) en El Substack de Culio Jortázar`,
+        url: seriesUrl
+      });
+    });
+
+    modalBody.querySelectorAll(".article-share-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const art = s.articulos[Number(btn.dataset.artIdx)];
+        if (!art) return;
+        shareItem({
+          title: art.title,
+          text: `${art.title} — El Substack de Culio Jortázar`,
+          url: art.url
+        });
+      });
+    });
 
     seriesModal.hidden = false;
     document.body.style.overflow = "hidden";
@@ -383,9 +475,74 @@
     }
   }
 
+  // ---- LO QUE VIENE ----
+  function formatReleaseDate(isoDate) {
+    if (!isoDate) return "Próximamente";
+    const [y, m, d] = isoDate.split("-").map(Number);
+    if (!y || !m || !d) return isoDate;
+    return `${d} de ${MONTH_NAMES[m].toLowerCase()} de ${y}`;
+  }
+
+  function daysUntil(isoDate) {
+    if (!isoDate) return null;
+    const target = new Date(`${isoDate}T00:00:00`);
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    return Math.round((target - today) / 86400000);
+  }
+
+  function renderUpcoming() {
+    const list = catalog.proximamente || [];
+    if (!list.length) {
+      upcomingGrid.innerHTML = `
+        <div class="empty-state">
+          No hay estrenos pendientes anunciados por ahora. Suscribite gratis para enterarte primero cuando se programe la próxima serie.
+        </div>
+      `;
+      return;
+    }
+
+    upcomingGrid.innerHTML = list
+      .map((item) => {
+        const diff = daysUntil(item.fecha_estreno);
+        let countdown = "Programado";
+        if (diff === 0) countdown = "Estrena hoy";
+        else if (diff === 1) countdown = "Estrena mañana";
+        else if (diff > 1) countdown = `Faltan ${diff} días`;
+        else if (diff < 0) countdown = "Muy pronto";
+
+        const dateLabel = item.fecha_fin
+          ? `${formatReleaseDate(item.fecha_estreno)} al ${formatReleaseDate(item.fecha_fin)}`
+          : formatReleaseDate(item.fecha_estreno);
+
+        const plural = item.entregas_previstas === 1 ? "entrega" : "entregas";
+        return `
+          <article class="upcoming-card">
+            <div class="upcoming-top-row">
+              <span class="upcoming-date-badge">📅 ${escapeHtml(dateLabel)}</span>
+              <span class="upcoming-countdown">${escapeHtml(countdown)}</span>
+            </div>
+            <div class="upcoming-meta">${escapeHtml(item.tipo)} · ${escapeHtml(item.eje_tematico)} · ${item.entregas_previstas} ${plural}</div>
+            <h3 class="upcoming-title">${escapeHtml(item.titulo)}</h3>
+            <p class="upcoming-desc">${escapeHtml(item.adelanto)}</p>
+            <div class="upcoming-footer">
+              <a class="btn btn-outline btn-sm" href="https://culiojortazar.substack.com/subscribe" target="_blank" rel="noopener">
+                ✉️ Avisarme gratis cuando salga
+              </a>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
   // ---- DEEP LINKS & INIT ----
   function applyInitialHash() {
     const hash = location.hash || "";
+    if (hash === "#proximamente") {
+      switchTab("proximamente");
+      return;
+    }
     if (hash.startsWith("#serie=")) {
       const id = decodeURIComponent(hash.slice("#serie=".length));
       switchTab("series");
@@ -430,6 +587,7 @@
     document.getElementById("statSeries").textContent = st.total_series ?? 0;
     document.getElementById("statArticles").textContent = st.total_articulos_series ?? 0;
     document.getElementById("badgeSeriesCount").textContent = st.total_series ?? 0;
+    document.getElementById("badgeUpcomingCount").textContent = st.total_proximamente ?? 0;
     document.getElementById("statUpdated").textContent = formatUpdatedDate(catalog.updated_at);
 
     const efCount = st.total_efemerides ?? 0;
@@ -440,6 +598,7 @@
     populateMonthSelect();
     renderAxisFilters();
     renderSeriesGrid();
+    renderUpcoming();
     applyInitialHash();
 
     // Events
@@ -466,12 +625,42 @@
       renderSeriesGrid();
     });
 
+    btnSharePage.addEventListener("click", () => {
+      shareItem({
+        title: "Repositorio · El Substack de Culio Jortázar",
+        text: "Explorá todas las efemérides del año y las series completas de El Substack de Culio Jortázar:",
+        url: location.href
+      });
+    });
+
+    btnBookmarkPage.addEventListener("click", handleBookmark);
+
+    btnCopyShareUrl.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(shareUrlInput.value);
+        showToast("¡Enlace copiado al portapapeles!");
+      } catch {
+        shareUrlInput.select();
+        document.execCommand("copy");
+        showToast("¡Enlace copiado!");
+      }
+      closeShareModal();
+    });
+
+    shareModalClose.addEventListener("click", closeShareModal);
+    shareModal.addEventListener("click", (e) => {
+      if (e.target === shareModal) closeShareModal();
+    });
+
     modalClose.addEventListener("click", closeSeriesModal);
     seriesModal.addEventListener("click", (e) => {
       if (e.target === seriesModal) closeSeriesModal();
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !seriesModal.hidden) closeSeriesModal();
+      if (e.key === "Escape") {
+        if (!shareModal.hidden) closeShareModal();
+        else if (!seriesModal.hidden) closeSeriesModal();
+      }
     });
   }
 

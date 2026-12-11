@@ -3,8 +3,39 @@
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
     "handle": "@culiojortazar",
-    "url": "https://culiojortazar.substack.com"
+    "url": "https://culiojortazar.substack.com",
+    "subscribe_url": "https://culiojortazar.substack.com/subscribe",
+    "cafecito_url": "https://cafecito.app/elactuario"
   },
+  "proximamente": [
+    {
+      "id": "prox-mito-pozo-agua",
+      "titulo": "El mito del pozo que buscaba agua",
+      "tipo": "Especial unitario",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2026-12-13",
+      "entregas_previstas": 1,
+      "adelanto": "Una investigación sobre el origen real de una de las leyendas técnicas y económicas más repetidas, contrastando el relato popular con la evidencia documental.",
+      "match_publicado": {
+        "slugs": ["el-mito-del-pozo-que-buscaba-agua"],
+        "slug_prefixes": []
+      }
+    },
+    {
+      "id": "prox-robo-del-siglo",
+      "titulo": "El Robo del Siglo (con otro enfoque)",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-01-03",
+      "fecha_fin": "2027-01-05",
+      "entregas_previstas": 3,
+      "adelanto": "Tres entregas que corren el velo cinematográfico del asalto al Banco Río de Acassuso (2006) para analizar su arquitectura operativa, los seguros, la causa judicial y las secuelas menos contadas.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["el-robo-del-siglo"]
+      }
+    }
+  ],
   "series": [
     {
       "id": "domar-el-azar",

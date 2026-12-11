@@ -349,6 +349,37 @@ def build_catalog(posts: list, meta: dict) -> dict:
     )
     series_out = main_series + tail_series
 
+    # Procesar sección "Lo que viene" (programados con fecha cierta aún no publicados)
+    published_slugs = {(p.get("slug") or "").lower() for p in posts}
+    proximamente_out = []
+    for item in meta.get("proximamente", []):
+        mrule = item.get("match_publicado", {})
+        already_pub = False
+        for s in mrule.get("slugs", []):
+            if s.lower() in published_slugs:
+                already_pub = True
+                break
+        if not already_pub:
+            for pref in mrule.get("slug_prefixes", []):
+                if any(ps.startswith(pref.lower()) for ps in published_slugs):
+                    already_pub = True
+                    break
+        if already_pub:
+            continue
+        proximamente_out.append(
+            {
+                "id": item["id"],
+                "titulo": item["titulo"],
+                "tipo": item.get("tipo", "Serie"),
+                "eje_tematico": item.get("eje_tematico", ""),
+                "fecha_estreno": item.get("fecha_estreno", ""),
+                "fecha_fin": item.get("fecha_fin", ""),
+                "entregas_previstas": item.get("entregas_previstas", 1),
+                "adelanto": item.get("adelanto", ""),
+            }
+        )
+    proximamente_out.sort(key=lambda x: x.get("fecha_estreno") or "9999-12-31")
+
     # Estadísticas
     total_series_articles = sum(s["cantidad_articulos"] for s in series_out)
     ejes = sorted({s["eje_tematico"] for s in series_out})
@@ -362,10 +393,12 @@ def build_catalog(posts: list, meta: dict) -> dict:
             "total_efemerides": len(efemerides),
             "total_series": len(series_out),
             "total_articulos_series": total_series_articles,
+            "total_proximamente": len(proximamente_out),
         },
         "ejes_tematicos": ejes,
         "efemerides": efemerides,
         "series": series_out,
+        "proximamente": proximamente_out,
     }
 
 

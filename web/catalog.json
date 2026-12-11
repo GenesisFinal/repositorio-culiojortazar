@@ -1,10 +1,12 @@
 {
-  "updated_at": "2026-12-11T23:18:07Z",
+  "updated_at": "2026-12-11T23:22:40Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
     "handle": "@culiojortazar",
-    "url": "https://culiojortazar.substack.com"
+    "url": "https://culiojortazar.substack.com",
+    "subscribe_url": "https://culiojortazar.substack.com/subscribe",
+    "cafecito_url": "https://cafecito.app/elactuario"
   },
   "editorial_month_order": [
     4,
@@ -24,7 +26,8 @@
     "total_posts": 334,
     "total_efemerides": 254,
     "total_series": 6,
-    "total_articulos_series": 79
+    "total_articulos_series": 79,
+    "total_proximamente": 2
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -3623,6 +3626,28 @@
           "wordcount": 1715
         }
       ]
+    }
+  ],
+  "proximamente": [
+    {
+      "id": "prox-mito-pozo-agua",
+      "titulo": "El mito del pozo que buscaba agua",
+      "tipo": "Especial unitario",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2026-12-13",
+      "fecha_fin": "",
+      "entregas_previstas": 1,
+      "adelanto": "Una investigación sobre el origen real de una de las leyendas técnicas y económicas más repetidas, contrastando el relato popular con la evidencia documental."
+    },
+    {
+      "id": "prox-robo-del-siglo",
+      "titulo": "El Robo del Siglo (con otro enfoque)",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-01-03",
+      "fecha_fin": "2027-01-05",
+      "entregas_previstas": 3,
+      "adelanto": "Tres entregas que corren el velo cinematográfico del asalto al Banco Río de Acassuso (2006) para analizar su arquitectura operativa, los seguros, la causa judicial y las secuelas menos contadas."
     }
   ]
 }
