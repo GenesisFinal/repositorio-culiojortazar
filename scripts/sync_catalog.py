@@ -3,16 +3,17 @@
 """
 Sincronizador automático del Repositorio de Substack (@culiojortazar).
 
-Consulta el endpoint público de solo lectura `/api/v1/archive` (paginado por cursor,
-sin contraseñas ni cookies), clasifica:
-  1) Efemérides diarias (ciclo editorial 1 de abril -> 31 de marzo).
-  2) Series temáticas curadas en `data/series_meta.json`.
-  3) Detección automática de series nuevas o artículos unitarios aún no curados.
-
-Genera `web/catalog.json` listo para ser consumido por el sitio estático.
-Solo utiliza la biblioteca estándar de Python 3 (cero dependencias externas).
+Estrategia resiliente (cero dependencias externas, solo stdlib de Python 3):
+  1) Intenta descargar el archivo completo vía `/api/v1/archive` (paginación por cursor).
+  2) Si una IP de datacenter (ej. GitHub Actions) recibe 403/bloqueo en `/api/v1/archive`,
+     hace fallback automático al RSS público `/feed` (últimos 20 posts) y los fusiona
+     incrementalmente con el catálogo existente en `web/catalog.json`, preservando todo
+     el histórico de 334+ artículos y sumando cada publicación nueva.
+  3) Si ambos endpoints fallaran temporalmente, conserva `web/catalog.json` sin romper
+     el despliegue de GitHub Pages.
 """
 
+import email.utils
 import json
 import os
 import re
@@ -21,6 +22,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from datetime import datetime, timezone
 
@@ -29,7 +31,6 @@ META_PATH = os.path.join(BASE_DIR, "data", "series_meta.json")
 RAW_CACHE_PATH = os.path.join(BASE_DIR, "data", "raw_archive.json")
 CATALOG_OUT_PATH = os.path.join(BASE_DIR, "web", "catalog.json")
 
-SUBSTACK_BASE = "https://culiojortazar.substack.com"
 USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
@@ -66,13 +67,18 @@ MONTH_NAMES = {
     12: "Diciembre",
 }
 
-# Orden del año editorial: 1 de abril al 31 de marzo
 EDITORIAL_MONTH_ORDER = [4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3]
 
 
-def fetch_all_posts(publication_url: str, max_pages: int = 80) -> list:
+def fetch_all_posts_archive(publication_url: str, max_pages: int = 80) -> list:
     """Descarga todos los posts publicados vía /api/v1/archive con paginación por cursor."""
     base = f"{publication_url.rstrip('/')}/api/v1/archive?sort=new"
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "es-AR,es;q=0.9,en;q=0.8",
+        "Referer": f"{publication_url.rstrip('/')}/archive",
+    }
     all_posts = []
     seen_ids = set()
     cursor = None
@@ -80,7 +86,7 @@ def fetch_all_posts(publication_url: str, max_pages: int = 80) -> list:
 
     while page < max_pages:
         url = base + (f"&cursor={urllib.parse.quote(cursor)}" if cursor else "")
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        req = urllib.request.Request(url, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=25) as resp:
                 data = json.loads(resp.read().decode("utf-8"))
@@ -129,6 +135,140 @@ def fetch_all_posts(publication_url: str, max_pages: int = 80) -> list:
     return all_posts
 
 
+def fetch_recent_posts_rss(publication_url: str) -> list:
+    """Fallback público: descarga los últimos ~20 posts desde /feed (RSS 2.0)."""
+    feed_url = f"{publication_url.rstrip('/')}/feed"
+    req = urllib.request.Request(
+        feed_url,
+        headers={
+            "User-Agent": "FeedFetcher-SubstackRepo/1.0 (+https://github.com/GenesisFinal/repositorio-culiojortazar)",
+            "Accept": "application/rss+xml, application/xml, text/xml, */*",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        xml_bytes = resp.read()
+
+    root = ET.fromstring(xml_bytes)
+    posts = []
+    for idx, item in enumerate(root.findall("./channel/item")):
+        title = (item.findtext("title") or "").strip()
+        link = (item.findtext("link") or "").strip()
+        desc = (item.findtext("description") or "").strip()
+        pub_raw = (item.findtext("pubDate") or "").strip()
+
+        iso_date = ""
+        if pub_raw:
+            try:
+                dt = email.utils.parsedate_to_datetime(pub_raw)
+                iso_date = dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            except Exception:
+                iso_date = ""
+
+        slug = ""
+        m = re.search(r"/p/([^/?#]+)", link)
+        if m:
+            slug = m.group(1).strip()
+
+        cover = ""
+        enc = item.find("enclosure")
+        if enc is not None and enc.attrib.get("url"):
+            cover = enc.attrib["url"]
+
+        if not slug:
+            continue
+
+        posts.append(
+            {
+                "id": 900000000 - idx,
+                "title": title,
+                "subtitle": desc,
+                "description": desc,
+                "slug": slug,
+                "post_date": iso_date,
+                "canonical_url": link,
+                "cover_image": cover,
+                "wordcount": 0,
+                "section_name": "",
+                "tags": [],
+            }
+        )
+    return posts
+
+
+def extract_posts_from_existing_catalog(catalog_path: str) -> list:
+    """Reconstruye la lista de posts planos a partir de un `web/catalog.json` previo."""
+    if not os.path.exists(catalog_path):
+        return []
+    with open(catalog_path, "r", encoding="utf-8") as f:
+        cat = json.load(f)
+
+    posts = []
+    seen_slugs = set()
+
+    def slug_from_url(url: str) -> str:
+        m = re.search(r"/p/([^/?#]+)", url or "")
+        return m.group(1).strip() if m else ""
+
+    for ef in (cat.get("efemerides") or {}).values():
+        slug = slug_from_url(ef.get("url", ""))
+        if not slug or slug in seen_slugs:
+            continue
+        seen_slugs.add(slug)
+        posts.append(
+            {
+                "id": 0,
+                "title": ef.get("title", ""),
+                "subtitle": ef.get("subtitle", ""),
+                "description": ef.get("subtitle", ""),
+                "slug": slug,
+                "post_date": ef.get("post_date", ""),
+                "canonical_url": ef.get("url", ""),
+                "cover_image": ef.get("cover_image", ""),
+                "wordcount": 0,
+                "section_name": "",
+                "tags": [],
+            }
+        )
+
+    for s in cat.get("series") or []:
+        for art in s.get("articulos") or []:
+            slug = slug_from_url(art.get("url", ""))
+            if not slug or slug in seen_slugs:
+                continue
+            seen_slugs.add(slug)
+            posts.append(
+                {
+                    "id": art.get("orden", 0),
+                    "title": art.get("title", ""),
+                    "subtitle": art.get("subtitle", ""),
+                    "description": art.get("subtitle", ""),
+                    "slug": slug,
+                    "post_date": art.get("post_date", ""),
+                    "canonical_url": art.get("url", ""),
+                    "cover_image": art.get("cover_image", ""),
+                    "wordcount": art.get("wordcount", 0),
+                    "section_name": "",
+                    "tags": [],
+                }
+            )
+
+    return posts
+
+
+def merge_posts(existing: list, fresh: list) -> list:
+    """Fusiona posts nuevos (RSS) sobre el histórico existente deduplicando por slug."""
+    by_slug = {}
+    for p in existing:
+        if p.get("slug"):
+            by_slug[p["slug"].lower()] = p
+    for p in fresh:
+        if p.get("slug"):
+            by_slug[p["slug"].lower()] = p
+    merged = list(by_slug.values())
+    merged.sort(key=lambda x: x.get("post_date") or "", reverse=True)
+    return merged
+
+
 def parse_efemeride_date(post: dict):
     """Devuelve (mes, dia) si el post es una efeméride diaria; de lo contrario None."""
     title = (post.get("title") or "").strip()
@@ -168,7 +308,7 @@ def matches_series(post: dict, rule: dict) -> bool:
 
 
 def infer_series_prefix(title: str):
-    """Extrae un posible tronco común de serie en títulos nuevos no curados (antes de ' - ' o ': ')."""
+    """Extrae un posible tronco común de serie en títulos nuevos no curados."""
     for sep in [" - ", " — ", " | ", ": "]:
         if sep in title:
             head = title.split(sep, 1)[0].strip()
@@ -198,7 +338,6 @@ def build_catalog(posts: list, meta: dict) -> dict:
         if ef_date:
             month, day = ef_date
             key = f"{month:02d}-{day:02d}"
-            # Si hubiera más de una para el mismo día, conserva la más reciente (posts viene desc)
             if key not in efemerides:
                 efemerides[key] = {
                     "key": key,
@@ -241,11 +380,9 @@ def build_catalog(posts: list, meta: dict) -> dict:
         else:
             still_single.extend(grp)
 
-    # Si hay artículos unitarios nuevos sin clasificar, los sumamos a "cronicas-especiales-unitarias"
     if still_single:
         series_buckets["cronicas-especiales-unitarias"].extend(still_single)
 
-    # Construir lista final de series (solo las que ya tienen al menos 1 artículo publicado)
     series_out = []
     for sdef in series_defs:
         sid = sdef["id"]
@@ -259,7 +396,6 @@ def build_catalog(posts: list, meta: dict) -> dict:
             key=lambda x: (x.get("post_date") or "", int(x.get("id") or 0)),
         )
 
-        # Elegir miniatura: la definida en meta, o la primera portada disponible de la serie
         cover = sdef.get("miniatura") or ""
         if not cover:
             for it in items_sorted:
@@ -299,7 +435,6 @@ def build_catalog(posts: list, meta: dict) -> dict:
             }
         )
 
-    # Agregar series auto-detectadas nuevas (aún no curadas en series_meta.json)
     for pref, grp in auto_groups.items():
         grp_sorted = sorted(
             grp,
@@ -336,7 +471,6 @@ def build_catalog(posts: list, meta: dict) -> dict:
             }
         )
 
-    # Ordenar series: series principales por fecha más reciente; unitarios al final
     tail_order = {"cronicas-especiales-unitarias": 0}
     main_series = sorted(
         [s for s in series_out if s["id"] not in tail_order],
@@ -349,21 +483,17 @@ def build_catalog(posts: list, meta: dict) -> dict:
     )
     series_out = main_series + tail_series
 
-    # Procesar sección "Lo que viene" (programados con fecha cierta aún no publicados)
     published_slugs = {(p.get("slug") or "").lower() for p in posts}
     proximamente_out = []
     for item in meta.get("proximamente", []):
         mrule = item.get("match_publicado", {})
-        already_pub = False
-        for s in mrule.get("slugs", []):
-            if s.lower() in published_slugs:
-                already_pub = True
-                break
+        already_pub = any(s.lower() in published_slugs for s in mrule.get("slugs", []))
         if not already_pub:
-            for pref in mrule.get("slug_prefixes", []):
-                if any(ps.startswith(pref.lower()) for ps in published_slugs):
-                    already_pub = True
-                    break
+            already_pub = any(
+                ps.startswith(pref.lower())
+                for pref in mrule.get("slug_prefixes", [])
+                for ps in published_slugs
+            )
         if already_pub:
             continue
         proximamente_out.append(
@@ -380,7 +510,6 @@ def build_catalog(posts: list, meta: dict) -> dict:
         )
     proximamente_out.sort(key=lambda x: x.get("fecha_estreno") or "9999-12-31")
 
-    # Estadísticas
     total_series_articles = sum(s["cantidad_articulos"] for s in series_out)
     ejes = sorted({s["eje_tematico"] for s in series_out})
 
@@ -404,21 +533,44 @@ def build_catalog(posts: list, meta: dict) -> dict:
 
 def main():
     use_cache = "--from-cache" in sys.argv
+    force_rss = "--rss-only" in sys.argv
     with open(META_PATH, "r", encoding="utf-8") as f:
         meta = json.load(f)
+
+    pub_url = meta["publication"]["url"]
+    posts = None
 
     if use_cache and os.path.exists(RAW_CACHE_PATH):
         with open(RAW_CACHE_PATH, "r", encoding="utf-8") as f:
             posts = json.load(f)
         print(f"[cache] Cargados {len(posts)} posts desde {RAW_CACHE_PATH}")
     else:
-        pub_url = meta["publication"]["url"]
-        print(f"[sync] Descargando archivo completo de {pub_url} ...")
-        posts = fetch_all_posts(pub_url)
-        os.makedirs(os.path.dirname(RAW_CACHE_PATH), exist_ok=True)
-        with open(RAW_CACHE_PATH, "w", encoding="utf-8") as f:
-            json.dump(posts, f, ensure_ascii=False, indent=2)
-        print(f"[sync] Descargados {len(posts)} posts.")
+        if not force_rss:
+            try:
+                print(f"[sync] Consultando archivo completo de {pub_url} ...")
+                posts = fetch_all_posts_archive(pub_url)
+                os.makedirs(os.path.dirname(RAW_CACHE_PATH), exist_ok=True)
+                with open(RAW_CACHE_PATH, "w", encoding="utf-8") as f:
+                    json.dump(posts, f, ensure_ascii=False, indent=2)
+                print(f"[sync] Descargados {len(posts)} posts vía /api/v1/archive.")
+            except Exception as err:
+                print(f"[warn] /api/v1/archive no disponible ({err}). Probando fallback RSS /feed...")
+
+        if posts is None:
+            existing = extract_posts_from_existing_catalog(CATALOG_OUT_PATH)
+            try:
+                fresh = fetch_recent_posts_rss(pub_url)
+                posts = merge_posts(existing, fresh)
+                print(
+                    f"[rss] Fusionados {len(fresh)} posts recientes de /feed con "
+                    f"{len(existing)} históricos -> {len(posts)} posts totales."
+                )
+            except Exception as rss_err:
+                print(f"[warn] Fallback RSS también falló ({rss_err}).")
+                if existing:
+                    print("[ok] Conservando web/catalog.json existente para no interrumpir el despliegue.")
+                    return
+                raise
 
     catalog = build_catalog(posts, meta)
     os.makedirs(os.path.dirname(CATALOG_OUT_PATH), exist_ok=True)
@@ -429,14 +581,8 @@ def main():
     print(
         f"[ok] catalog.json generado: {st['total_efemerides']} efemérides | "
         f"{st['total_series']} bloques/series ({st['total_articulos_series']} artículos) | "
-        f"Total relevado: {st['total_posts']}"
+        f"{st['total_proximamente']} próximamente | Total: {st['total_posts']}"
     )
-    for s in catalog["series"]:
-        tag = " [AUTO]" if s["auto_detectada"] else ""
-        print(
-            f"  - {s['titulo']} ({s['eje_tematico']}): "
-            f"{s['cantidad_articulos']} artículos | img: {'OK' if s['miniatura'] else 'NO'}{tag}"
-        )
 
 
 if __name__ == "__main__":

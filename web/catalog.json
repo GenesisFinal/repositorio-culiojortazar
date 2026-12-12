@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:32:26Z",
+  "updated_at": "2026-12-12T04:44:05Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,7 +23,7 @@
     3
   ],
   "stats": {
-    "total_posts": 334,
+    "total_posts": 333,
     "total_efemerides": 254,
     "total_series": 6,
     "total_articulos_series": 79,
@@ -2847,20 +2847,20 @@
         {
           "orden": 1,
           "title": "Domar el azar - Parte 1",
-          "subtitle": "Anécdotas, estafas y apuestas en los orígenes del seguro",
+          "subtitle": "An&#233;cdotas, estafas y apuestas en los or&#237;genes del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-1",
           "post_date": "2026-12-01",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!AAKG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f53ba00-3d53-4f57-abdf-7ad0e64d72d4_1376x768.png",
-          "wordcount": 1222
+          "wordcount": 0
         },
         {
           "orden": 2,
           "title": "Domar el azar - Parte 2",
-          "subtitle": "Crónicas, fraudes y curiosidades detrás del nacimiento del seguro",
+          "subtitle": "Cr&#243;nicas, fraudes y curiosidades detr&#225;s del nacimiento del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-2",
           "post_date": "2026-12-02",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!ZTsv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F815690bd-4e6f-44a6-a939-a0f5b8ea8e6d_1376x768.png",
-          "wordcount": 1248
+          "wordcount": 0
         },
         {
           "orden": 3,
@@ -2869,43 +2869,43 @@
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-3",
           "post_date": "2026-12-03",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!2fSI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb533171-8e1a-48aa-821c-391428f519c2_1376x768.png",
-          "wordcount": 1254
+          "wordcount": 0
         },
         {
           "orden": 4,
           "title": "Domar el azar - Parte 4",
-          "subtitle": "Crónicas salvajes sobre el origen del seguro",
+          "subtitle": "Cr&#243;nicas salvajes sobre el origen del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-4",
           "post_date": "2026-12-04",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!x_rt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fd74e73-98b1-42a5-9584-edb67d0d1581_1376x768.png",
-          "wordcount": 1213
+          "wordcount": 0
         },
         {
           "orden": 5,
           "title": "Domar el azar - Parte 5",
-          "subtitle": "Barcos hundidos, veneno y matemática: la historia menos contada del seguro",
+          "subtitle": "Barcos hundidos, veneno y matem&#225;tica: la historia menos contada del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-5",
           "post_date": "2026-12-05",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!5L6X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f4db72d-9b4f-46a0-a657-642425aea6be_1376x768.png",
-          "wordcount": 1216
+          "wordcount": 0
         },
         {
           "orden": 6,
           "title": "Domar al azar - Parte 6",
-          "subtitle": "Anécdotas, mitos y verdades insólitas sobre el origen del seguro",
+          "subtitle": "An&#233;cdotas, mitos y verdades ins&#243;litas sobre el origen del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-al-azar-parte-6",
           "post_date": "2026-12-06",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!RB_V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde2934cc-ed3b-4020-b46f-211f6972d5cb_1376x768.png",
-          "wordcount": 1214
+          "wordcount": 0
         },
         {
           "orden": 7,
           "title": "Domar al azar - Parte 7",
-          "subtitle": "Anécdotas, estafas y apuestas en los orígenes del seguro",
+          "subtitle": "An&#233;cdotas, estafas y apuestas en los or&#237;genes del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-al-azar-parte-7",
           "post_date": "2026-12-07",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!E_jP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5cc1b0d8-349d-4bf4-a62d-b04b6a35127f_1376x768.png",
-          "wordcount": 1243
+          "wordcount": 0
         }
       ]
     },
@@ -3619,11 +3619,11 @@
         {
           "orden": 14,
           "title": "Chamatkarharuko ratna - Gema de los milagros",
-          "subtitle": "Una historia real o ficticia. ¿Importa?",
+          "subtitle": "Una historia real o ficticia. &#191;Importa?",
           "url": "https://culiojortazar.substack.com/p/chamatkarharuko-ratna-gema-de-los",
           "post_date": "2026-12-08",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!sYJ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11787d19-35b2-4935-bc07-7c3d5e061486_1344x756.png",
-          "wordcount": 1715
+          "wordcount": 0
         }
       ]
     }
