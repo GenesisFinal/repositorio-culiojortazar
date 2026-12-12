@@ -1,3 +1,5 @@
+![El Substack de Culio Jortázar](web/assets/banner.jpg)
+
 # Repositorio Interactivo — El Substack de Culio Jortázar (`@culiojortazar`)
 
 Sitio estático interactivo que centraliza:
