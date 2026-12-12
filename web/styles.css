@@ -72,18 +72,18 @@ a:hover {
 .brand-row {
   display: flex;
   align-items: center;
-  gap: 18px;
+  gap: 22px;
 }
 
 .brand-logo {
-  width: 108px;
-  height: 108px;
+  width: 140px;
+  height: 140px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid var(--border);
-  box-shadow: 0 6px 18px rgba(24, 23, 21, 0.14);
+  box-shadow: 0 8px 22px rgba(24, 23, 21, 0.15);
   flex-shrink: 0;
-  background: #1d2834;
+  background: var(--surface);
 }
 
 .brand-kicker {
@@ -1160,8 +1160,8 @@ a:hover {
 /* RESPONSIVE */
 @media (max-width: 780px) {
   .brand-logo {
-    width: 85px;
-    height: 85px;
+    width: 104px;
+    height: 104px;
   }
   .efem-result-inner {
     grid-template-columns: 1fr;
