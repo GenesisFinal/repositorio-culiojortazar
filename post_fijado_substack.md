@@ -6,7 +6,7 @@ Si llegaste hace poco -o si buscás un texto puntual sin tener que rastrear mese
 
 Para que puedas elegir cualquier día del calendario o filtrar por serie temática con su descripción y sus entregas ordenadas, armamos un **Repositorio Interactivo** que se sincroniza automáticamente cada vez que sale una publicación nueva:
 
-👉 **Abrir el Repositorio Interactivo:** `https://<TU-USUARIO>.github.io/repositorio-culiojortazar/` *(reemplazar por la URL definitiva tras activar GitHub Pages)*
+👉 **Abrir el Repositorio Interactivo:** https://genesisfinal.github.io/repositorio-culiojortazar/
 
 ---
 
