@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T23:38:16Z",
+  "updated_at": "2026-12-12T04:32:26Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -27,7 +27,7 @@
     "total_efemerides": 254,
     "total_series": 6,
     "total_articulos_series": 79,
-    "total_proximamente": 2
+    "total_proximamente": 20
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -3630,6 +3630,16 @@
   ],
   "proximamente": [
     {
+      "id": "prox-paradoja-san-petersburgo",
+      "titulo": "La moneda que prometía el infinito (Paradoja de San Petersburgo)",
+      "tipo": "Especial unitario",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2026-12-12",
+      "fecha_fin": "",
+      "entregas_previstas": 1,
+      "adelanto": "Trescientos años persiguiendo un juego de cara o cruz con valor esperado infinito que nadie acepta pagar caro: la paradoja que obligó a inventar la utilidad esperada."
+    },
+    {
       "id": "prox-mito-pozo-agua",
       "titulo": "El mito del pozo que buscaba agua",
       "tipo": "Especial unitario",
@@ -3640,6 +3650,16 @@
       "adelanto": "Una investigación sobre el origen real de una de las leyendas técnicas y económicas más repetidas, contrastando el relato popular con la evidencia documental."
     },
     {
+      "id": "prox-malditas-matematicas",
+      "titulo": "Malditas Matemáticas: La lista de Hilbert y los Problemas del Milenio",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2026-12-18",
+      "fecha_fin": "2026-12-20",
+      "entregas_previstas": 3,
+      "adelanto": "Del desafío de 1900 que terminó creando la computadora por accidente hasta los acertijos de un millón de dólares que todavía mantienen en jaque a la matemática."
+    },
+    {
       "id": "prox-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
       "tipo": "Serie",
@@ -3648,6 +3668,166 @@
       "fecha_fin": "2027-01-05",
       "entregas_previstas": 3,
       "adelanto": "Tres entregas que corren el velo cinematográfico del asalto al Banco Río de Acassuso (2006) para analizar su arquitectura operativa, los seguros, la causa judicial y las secuelas menos contadas."
+    },
+    {
+      "id": "prox-anibal-gordon",
+      "titulo": "Aníbal Gordon, la franquicia del plomo",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-01-15",
+      "fecha_fin": "2027-01-21",
+      "entregas_previstas": 7,
+      "adelanto": "Del robo al banco de Bariloche y el indulto del Devotazo a la Triple A, Automotores Orletti, el robo al Museo de Bellas Artes y el Estado paralelo argentino."
+    },
+    {
+      "id": "prox-ltcm-1998",
+      "titulo": "Cuando dos Nobel casi quiebran el mundo (LTCM 1998)",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-01-25",
+      "fecha_fin": "2027-01-27",
+      "entregas_previstas": 3,
+      "adelanto": "De las mesas de bonos a la máquina perfecta de Greenwich, la ceguera de la campana de Gauss, el viernes negro de Moscú y el rescate que anticipó 2008."
+    },
+    {
+      "id": "prox-thorp-y-shannon",
+      "titulo": "La computadora en el zapato: Edward Thorp y Claude Shannon",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-02-01",
+      "fecha_fin": "2027-02-03",
+      "entregas_previstas": 3,
+      "adelanto": "Dos genios del MIT, doce transistores para vencer a la ruleta, conteo de cartas en Las Vegas, veinte años invicto en Wall Street y la detección temprana del fraude de Madoff."
+    },
+    {
+      "id": "prox-operacion-garibaldi",
+      "titulo": "Operación Garibaldi: la captura de Adolf Eichmann",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-02-10",
+      "fecha_fin": "2027-02-13",
+      "entregas_previstas": 4,
+      "adelanto": "Pasaportes de la Cruz Roja, un cine de barrio en Olivos, un padre ciego, la emboscada en San Fernando, el vuelo desde Ezeiza y la crisis diplomática en la ONU."
+    },
+    {
+      "id": "prox-enron-y-andersen",
+      "titulo": "Enron, la fábrica de humo: Contabilidad Star Wars",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-02-24",
+      "fecha_fin": "2027-02-28",
+      "entregas_previstas": 5,
+      "adelanto": "Cómo cobrar hoy las ganancias imaginarias de veinte años, esconder deuda en sociedades con nombres de películas y arrastrar a la quiebra a una de las cinco grandes auditoras del mundo."
+    },
+    {
+      "id": "prox-grandes-naufragios",
+      "titulo": "Grandes Naufragios Modernos",
+      "tipo": "Serie",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "fecha_estreno": "2027-03-04",
+      "fecha_fin": "2027-03-09",
+      "entregas_previstas": 6,
+      "adelanto": "Seis catástrofes marítimas —Andrea Doria, Herald of Free Enterprise, Estonia, Prestige, Costa Concordia y El Faro— donde el mar cobró cada atajo de diseño y operación."
+    },
+    {
+      "id": "prox-rio-tercero",
+      "titulo": "Río Tercero y el tráfico de armas (1991-1995)",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-03-15",
+      "fecha_fin": "2027-03-19",
+      "entregas_previstas": 5,
+      "adelanto": "Volar una ciudad para cuadrar un inventario: decretos secretos, embarques clandestinos a Croacia y Ecuador, y las explosiones del 3 de noviembre de 1995 en la Fábrica Militar."
+    },
+    {
+      "id": "prox-gen-egoista",
+      "titulo": "El gen egoísta, cincuenta años después (1976-2026)",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2027-03-23",
+      "fecha_fin": "2027-03-27",
+      "entregas_previstas": 5,
+      "adelanto": "Un apagón en Oxford, máquinas de supervivencia, teoría de juegos evolutiva, el nacimiento de los memes y cinco décadas de debate científico tras el libro de Richard Dawkins."
+    },
+    {
+      "id": "prox-carl-gauss",
+      "titulo": "El príncipe de los números: vida, secretos y fortuna de Carl Friedrich Gauss",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2027-03-29",
+      "fecha_fin": "2027-04-02",
+      "entregas_previstas": 5,
+      "adelanto": "El niño que corrigió un jornal a los tres años, descubrió planetas con mínimos cuadrados, administró fondos de viudas con rigor actuarial y murió silenciosamente millonario."
+    },
+    {
+      "id": "prox-banco-inglaterra-1797",
+      "titulo": "El día que Inglaterra apagó el oro (1797-1825)",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-04-05",
+      "fecha_fin": "2027-04-07",
+      "entregas_previstas": 3,
+      "adelanto": "Un desembarco francés improvisado en Gales desató una corrida bancaria que forzó al Banco de Inglaterra a suspender la convertibilidad en oro durante veinticuatro años."
+    },
+    {
+      "id": "prox-miercoles-negro-1992",
+      "titulo": "Quebrar la libra esterlina — El Miércoles Negro de 1992",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-04-08",
+      "fecha_fin": "2027-04-10",
+      "entregas_previstas": 3,
+      "adelanto": "La jaula monetaria alemana en la que Londres se encerró sola y la jornada en que George Soros y Stanley Druckenmiller forzaron la salida británica del Sistema Monetario Europeo."
+    },
+    {
+      "id": "prox-golpes-argentina-siglo-xx",
+      "titulo": "Golpear la puerta del cuartel: los golpes de Estado en la Argentina del siglo XX",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-04-13",
+      "fecha_fin": "2027-04-20",
+      "entregas_previstas": 8,
+      "adelanto": "Ocho entregas desde los 600 cadetes de 1930, 1943, 1955, 1962, 1966 y 1976 hasta Malvinas, el Juicio a las Juntas de 1985 y el cierre definitivo del ciclo golpista en 1990."
+    },
+    {
+      "id": "prox-la-anonima",
+      "titulo": "Dueños del aislamiento, de los barcos a la góndola: La Anónima",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-04-23",
+      "fecha_fin": "2027-04-24",
+      "entregas_previstas": 2,
+      "adelanto": "Cómo dos familias armaron en 1908 un monopolio logístico de barcos, estancias y almacenes en la Patagonia que evolucionó hasta convertirse en uno de los gigantes del retail argentino."
+    },
+    {
+      "id": "prox-patagonia-tragica",
+      "titulo": "Velas, lana y Mauser — La Patagonia Trágica",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-04-26",
+      "fecha_fin": "2027-04-28",
+      "entregas_previstas": 3,
+      "adelanto": "La economía de la lana, el latifundio austral, el pacto incumplido de los estancieros y los fusilamientos de 1921 en Santa Cruz analizados desde sus causas económicas y políticas."
+    },
+    {
+      "id": "prox-los-tres-sancor",
+      "titulo": "El mismo apellido, tres balances: Los tres SanCor",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-05-03",
+      "fecha_fin": "2027-05-04",
+      "entregas_previstas": 2,
+      "adelanto": "La madre láctea de Sunchales que quebró y los hijos que reinan: cómo del mismo tronco cooperativo nacieron la láctea en crisis, el gigante asegurador y la prepaga líder."
+    },
+    {
+      "id": "prox-aca",
+      "titulo": "ACA, el gigante sin dueño: la cooperativa que juega en Primera",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-05-27",
+      "fecha_fin": "2027-05-28",
+      "entregas_previstas": 2,
+      "adelanto": "Cómo once cooperativas de pueblo desafiaron a las cerealeras multinacionales y construyeron un imperio agroindustrial, portuario y asegurador sin dueño individual."
     }
   ]
 }

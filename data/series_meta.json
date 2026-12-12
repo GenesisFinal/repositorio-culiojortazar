@@ -9,6 +9,19 @@
   },
   "proximamente": [
     {
+      "id": "prox-paradoja-san-petersburgo",
+      "titulo": "La moneda que prometía el infinito (Paradoja de San Petersburgo)",
+      "tipo": "Especial unitario",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2026-12-12",
+      "entregas_previstas": 1,
+      "adelanto": "Trescientos años persiguiendo un juego de cara o cruz con valor esperado infinito que nadie acepta pagar caro: la paradoja que obligó a inventar la utilidad esperada.",
+      "match_publicado": {
+        "slugs": ["la-moneda-que-prometia-el-infinito"],
+        "slug_prefixes": []
+      }
+    },
+    {
       "id": "prox-mito-pozo-agua",
       "titulo": "El mito del pozo que buscaba agua",
       "tipo": "Especial unitario",
@@ -19,6 +32,20 @@
       "match_publicado": {
         "slugs": ["el-mito-del-pozo-que-buscaba-agua"],
         "slug_prefixes": []
+      }
+    },
+    {
+      "id": "prox-malditas-matematicas",
+      "titulo": "Malditas Matemáticas: La lista de Hilbert y los Problemas del Milenio",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2026-12-18",
+      "fecha_fin": "2026-12-20",
+      "entregas_previstas": 3,
+      "adelanto": "Del desafío de 1900 que terminó creando la computadora por accidente hasta los acertijos de un millón de dólares que todavía mantienen en jaque a la matemática.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["malditas-matematicas-"]
       }
     },
     {
@@ -33,6 +60,230 @@
       "match_publicado": {
         "slugs": [],
         "slug_prefixes": ["el-robo-del-siglo"]
+      }
+    },
+    {
+      "id": "prox-anibal-gordon",
+      "titulo": "Aníbal Gordon, la franquicia del plomo",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-01-15",
+      "fecha_fin": "2027-01-21",
+      "entregas_previstas": 7,
+      "adelanto": "Del robo al banco de Bariloche y el indulto del Devotazo a la Triple A, Automotores Orletti, el robo al Museo de Bellas Artes y el Estado paralelo argentino.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["anibal-gordon-la-franquicia-del-plomo"]
+      }
+    },
+    {
+      "id": "prox-ltcm-1998",
+      "titulo": "Cuando dos Nobel casi quiebran el mundo (LTCM 1998)",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-01-25",
+      "fecha_fin": "2027-01-27",
+      "entregas_previstas": 3,
+      "adelanto": "De las mesas de bonos a la máquina perfecta de Greenwich, la ceguera de la campana de Gauss, el viernes negro de Moscú y el rescate que anticipó 2008.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["cuando-dos-nobel-casi-quiebran-el"]
+      }
+    },
+    {
+      "id": "prox-thorp-y-shannon",
+      "titulo": "La computadora en el zapato: Edward Thorp y Claude Shannon",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-02-01",
+      "fecha_fin": "2027-02-03",
+      "entregas_previstas": 3,
+      "adelanto": "Dos genios del MIT, doce transistores para vencer a la ruleta, conteo de cartas en Las Vegas, veinte años invicto en Wall Street y la detección temprana del fraude de Madoff.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["la-computadora-en-el-zapato-"]
+      }
+    },
+    {
+      "id": "prox-operacion-garibaldi",
+      "titulo": "Operación Garibaldi: la captura de Adolf Eichmann",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-02-10",
+      "fecha_fin": "2027-02-13",
+      "entregas_previstas": 4,
+      "adelanto": "Pasaportes de la Cruz Roja, un cine de barrio en Olivos, un padre ciego, la emboscada en San Fernando, el vuelo desde Ezeiza y la crisis diplomática en la ONU.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["caceria-en-la-calle-garibaldi-"]
+      }
+    },
+    {
+      "id": "prox-enron-y-andersen",
+      "titulo": "Enron, la fábrica de humo: Contabilidad Star Wars",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-02-24",
+      "fecha_fin": "2027-02-28",
+      "entregas_previstas": 5,
+      "adelanto": "Cómo cobrar hoy las ganancias imaginarias de veinte años, esconder deuda en sociedades con nombres de películas y arrastrar a la quiebra a una de las cinco grandes auditoras del mundo.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["enron-la-fabrica-de-humo-"]
+      }
+    },
+    {
+      "id": "prox-grandes-naufragios",
+      "titulo": "Grandes Naufragios Modernos",
+      "tipo": "Serie",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "fecha_estreno": "2027-03-04",
+      "fecha_fin": "2027-03-09",
+      "entregas_previstas": 6,
+      "adelanto": "Seis catástrofes marítimas —Andrea Doria, Herald of Free Enterprise, Estonia, Prestige, Costa Concordia y El Faro— donde el mar cobró cada atajo de diseño y operación.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["grandes-naufragios-modernos-"]
+      }
+    },
+    {
+      "id": "prox-rio-tercero",
+      "titulo": "Río Tercero y el tráfico de armas (1991-1995)",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-03-15",
+      "fecha_fin": "2027-03-19",
+      "entregas_previstas": 5,
+      "adelanto": "Volar una ciudad para cuadrar un inventario: decretos secretos, embarques clandestinos a Croacia y Ecuador, y las explosiones del 3 de noviembre de 1995 en la Fábrica Militar.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["rio-tercero-y-el-trafico-de-armas-"]
+      }
+    },
+    {
+      "id": "prox-gen-egoista",
+      "titulo": "El gen egoísta, cincuenta años después (1976-2026)",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2027-03-23",
+      "fecha_fin": "2027-03-27",
+      "entregas_previstas": 5,
+      "adelanto": "Un apagón en Oxford, máquinas de supervivencia, teoría de juegos evolutiva, el nacimiento de los memes y cinco décadas de debate científico tras el libro de Richard Dawkins.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["el-gen-egoista-cincuenta-anos-despues-"]
+      }
+    },
+    {
+      "id": "prox-carl-gauss",
+      "titulo": "El príncipe de los números: vida, secretos y fortuna de Carl Friedrich Gauss",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2027-03-29",
+      "fecha_fin": "2027-04-02",
+      "entregas_previstas": 5,
+      "adelanto": "El niño que corrigió un jornal a los tres años, descubrió planetas con mínimos cuadrados, administró fondos de viudas con rigor actuarial y murió silenciosamente millonario.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["vida-secretos-y-fortuna-de-carl-friedrich-gauss-"]
+      }
+    },
+    {
+      "id": "prox-banco-inglaterra-1797",
+      "titulo": "El día que Inglaterra apagó el oro (1797-1825)",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-04-05",
+      "fecha_fin": "2027-04-07",
+      "entregas_previstas": 3,
+      "adelanto": "Un desembarco francés improvisado en Gales desató una corrida bancaria que forzó al Banco de Inglaterra a suspender la convertibilidad en oro durante veinticuatro años.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["el-dia-que-inglaterra-apago-el-oro-"]
+      }
+    },
+    {
+      "id": "prox-miercoles-negro-1992",
+      "titulo": "Quebrar la libra esterlina — El Miércoles Negro de 1992",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-04-08",
+      "fecha_fin": "2027-04-10",
+      "entregas_previstas": 3,
+      "adelanto": "La jaula monetaria alemana en la que Londres se encerró sola y la jornada en que George Soros y Stanley Druckenmiller forzaron la salida británica del Sistema Monetario Europeo.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["quebrar-la-libra-esterlina-el-miercoles-"]
+      }
+    },
+    {
+      "id": "prox-golpes-argentina-siglo-xx",
+      "titulo": "Golpear la puerta del cuartel: los golpes de Estado en la Argentina del siglo XX",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-04-13",
+      "fecha_fin": "2027-04-20",
+      "entregas_previstas": 8,
+      "adelanto": "Ocho entregas desde los 600 cadetes de 1930, 1943, 1955, 1962, 1966 y 1976 hasta Malvinas, el Juicio a las Juntas de 1985 y el cierre definitivo del ciclo golpista en 1990.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["golpear-la-puerta-del-cuartel-"]
+      }
+    },
+    {
+      "id": "prox-la-anonima",
+      "titulo": "Dueños del aislamiento, de los barcos a la góndola: La Anónima",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-04-23",
+      "fecha_fin": "2027-04-24",
+      "entregas_previstas": 2,
+      "adelanto": "Cómo dos familias armaron en 1908 un monopolio logístico de barcos, estancias y almacenes en la Patagonia que evolucionó hasta convertirse en uno de los gigantes del retail argentino.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["duenos-del-aislamiento-de-los-barcos"]
+      }
+    },
+    {
+      "id": "prox-patagonia-tragica",
+      "titulo": "Velas, lana y Mauser — La Patagonia Trágica",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-04-26",
+      "fecha_fin": "2027-04-28",
+      "entregas_previstas": 3,
+      "adelanto": "La economía de la lana, el latifundio austral, el pacto incumplido de los estancieros y los fusilamientos de 1921 en Santa Cruz analizados desde sus causas económicas y políticas.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["velas-lana-y-mauser-"]
+      }
+    },
+    {
+      "id": "prox-los-tres-sancor",
+      "titulo": "El mismo apellido, tres balances: Los tres SanCor",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-05-03",
+      "fecha_fin": "2027-05-04",
+      "entregas_previstas": 2,
+      "adelanto": "La madre láctea de Sunchales que quebró y los hijos que reinan: cómo del mismo tronco cooperativo nacieron la láctea en crisis, el gigante asegurador y la prepaga líder.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["el-mismo-apellido-tres-balances-"]
+      }
+    },
+    {
+      "id": "prox-aca",
+      "titulo": "ACA, el gigante sin dueño: la cooperativa que juega en Primera",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-05-27",
+      "fecha_fin": "2027-05-28",
+      "entregas_previstas": 2,
+      "adelanto": "Cómo once cooperativas de pueblo desafiaron a las cerealeras multinacionales y construyeron un imperio agroindustrial, portuario y asegurador sin dueño individual.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": ["aca-el-gigante-sin-dueno-"]
       }
     }
   ],
@@ -127,6 +378,20 @@
       }
     },
     {
+      "id": "malditas-matematicas",
+      "titulo": "Malditas Matemáticas: La lista de Hilbert y los Problemas del Milenio",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Tres entregas sobre la lista de 23 problemas que David Hilbert lanzó en París en 1900 y su herencia en los siete Problemas del Milenio de un millón de dólares.",
+      "por_que_es_interesante": "Muestra cómo intentar resolver acertijos puramente abstractos terminó alumbrando la computación moderna, la criptografía y los límites mismos del conocimiento.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["malditas-matematicas-"],
+        "title_prefixes": ["malditas matemáticas", "malditas matematicas"],
+        "slugs": []
+      }
+    },
+    {
       "id": "el-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
       "eje_tematico": "Historia Argentina y Crónica Forense",
@@ -141,72 +406,226 @@
       }
     },
     {
-      "id": "enron-y-andersen",
-      "titulo": "Enron y Arthur Andersen: la contabilidad como ficción",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "descripcion": "Anatomía del mayor fraude corporativo de comienzos del siglo XXI y la implosión simultánea de una de las cinco grandes auditoras del mundo.",
-      "por_que_es_interesante": "Muestra cómo sociedades fuera de balance, contabilidad mark-to-market y conflictos de auditoría pueden evaporar decenas de miles de millones en semanas.",
+      "id": "anibal-gordon",
+      "titulo": "Aníbal Gordon, la franquicia del plomo",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Siete entregas que reconstruyen la trama criminal y parapolicial de Aníbal Gordon: del delito común y el indulto de 1973 a la Triple A, Automotores Orletti, el Plan Cóndor y el Estado paralelo.",
+      "por_que_es_interesante": "Audita con documentos judiciales y archivo periodístico la zona gris donde convergieron crimen organizado, inteligencia estatal e impunidad.",
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["enron"],
-        "title_prefixes": ["enron"],
+        "slug_prefixes": ["anibal-gordon-"],
+        "title_prefixes": ["aníbal gordon", "anibal gordon"],
         "slugs": []
       }
     },
     {
       "id": "ltcm-1998",
-      "titulo": "Long-Term Capital Management (1998)",
+      "titulo": "Cuando dos Nobel casi quiebran el mundo (LTCM 1998)",
       "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "descripcion": "El auge y derrumbe del fondo gestionado por premios Nobel de Economía que estuvo a horas de paralizar el sistema financiero mundial.",
+      "descripcion": "El auge y derrumbe del fondo Long-Term Capital Management, gestionado por premios Nobel de Economía, que estuvo a horas de paralizar el sistema financiero mundial.",
       "por_que_es_interesante": "La lección definitiva sobre el peligro de confundir elegancia matemática con control del riesgo de cola y liquidez.",
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["ltcm", "long-term-capital"],
-        "title_prefixes": ["ltcm", "long-term capital"],
+        "slug_prefixes": ["cuando-dos-nobel-casi-quiebran-el", "ltcm"],
+        "title_prefixes": ["cuando dos nobel casi quiebran el mundo"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "thorp-y-shannon",
+      "titulo": "La computadora en el zapato: Edward Thorp y Claude Shannon",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Tres entregas sobre los dos matemáticos del MIT que construyeron una computadora oculta para vencer a la ruleta, quebraron el blackjack y revolucionaron la gestión cuantitativa en Wall Street.",
+      "por_que_es_interesante": "Conecta teoría de la información, criterio de Kelly, casinos y mercados financieros reales en una historia vertiginosa y rigurosa.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["la-computadora-en-el-zapato-"],
+        "title_prefixes": ["la computadora en el zapato"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "operacion-garibaldi",
+      "titulo": "Operación Garibaldi: la captura de Adolf Eichmann",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Crónica en cuatro entregas del rastreo, secuestro en San Fernando y traslado clandestino a Israel de Adolf Eichmann en 1960, junto al choque diplomático en la ONU.",
+      "por_que_es_interesante": "Reconstruye con precisión operativa el rol olvidado de Lothar Hermann, el fiscal Fritz Bauer y los detalles logísticos de la operación en el conurbano bonaerense.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["caceria-en-la-calle-garibaldi-", "operacion-garibaldi-"],
+        "title_prefixes": ["operación garibaldi", "operacion garibaldi", "cacería en la calle garibaldi"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "enron-y-andersen",
+      "titulo": "Enron, la fábrica de humo: Contabilidad Star Wars",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Anatomía en cinco entregas del mayor fraude corporativo de comienzos del siglo XXI y la implosión simultánea de Arthur Andersen, una de las cinco grandes auditoras del mundo.",
+      "por_que_es_interesante": "Muestra cómo sociedades fuera de balance, contabilidad mark-to-market y conflictos de auditoría pueden evaporar decenas de miles de millones en semanas.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["enron-"],
+        "title_prefixes": ["enron"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "grandes-naufragios",
+      "titulo": "Grandes Naufragios Modernos",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "descripcion": "Crónica técnica y humana en seis entregas de los siniestros marítimos modernos que transformaron el diseño naval, la estabilidad de buques y los protocolos de evacuación.",
+      "por_que_es_interesante": "Combina narrativa de alto voltaje con ingeniería naval, seguros marítimos y análisis forense de decisiones críticas en el puente de mando.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["grandes-naufragios-"],
+        "title_prefixes": ["grandes naufragios"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "rio-tercero",
+      "titulo": "Río Tercero y el tráfico de armas (1991-1995)",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Cinco entregas sobre la venta ilegal de armamento argentino a Croacia y Ecuador y las explosiones intencionales de la Fábrica Militar de Río Tercero en 1995.",
+      "por_que_es_interesante": "Sigue el rastro documental de decretos, inventarios faltantes y peritajes que demostraron cómo se intentó borrar un delito estatal haciendo estallar una ciudad.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["rio-tercero-y-el-trafico-de-armas-"],
+        "title_prefixes": ["río tercero", "rio tercero"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "gen-egoista",
+      "titulo": "El gen egoísta, cincuenta años después (1976-2026)",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Cinco entregas revisando la obra más influyente de Richard Dawkins a medio siglo de su publicación: selección genética, altruismo, teoría de juegos y memes.",
+      "por_que_es_interesante": "Explica qué resistió cincuenta años de biología evolutiva y qué malentendidos rodearon a una metáfora que cambió la divulgación científica.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["el-gen-egoista-"],
+        "title_prefixes": ["el gen egoísta", "el gen egoista"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "carl-gauss",
+      "titulo": "El príncipe de los números: Carl Friedrich Gauss",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Biografía en cinco entregas del matemático más influyente de la era moderna, recorriendo sus descubrimientos, su carácter reservado, su trabajo actuarial y su inesperada fortuna personal.",
+      "por_que_es_interesante": "Revela al Gauss poco contado: no solo el genio abstracto, sino el calculista obsesivo que aplicó estadística a la astronomía, el magnetismo y las inversiones.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["vida-secretos-y-fortuna-de-carl-friedrich-gauss-"],
+        "title_prefixes": ["el príncipe de los números", "el principe de los numeros"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "banco-inglaterra-1797",
+      "titulo": "El día que Inglaterra apagó el oro (1797-1825)",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Tres entregas sobre la suspensión de pagos en oro del Banco de Inglaterra durante las guerras napoleónicas y el nacimiento del debate moderno sobre moneda fiduciaria e inflación.",
+      "por_que_es_interesante": "Demuestra que casi todos los dilemas actuales sobre bancos centrales, corridas y emisión monetaria ya se discutieron en Londres hace más de dos siglos.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["el-dia-que-inglaterra-apago-el-oro-"],
+        "title_prefixes": ["el día que inglaterra apagó el oro", "el dia que inglaterra apago el oro"],
         "slugs": []
       }
     },
     {
       "id": "miercoles-negro-1992",
-      "titulo": "Miércoles Negro (1992): la apuesta contra la libra",
+      "titulo": "Quebrar la libra esterlina — El Miércoles Negro de 1992",
       "eje_tematico": "Finanzas, Riesgo y Probabilidad",
       "descripcion": "Cómo George Soros, Stanley Druckenmiller y el mercado de divisas quebraron la paridad de la libra esterlina frente al Banco de Inglaterra en una sola jornada.",
       "por_que_es_interesante": "Retrata con precisión macroeconómica el choque entre política cambiaria rígida y especulación con asimetría casi perfecta.",
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["miercoles-negro"],
-        "title_prefixes": ["miércoles negro", "miercoles negro"],
+        "slug_prefixes": ["quebrar-la-libra-esterlina-", "miercoles-negro"],
+        "title_prefixes": ["quebrar la libra esterlina", "miércoles negro", "miercoles negro"],
         "slugs": []
       }
     },
     {
       "id": "golpes-argentina-siglo-xx",
-      "titulo": "Los golpes de Estado en la Argentina del siglo XX",
+      "titulo": "Golpear la puerta del cuartel: los golpes de Estado en la Argentina del siglo XX",
       "eje_tematico": "Historia Argentina y Crónica Forense",
-      "descripcion": "Recorrido sistemático por las rupturas institucionales argentinas desde 1930 hasta 1976, sus coaliciones civiles y militares, sus programas económicos y sus consecuencias de largo plazo.",
+      "descripcion": "Recorrido sistemático en ocho entregas por las rupturas institucionales argentinas desde 1930 hasta 1976, Malvinas, el Juicio a las Juntas y el cierre definitivo del ciclo golpista en 1990.",
       "por_que_es_interesante": "Permite leer en perspectiva comparada el patrón de inestabilidad institucional que marcó la historia política y económica del país.",
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["golpes-de-estado", "golpes-argentina"],
-        "title_prefixes": ["golpes de estado", "los golpes de estado"],
+        "slug_prefixes": ["golpear-la-puerta-del-cuartel-", "golpes-de-estado", "golpes-argentina"],
+        "title_prefixes": ["golpear la puerta del cuartel", "golpes de estado", "los golpes de estado"],
         "slugs": []
       }
     },
     {
-      "id": "grandes-naufragios",
-      "titulo": "Grandes Naufragios de la Historia",
-      "eje_tematico": "Ingeniería Forense y Catástrofes",
-      "descripcion": "Crónica técnica y humana de los siniestros marítimos que transformaron el diseño naval, las comunicaciones en el mar y el derecho marítimo internacional.",
-      "por_que_es_interesante": "Combina narrativa de alto voltaje con análisis de estabilidad, metalurgia, protocolos de evacuación y seguros marítimos.",
+      "id": "la-anonima",
+      "titulo": "Dueños del aislamiento, de los barcos a la góndola: La Anónima",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Dos entregas sobre cómo la Sociedad Anónima Importadora y Exportadora de la Patagonia construyó desde 1908 un imperio logístico y comercial en el extremo sur argentino.",
+      "por_que_es_interesante": "Explora la historia empresaria real detrás de una firma centenaria que sobrevivió a guerras mundiales, crisis cambiarias y cambios de régimen.",
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["grandes-naufragios"],
-        "title_prefixes": ["grandes naufragios"],
+        "slug_prefixes": ["duenos-del-aislamiento-de-los-barcos"],
+        "title_prefixes": ["dueños del aislamiento", "duenos del aislamiento"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "patagonia-tragica",
+      "titulo": "Velas, lana y Mauser — La Patagonia Trágica",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Tres entregas sobre las huelgas rurales de Santa Cruz de 1920-1921, el derrumbe del precio internacional de la lana y la represión militar en la estepa.",
+      "por_que_es_interesante": "Contextualiza los fusilamientos patagónicos desde el cruce entre estructura latifundista, shock de commodities de posguerra y decisión política.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["velas-lana-y-mauser-"],
+        "title_prefixes": ["velas, lana y mauser", "la patagonia trágica"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "los-tres-sancor",
+      "titulo": "El mismo apellido, tres balances: Los tres SanCor",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Dos entregas sobre la bifurcación histórica del universo SanCor: por qué la cooperativa láctea entró en crisis crónica mientras Sancor Seguros y SanCor Salud se convirtieron en líderes.",
+      "por_que_es_interesante": "Un caso de estudio revelador sobre gobierno corporativo, estructura de capital y gestión de riesgo en tres empresas nacidas del mismo origen.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["el-mismo-apellido-tres-balances-"],
+        "title_prefixes": ["el mismo apellido, tres balances", "los tres sancor"],
+        "slugs": []
+      }
+    },
+    {
+      "id": "aca",
+      "titulo": "ACA, el gigante sin dueño: la cooperativa que juega en Primera",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Dos entregas sobre la Asociación de Cooperativas Argentinas: cómo once cooperativas fundadas en 1922 armaron una multinacional agroindustrial, portuaria y aseguradora sin capitalista único.",
+      "por_que_es_interesante": "Explica cómo funciona en la práctica una arquitectura cooperativa de segundo grado capaz de competir de igual a igual con gigantes globales.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": ["aca-el-gigante-sin-dueno-"],
+        "title_prefixes": ["aca, el gigante sin dueño", "la multinacional sin dueño"],
         "slugs": []
       }
     },
@@ -222,6 +641,8 @@
         "slug_prefixes": [],
         "title_prefixes": [],
         "slugs": [
+          "la-moneda-que-prometia-el-infinito",
+          "el-mito-del-pozo-que-buscaba-agua",
           "chamatkarharuko-ratna-gema-de-los",
           "la-trampa-de-los-siglos-redondos",
           "el-margen-mas-caro-de-la-historia",
