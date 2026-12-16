@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:44:05Z",
+  "updated_at": "2026-12-16T06:05:04Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,11 +23,11 @@
     3
   ],
   "stats": {
-    "total_posts": 333,
-    "total_efemerides": 254,
+    "total_posts": 334,
+    "total_efemerides": 252,
     "total_series": 6,
-    "total_articulos_series": 79,
-    "total_proximamente": 20
+    "total_articulos_series": 81,
+    "total_proximamente": 18
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -36,6 +36,39 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "12-14": {
+      "key": "12-14",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 14,
+      "title": "Efemérides del 14 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-14-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Wom8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb968beb0-1c7c-4448-a6da-38f9b0ed6d0b_1376x768.jpeg",
+      "post_date": "2026-12-14"
+    },
+    "12-13": {
+      "key": "12-13",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 13,
+      "title": "Efemérides del 13 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-13-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!npLN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c9f4f0b-4bac-4458-9887-705d0e63d605_1376x768.jpeg",
+      "post_date": "2026-12-13"
+    },
+    "12-12": {
+      "key": "12-12",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 12,
+      "title": "Efemérides del 12 de diciembre",
+      "subtitle": "El saber no ocupa lugar",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-12-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!15hB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f27c9d3-aa43-4cba-a146-8e31e3c07558_1376x768.jpeg",
+      "post_date": "2026-12-12"
+    },
     "12-11": {
       "key": "12-11",
       "month": 12,
@@ -101,6 +134,17 @@
       "url": "https://culiojortazar.substack.com/p/efemerides-del-6-de-diciembre",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!Y13c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcf4fbee-ae52-468e-bdfd-172853f46bce_1376x768.jpeg",
       "post_date": "2026-12-06"
+    },
+    "12-15": {
+      "key": "12-15",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 15,
+      "title": "Efemérides del 15 de diciembre",
+      "subtitle": "El saber no ocupa lugar",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-15-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!X55f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ed2ed29-ead2-4346-a415-84861bb70e03_1376x768.jpeg",
+      "post_date": "2026-12-05"
     },
     "12-05": {
       "key": "12-05",
@@ -2763,72 +2807,6 @@
       "url": "https://culiojortazar.substack.com/p/efemerides-del-7-de-abril",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!2Wsh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F435a12bd-92c7-4494-ae06-79cf9d64e7af_2816x1536.png",
       "post_date": "2026-04-07"
-    },
-    "04-06": {
-      "key": "04-06",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 6,
-      "title": "Efemérides del 6 de abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-6-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!UANU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fee30177b-8c27-477e-a097-e5100c9aeda9_2048x2048.png",
-      "post_date": "2026-04-06"
-    },
-    "04-05": {
-      "key": "04-05",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 5,
-      "title": "Efemérides del 5 de abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-5-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!yNRl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8cea2435-987d-45f8-a2e9-2b9b52a0ddf2_2048x2048.png",
-      "post_date": "2026-04-05"
-    },
-    "04-04": {
-      "key": "04-04",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 4,
-      "title": "Efemérides del 4 de abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-4-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!j5wj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e533515-6171-408a-bbdb-a0b3d2a80122_2816x1536.png",
-      "post_date": "2026-04-04"
-    },
-    "04-03": {
-      "key": "04-03",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 3,
-      "title": "Efemérides del 3 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-3-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!TVtd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8932d2f1-a273-44d6-bec5-f38bfb8ca6ca_2048x2048.png",
-      "post_date": "2026-04-03"
-    },
-    "04-02": {
-      "key": "04-02",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 2,
-      "title": "Efemérides del 2 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-2-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Ro5O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff344aebd-3776-4c66-8cd1-7dc102770f97_2816x1536.png",
-      "post_date": "2026-04-02"
-    },
-    "04-01": {
-      "key": "04-01",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 1,
-      "title": "Efemérides del 1 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-1-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!BAOQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cf8eecf-b632-46f2-aec5-a244d54796c1_2816x1536.png",
-      "post_date": "2026-04-01"
     }
   },
   "series": [
@@ -2847,20 +2825,20 @@
         {
           "orden": 1,
           "title": "Domar el azar - Parte 1",
-          "subtitle": "An&#233;cdotas, estafas y apuestas en los or&#237;genes del seguro",
+          "subtitle": "Anécdotas, estafas y apuestas en los orígenes del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-1",
           "post_date": "2026-12-01",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!AAKG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8f53ba00-3d53-4f57-abdf-7ad0e64d72d4_1376x768.png",
-          "wordcount": 0
+          "wordcount": 1222
         },
         {
           "orden": 2,
           "title": "Domar el azar - Parte 2",
-          "subtitle": "Cr&#243;nicas, fraudes y curiosidades detr&#225;s del nacimiento del seguro",
+          "subtitle": "Crónicas, fraudes y curiosidades detrás del nacimiento del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-2",
           "post_date": "2026-12-02",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!ZTsv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F815690bd-4e6f-44a6-a939-a0f5b8ea8e6d_1376x768.png",
-          "wordcount": 0
+          "wordcount": 1248
         },
         {
           "orden": 3,
@@ -2869,43 +2847,43 @@
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-3",
           "post_date": "2026-12-03",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!2fSI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcb533171-8e1a-48aa-821c-391428f519c2_1376x768.png",
-          "wordcount": 0
+          "wordcount": 1254
         },
         {
           "orden": 4,
           "title": "Domar el azar - Parte 4",
-          "subtitle": "Cr&#243;nicas salvajes sobre el origen del seguro",
+          "subtitle": "Crónicas salvajes sobre el origen del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-4",
           "post_date": "2026-12-04",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!x_rt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8fd74e73-98b1-42a5-9584-edb67d0d1581_1376x768.png",
-          "wordcount": 0
+          "wordcount": 1213
         },
         {
           "orden": 5,
           "title": "Domar el azar - Parte 5",
-          "subtitle": "Barcos hundidos, veneno y matem&#225;tica: la historia menos contada del seguro",
+          "subtitle": "Barcos hundidos, veneno y matemática: la historia menos contada del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-el-azar-parte-5",
           "post_date": "2026-12-05",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!5L6X!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f4db72d-9b4f-46a0-a657-642425aea6be_1376x768.png",
-          "wordcount": 0
+          "wordcount": 1216
         },
         {
           "orden": 6,
           "title": "Domar al azar - Parte 6",
-          "subtitle": "An&#233;cdotas, mitos y verdades ins&#243;litas sobre el origen del seguro",
+          "subtitle": "Anécdotas, mitos y verdades insólitas sobre el origen del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-al-azar-parte-6",
           "post_date": "2026-12-06",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!RB_V!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde2934cc-ed3b-4020-b46f-211f6972d5cb_1376x768.png",
-          "wordcount": 0
+          "wordcount": 1214
         },
         {
           "orden": 7,
           "title": "Domar al azar - Parte 7",
-          "subtitle": "An&#233;cdotas, estafas y apuestas en los or&#237;genes del seguro",
+          "subtitle": "Anécdotas, estafas y apuestas en los orígenes del seguro",
           "url": "https://culiojortazar.substack.com/p/domar-al-azar-parte-7",
           "post_date": "2026-12-07",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!E_jP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5cc1b0d8-349d-4bf4-a62d-b04b6a35127f_1376x768.png",
-          "wordcount": 0
+          "wordcount": 1243
         }
       ]
     },
@@ -2928,7 +2906,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-las-fuentes",
           "post_date": "2026-11-01",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!31sD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31340278-cdd1-4eea-96cb-a2360285d6aa_1376x768.jpeg",
-          "wordcount": 2356
+          "wordcount": 2353
         },
         {
           "orden": 2,
@@ -2937,7 +2915,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-tenerife",
           "post_date": "2026-11-02",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!50eg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffe24f3fc-993e-4f13-8e7d-92447cadb3d8_1376x768.jpeg",
-          "wordcount": 2746
+          "wordcount": 2743
         },
         {
           "orden": 3,
@@ -2946,7 +2924,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-turkish",
           "post_date": "2026-11-03",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!TERe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F170682af-da22-4cf4-95fa-c0ad8b1b1d24_1376x768.jpeg",
-          "wordcount": 2532
+          "wordcount": 2529
         },
         {
           "orden": 4,
@@ -2955,7 +2933,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-japan-airlines",
           "post_date": "2026-11-04",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!Ce4N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7da1335-4c0d-4c81-b979-7ba88c226caf_1376x768.jpeg",
-          "wordcount": 2361
+          "wordcount": 2358
         },
         {
           "orden": 5,
@@ -2964,7 +2942,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-charkhi",
           "post_date": "2026-11-05",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!Sejb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc34382b3-1b7b-47d8-8d1e-fec28f157f27_1376x768.jpeg",
-          "wordcount": 2186
+          "wordcount": 2183
         },
         {
           "orden": 6,
@@ -2973,7 +2951,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-air-france",
           "post_date": "2026-11-06",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!KTey!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda191bfc-f79a-4e54-9a4b-172b79ece1e8_1376x768.jpeg",
-          "wordcount": 2131
+          "wordcount": 2128
         },
         {
           "orden": 7,
@@ -2982,7 +2960,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-uberlingen",
           "post_date": "2026-11-07",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!_IYb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae129dc8-c3c1-49b7-964f-097cd355d650_1376x768.jpeg",
-          "wordcount": 2081
+          "wordcount": 2078
         },
         {
           "orden": 8,
@@ -2991,7 +2969,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-valujet",
           "post_date": "2026-11-08",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!g0Dw!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F25cd2dbd-92b1-42cc-b207-fe2fe361aead_1376x768.jpeg",
-          "wordcount": 1995
+          "wordcount": 1992
         },
         {
           "orden": 9,
@@ -3000,7 +2978,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-delta-191",
           "post_date": "2026-11-09",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!Erpp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F506362a4-5539-4af7-8e74-136514270bf2_1376x768.jpeg",
-          "wordcount": 1855
+          "wordcount": 1852
         },
         {
           "orden": 10,
@@ -3009,7 +2987,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-fuerza-aerea",
           "post_date": "2026-11-10",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!3P5i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12e3bc08-ea57-42aa-a37a-ac0bd6b288aa_720x402.jpeg",
-          "wordcount": 3154
+          "wordcount": 3151
         },
         {
           "orden": 11,
@@ -3018,7 +2996,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-twa-800",
           "post_date": "2026-11-11",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!sIDF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c82e6fe-1bd0-43ba-aff3-ad9340739b84_576x321.jpeg",
-          "wordcount": 2422
+          "wordcount": 2419
         },
         {
           "orden": 12,
@@ -3027,7 +3005,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-malaysia",
           "post_date": "2026-11-12",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!S20i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0e40c587-9aa2-4eaa-96eb-cdf8a76b3c72_576x321.jpeg",
-          "wordcount": 2086
+          "wordcount": 2083
         },
         {
           "orden": 13,
@@ -3036,7 +3014,7 @@
           "url": "https://culiojortazar.substack.com/p/copy-grandes-tragedias-aereas-boeing",
           "post_date": "2026-11-13",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!mMnu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F19a23a32-5c44-43ed-b9db-57121814e2f3_576x321.jpeg",
-          "wordcount": 2289
+          "wordcount": 2286
         },
         {
           "orden": 14,
@@ -3045,7 +3023,7 @@
           "url": "https://culiojortazar.substack.com/p/grandes-tragedias-aereas-epilogo",
           "post_date": "2026-11-14",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!0bQv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa064095-c7e6-4473-8c5d-84fa23493381_576x321.jpeg",
-          "wordcount": 1276
+          "wordcount": 1273
         },
         {
           "orden": 15,
@@ -3095,7 +3073,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime",
           "post_date": "2026-10-05",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!9ZsH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a8434a6-aed1-4598-8933-c4b5c63020f5_720x402.jpeg",
-          "wordcount": 2026
+          "wordcount": 2023
         },
         {
           "orden": 2,
@@ -3104,7 +3082,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-el-desmontaje-normativo",
           "post_date": "2026-10-06",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!ZuNE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcaefad9c-c1c9-41bb-8241-fddaedf110dc_720x402.jpeg",
-          "wordcount": 1627
+          "wordcount": 1624
         },
         {
           "orden": 3,
@@ -3113,7 +3091,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-los-pasos-previos-al-desastre",
           "post_date": "2026-10-07",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!0ICB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5b60181-6624-4636-8681-968d968be08c_720x402.jpeg",
-          "wordcount": 1661
+          "wordcount": 1658
         },
         {
           "orden": 4,
@@ -3122,7 +3100,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-el-sueno-americano-por-decreto",
           "post_date": "2026-10-08",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!qT_d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6479081-91fd-472a-9377-0a8dab9cddb5_720x402.jpeg",
-          "wordcount": 1721
+          "wordcount": 1718
         },
         {
           "orden": 5,
@@ -3131,7 +3109,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-radiografia-de-la-hipoteca-basura",
           "post_date": "2026-10-09",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!c2dD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73515b51-a8b6-441f-b706-bcb18e4fae5c_720x402.jpeg",
-          "wordcount": 1412
+          "wordcount": 1409
         },
         {
           "orden": 6,
@@ -3140,7 +3118,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-originar-para-vender",
           "post_date": "2026-10-10",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!KjEa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8020fd0-1c04-48bb-88c7-1a7c60fe9b1c_720x402.jpeg",
-          "wordcount": 1707
+          "wordcount": 1704
         },
         {
           "orden": 7,
@@ -3149,7 +3127,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-la-alquimia-financiera",
           "post_date": "2026-10-11",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!24GF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b57f398-0495-4e43-a86d-1118676c58dc_720x402.jpeg",
-          "wordcount": 1516
+          "wordcount": 1513
         },
         {
           "orden": 8,
@@ -3158,7 +3136,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-el-casino-sintetico-y-la-apuesta-de-aig",
           "post_date": "2026-10-12",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!jCs7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe07e1dc9-ac43-4ecb-9804-31f3ef804b21_720x402.jpeg",
-          "wordcount": 1919
+          "wordcount": 1916
         },
         {
           "orden": 9,
@@ -3167,7 +3145,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-calificaciones-a-medida",
           "post_date": "2026-10-13",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!hC2l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9541825f-dc38-4144-b676-a6dc9d874b57_720x402.jpeg",
-          "wordcount": 1874
+          "wordcount": 1871
         },
         {
           "orden": 10,
@@ -3176,7 +3154,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-apalancamiento-extremo",
           "post_date": "2026-10-14",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!EDr1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F974de18c-36b0-46e1-a5c9-86e32226cca7_720x402.jpeg",
-          "wordcount": 1844
+          "wordcount": 1841
         },
         {
           "orden": 11,
@@ -3185,7 +3163,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-las-primeras-grietas",
           "post_date": "2026-10-15",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!gqDl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa43ce373-8065-4738-9015-698bb6109473_720x402.jpeg",
-          "wordcount": 1923
+          "wordcount": 1920
         },
         {
           "orden": 12,
@@ -3194,7 +3172,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-el-derrumbe-empieza",
           "post_date": "2026-10-16",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!WT9f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79230d5d-c8db-4484-b3b1-a87e97350b1e_720x402.jpeg",
-          "wordcount": 2216
+          "wordcount": 2213
         },
         {
           "orden": 13,
@@ -3203,7 +3181,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-al-borde-de-abismo",
           "post_date": "2026-10-17",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!WTmZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1dc15c09-dc6b-4e28-89fc-6a12f6511420_720x402.jpeg",
-          "wordcount": 1930
+          "wordcount": 1927
         },
         {
           "orden": 14,
@@ -3212,7 +3190,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-el-estado-al-rescate",
           "post_date": "2026-10-18",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!E92J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85987c53-ebe9-47bb-b9db-439ef5a4cb6c_720x402.jpeg",
-          "wordcount": 2057
+          "wordcount": 2054
         },
         {
           "orden": 15,
@@ -3221,7 +3199,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-la-auditoria-forense-de-la-crisis",
           "post_date": "2026-10-19",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!ZbsJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F439a9bd1-9fd9-4af0-90dd-426e7259600c_720x402.jpeg",
-          "wordcount": 1732
+          "wordcount": 1729
         },
         {
           "orden": 16,
@@ -3230,7 +3208,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-las-cicatrices-y-lo-que-siguio",
           "post_date": "2026-10-20",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!Xo7K!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda158fcc-89ca-42e6-bfea-9c3e01291900_720x402.jpeg",
-          "wordcount": 1691
+          "wordcount": 1688
         },
         {
           "orden": 17,
@@ -3239,7 +3217,7 @@
           "url": "https://culiojortazar.substack.com/p/2008-la-crisis-de-la-subprime-el-sistema-mutado-las-nuevas-reglas-el-mismo-riesgo",
           "post_date": "2026-10-21",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!TjOX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbbb4fbd7-132b-4070-b701-ae32cf470e22_720x402.jpeg",
-          "wordcount": 1880
+          "wordcount": 1877
         }
       ]
     },
@@ -3262,7 +3240,7 @@
           "url": "https://culiojortazar.substack.com/p/11-s-el-evento-que-cambio-al-mundo",
           "post_date": "2026-09-15",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!M0Jq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e1ed012-9c41-47eb-a584-4cdf63b1b0a2_720x402.jpeg",
-          "wordcount": 1287
+          "wordcount": 1284
         },
         {
           "orden": 2,
@@ -3271,16 +3249,16 @@
           "url": "https://culiojortazar.substack.com/p/11-s-el-evento-que-cambio-al-mundo-2",
           "post_date": "2026-09-16",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!Jnc-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F52b6711e-8507-4d2f-a5b2-16a3b9f54a8e_720x402.jpeg",
-          "wordcount": 1443
+          "wordcount": 1440
         },
         {
           "orden": 3,
-          "title": "11-S | El evento que cambió al mundo moderno - Ideología, Guerra Afgana y Ascenso de Al Qaeda",
+          "title": "Ideología, Guerra Afgana y Ascenso de Al Qaeda",
           "subtitle": "La génesis del extremismo moderno: del cadalso de El Cairo al frente afgano y los ensayos de sangre",
           "url": "https://culiojortazar.substack.com/p/11-s-antecedentes-ideologia-guerra",
           "post_date": "2026-09-17",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!nnpn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7fe8225-4104-4b8f-98da-2e4daad3734f_720x402.jpeg",
-          "wordcount": 1383
+          "wordcount": 1380
         },
         {
           "orden": 4,
@@ -3289,7 +3267,7 @@
           "url": "https://culiojortazar.substack.com/p/de-bojinka-a-los-misiles-guiados",
           "post_date": "2026-09-18",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!5Xmf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cc298c8-e2fe-48b6-be5c-7501647da0f8_720x402.jpeg",
-          "wordcount": 994
+          "wordcount": 991
         },
         {
           "orden": 5,
@@ -3298,7 +3276,7 @@
           "url": "https://culiojortazar.substack.com/p/hamburgo-los-19-rastro-del-dinero",
           "post_date": "2026-09-19",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!r4Qt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdab92109-ef64-4b9c-a726-8cee3e03e7ec_720x402.jpeg",
-          "wordcount": 962
+          "wordcount": 959
         },
         {
           "orden": 6,
@@ -3307,7 +3285,7 @@
           "url": "https://culiojortazar.substack.com/p/academias-camuflaje-disciplina-silencio-preparacion-y-logistica",
           "post_date": "2026-09-20",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!oRW8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff6383122-c287-4a7e-b12d-c45a919704a2_720x402.jpeg",
-          "wordcount": 891
+          "wordcount": 888
         },
         {
           "orden": 7,
@@ -3316,7 +3294,7 @@
           "url": "https://culiojortazar.substack.com/p/fallas-de-inteligencia",
           "post_date": "2026-09-21",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!yKBK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7bcc306a-df15-4967-8644-7610ea8ecf9d_720x402.jpeg",
-          "wordcount": 1201
+          "wordcount": 1198
         },
         {
           "orden": 8,
@@ -3325,7 +3303,7 @@
           "url": "https://culiojortazar.substack.com/p/ejecucion-del-ataque",
           "post_date": "2026-09-22",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!x4Zd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F835d6249-6f5c-42cc-ad5e-b04d67e4466d_720x402.jpeg",
-          "wordcount": 1267
+          "wordcount": 1264
         },
         {
           "orden": 9,
@@ -3334,7 +3312,7 @@
           "url": "https://culiojortazar.substack.com/p/derrumbe-comunicaciones-fallidas",
           "post_date": "2026-09-23",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!wdL3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12d7d6a0-ce9f-4f34-983e-42498e0920d3_720x402.jpeg",
-          "wordcount": 1173
+          "wordcount": 1170
         },
         {
           "orden": 10,
@@ -3343,7 +3321,7 @@
           "url": "https://culiojortazar.substack.com/p/consecuencias-politicas",
           "post_date": "2026-09-24",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!j6xF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1966c950-8f9b-4a96-8bfa-71ea5d01afb0_720x402.jpeg",
-          "wordcount": 1191
+          "wordcount": 1188
         },
         {
           "orden": 11,
@@ -3352,7 +3330,7 @@
           "url": "https://culiojortazar.substack.com/p/11-s-consecuencias-economicas",
           "post_date": "2026-09-25",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!tTVs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc6aa13d-8e74-4111-a28b-d2194abb1b32_720x402.jpeg",
-          "wordcount": 957
+          "wordcount": 954
         },
         {
           "orden": 12,
@@ -3361,7 +3339,7 @@
           "url": "https://culiojortazar.substack.com/p/11-s-consecuencias-geopoliticas",
           "post_date": "2026-09-26",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!98EO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F76994ce7-0045-41f2-996e-04c4a5d018ab_720x402.jpeg",
-          "wordcount": 1168
+          "wordcount": 1165
         },
         {
           "orden": 13,
@@ -3370,7 +3348,7 @@
           "url": "https://culiojortazar.substack.com/p/11-s-consecuencias-sociales",
           "post_date": "2026-09-27",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!IuyZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5e28f26f-4fd7-4951-bb9a-2b6958734cca_720x402.jpeg",
-          "wordcount": 1327
+          "wordcount": 1324
         },
         {
           "orden": 14,
@@ -3379,7 +3357,7 @@
           "url": "https://culiojortazar.substack.com/p/11-s-teorias-conspirativas",
           "post_date": "2026-09-28",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!4RNp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3cd4e8a4-87db-4a79-810c-43f4e52ded2b_720x402.jpeg",
-          "wordcount": 1606
+          "wordcount": 1603
         }
       ]
     },
@@ -3402,7 +3380,7 @@
           "url": "https://culiojortazar.substack.com/p/segunda-guerra-mundial-y-el-nazismo",
           "post_date": "2026-09-04",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!k9jI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc1e269f-8211-4a89-adb3-26c1181412cb_720x402.jpeg",
-          "wordcount": 2499
+          "wordcount": 2496
         },
         {
           "orden": 2,
@@ -3411,7 +3389,7 @@
           "url": "https://culiojortazar.substack.com/p/el-nazismo-como-sistema",
           "post_date": "2026-09-05",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!-UFj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17e9e23a-b9f2-4b9e-9c81-b71d476341a5_720x402.jpeg",
-          "wordcount": 1691
+          "wordcount": 1688
         },
         {
           "orden": 3,
@@ -3420,7 +3398,7 @@
           "url": "https://culiojortazar.substack.com/p/la-genesis-del-holocausto",
           "post_date": "2026-09-06",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!I8xt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12161dde-1f54-4607-882b-8483c88b32bb_720x402.jpeg",
-          "wordcount": 1676
+          "wordcount": 1673
         },
         {
           "orden": 4,
@@ -3429,7 +3407,7 @@
           "url": "https://culiojortazar.substack.com/p/de-la-remilitarizacion-de-renania-a-la-batalla-de-inglaterra",
           "post_date": "2026-09-07",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!SFWv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33d0875d-006e-4f26-9987-293200b7c2ce_720x402.jpeg",
-          "wordcount": 1681
+          "wordcount": 1678
         },
         {
           "orden": 5,
@@ -3438,7 +3416,7 @@
           "url": "https://culiojortazar.substack.com/p/de-barbarroja-a-pearl-harbor-y-midway",
           "post_date": "2026-09-08",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!P5Mm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11f34c8a-8eca-4900-91b9-00c212e7bac9_720x402.jpeg",
-          "wordcount": 1552
+          "wordcount": 1549
         },
         {
           "orden": 6,
@@ -3447,7 +3425,7 @@
           "url": "https://culiojortazar.substack.com/p/la-batalla-total",
           "post_date": "2026-09-09",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!oln-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9644faa5-1ee8-4b9a-99be-1d274f02a52e_720x402.jpeg",
-          "wordcount": 1543
+          "wordcount": 1540
         },
         {
           "orden": 7,
@@ -3456,7 +3434,7 @@
           "url": "https://culiojortazar.substack.com/p/liberacion-de-europa",
           "post_date": "2026-09-10",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!kg0s!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c0f4ad2-81a5-46ae-97b7-b1ebd8721eb5_720x402.jpeg",
-          "wordcount": 1365
+          "wordcount": 1362
         },
         {
           "orden": 8,
@@ -3465,7 +3443,7 @@
           "url": "https://culiojortazar.substack.com/p/el-colapso-del-iii-reich",
           "post_date": "2026-09-11",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!6NWN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F825c26f3-3c7b-4809-858f-73772eb0c782_720x402.jpeg",
-          "wordcount": 1371
+          "wordcount": 1368
         },
         {
           "orden": 9,
@@ -3474,7 +3452,7 @@
           "url": "https://culiojortazar.substack.com/p/la-era-atomica",
           "post_date": "2026-09-12",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!JRz0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2cd57466-f44d-4cf5-a912-95570cac3f45_720x402.jpeg",
-          "wordcount": 1377
+          "wordcount": 1374
         },
         {
           "orden": 10,
@@ -3483,7 +3461,7 @@
           "url": "https://culiojortazar.substack.com/p/juicios-memoria-nuevo-orden",
           "post_date": "2026-09-13",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!M4f0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6367cf9-b072-4cee-a686-5ca181b6d71c_720x402.jpeg",
-          "wordcount": 1235
+          "wordcount": 1232
         }
       ]
     },
@@ -3495,8 +3473,8 @@
       "por_que_es_interesante": "Ideales para entrar al Substack en una sola lectura: desde el Último Teorema de Fermat y el calendario gregoriano hasta Favaloro, el Apolo 11, Shackleton y el RMS Titanic.",
       "miniatura": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
       "destacada": false,
-      "cantidad_articulos": 14,
-      "ultima_actualizacion": "2026-12-08",
+      "cantidad_articulos": 16,
+      "ultima_actualizacion": "2026-12-13",
       "auto_detectada": false,
       "articulos": [
         {
@@ -3506,7 +3484,7 @@
           "url": "https://culiojortazar.substack.com/p/rene-geronimo-favaloro-1923-2000",
           "post_date": "2026-07-12",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
-          "wordcount": 3337
+          "wordcount": 3334
         },
         {
           "orden": 2,
@@ -3524,7 +3502,7 @@
           "url": "https://culiojortazar.substack.com/p/eva-peron-los-hechos-el-mito-y-la",
           "post_date": "2026-07-26",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!YxrS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13107e5e-7b36-48cf-9b72-07c8c5f378b5_1024x559.png",
-          "wordcount": 3684
+          "wordcount": 3681
         },
         {
           "orden": 4,
@@ -3533,7 +3511,7 @@
           "url": "https://culiojortazar.substack.com/p/la-odisea-del-yelcho-el-milagro-antartico",
           "post_date": "2026-08-29",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!jB-5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5a370701-d25a-4063-a88f-0f49a277121e_1376x768.jpeg",
-          "wordcount": 1277
+          "wordcount": 1274
         },
         {
           "orden": 5,
@@ -3542,7 +3520,7 @@
           "url": "https://culiojortazar.substack.com/p/la-paradoja-de-norrmalmstorg-el-nacimiento",
           "post_date": "2026-08-29",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!IQ5x!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e4e9119-5852-496f-937c-ff05d367c06e_1376x768.jpeg",
-          "wordcount": 897
+          "wordcount": 894
         },
         {
           "orden": 6,
@@ -3551,7 +3529,7 @@
           "url": "https://culiojortazar.substack.com/p/fuego-sobre-la-bahia-el-dia-que-el",
           "post_date": "2026-08-30",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!vLku!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc41102e0-bcca-471d-8c48-e70cf596bb95_1376x768.jpeg",
-          "wordcount": 1622
+          "wordcount": 1619
         },
         {
           "orden": 7,
@@ -3560,7 +3538,7 @@
           "url": "https://culiojortazar.substack.com/p/anatomia-de-una-tragedia-anunciada",
           "post_date": "2026-08-31",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!d1vR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6011cc1b-31d3-48d2-aeb8-1b9f0bb46ffa_1376x768.jpeg",
-          "wordcount": 1462
+          "wordcount": 1459
         },
         {
           "orden": 8,
@@ -3569,7 +3547,7 @@
           "url": "https://culiojortazar.substack.com/p/naufragio-rescate-y-la-odisea-secreta",
           "post_date": "2026-09-01",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!SpKL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F127fb291-0873-45ff-85e5-a25580efe543_1376x768.jpeg",
-          "wordcount": 1393
+          "wordcount": 1390
         },
         {
           "orden": 9,
@@ -3578,7 +3556,7 @@
           "url": "https://culiojortazar.substack.com/p/siete-metros-de-roca-y-un-trozo-de",
           "post_date": "2026-09-02",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!MkDv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a0e84cc-da3e-4e35-ad32-827a1d300f52_1376x768.jpeg",
-          "wordcount": 1239
+          "wordcount": 1236
         },
         {
           "orden": 10,
@@ -3587,7 +3565,7 @@
           "url": "https://culiojortazar.substack.com/p/ambulancias-billetes-marcados-y-metralla",
           "post_date": "2026-09-03",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!WBDM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc394e16-d30e-4df4-9c16-ce8189c6398a_1376x768.jpeg",
-          "wordcount": 1283
+          "wordcount": 1280
         },
         {
           "orden": 11,
@@ -3619,36 +3597,34 @@
         {
           "orden": 14,
           "title": "Chamatkarharuko ratna - Gema de los milagros",
-          "subtitle": "Una historia real o ficticia. &#191;Importa?",
+          "subtitle": "Una historia real o ficticia. ¿Importa?",
           "url": "https://culiojortazar.substack.com/p/chamatkarharuko-ratna-gema-de-los",
           "post_date": "2026-12-08",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!sYJ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11787d19-35b2-4935-bc07-7c3d5e061486_1344x756.png",
-          "wordcount": 0
+          "wordcount": 1715
+        },
+        {
+          "orden": 15,
+          "title": "La moneda que prometía el infinito.",
+          "subtitle": "Trescientos años persiguiendo la Paradoja de San Petersburgo",
+          "url": "https://culiojortazar.substack.com/p/la-moneda-que-prometia-el-infinito",
+          "post_date": "2026-12-12",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!RBRj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F19ac3f90-f355-4f6e-9a07-d6373906080c_1376x774.png",
+          "wordcount": 4892
+        },
+        {
+          "orden": 16,
+          "title": "El mito del pozo que buscaba agua",
+          "subtitle": "Cómo un ingeniero formado en París y un atajo legal de veinticuatro horas fundaron el petróleo estatal argentino",
+          "url": "https://culiojortazar.substack.com/p/el-mito-del-pozo-que-buscaba-agua",
+          "post_date": "2026-12-13",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!Nc0b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9266b1c4-cbd8-419a-8e68-609864062034_1024x572.png",
+          "wordcount": 3057
         }
       ]
     }
   ],
   "proximamente": [
-    {
-      "id": "prox-paradoja-san-petersburgo",
-      "titulo": "La moneda que prometía el infinito (Paradoja de San Petersburgo)",
-      "tipo": "Especial unitario",
-      "eje_tematico": "Especiales y Ciencia",
-      "fecha_estreno": "2026-12-12",
-      "fecha_fin": "",
-      "entregas_previstas": 1,
-      "adelanto": "Trescientos años persiguiendo un juego de cara o cruz con valor esperado infinito que nadie acepta pagar caro: la paradoja que obligó a inventar la utilidad esperada."
-    },
-    {
-      "id": "prox-mito-pozo-agua",
-      "titulo": "El mito del pozo que buscaba agua",
-      "tipo": "Especial unitario",
-      "eje_tematico": "Especiales y Ciencia",
-      "fecha_estreno": "2026-12-13",
-      "fecha_fin": "",
-      "entregas_previstas": 1,
-      "adelanto": "Una investigación sobre el origen real de una de las leyendas técnicas y económicas más repetidas, contrastando el relato popular con la evidencia documental."
-    },
     {
       "id": "prox-malditas-matematicas",
       "titulo": "Malditas Matemáticas: La lista de Hilbert y los Problemas del Milenio",
