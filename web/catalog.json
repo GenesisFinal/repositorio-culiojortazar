@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:05:04Z",
+  "updated_at": "2026-12-19T18:28:24Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,11 +23,11 @@
     3
   ],
   "stats": {
-    "total_posts": 334,
-    "total_efemerides": 252,
-    "total_series": 6,
-    "total_articulos_series": 81,
-    "total_proximamente": 18
+    "total_posts": 333,
+    "total_efemerides": 249,
+    "total_series": 7,
+    "total_articulos_series": 83,
+    "total_proximamente": 17
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -36,6 +36,50 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "12-19": {
+      "key": "12-19",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 19,
+      "title": "Efemérides del 19 de diciembre",
+      "subtitle": "El saber no ocupa lugar",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-19-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!o8Hx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F852cc6ac-883c-498a-8689-13cc4a9e77f1_1376x768.jpeg",
+      "post_date": "2026-12-19"
+    },
+    "12-18": {
+      "key": "12-18",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 18,
+      "title": "Efemérides del 18 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-18-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!-qLe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79771c53-a592-4ffc-abc5-1063d327d63e_1376x768.jpeg",
+      "post_date": "2026-12-18"
+    },
+    "12-17": {
+      "key": "12-17",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 17,
+      "title": "Efemérides del 17 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-17-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Y8XI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4718fd6a-a419-4c47-9a66-4e3536af24be_1376x768.jpeg",
+      "post_date": "2026-12-17"
+    },
+    "12-16": {
+      "key": "12-16",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 16,
+      "title": "Efemérides del 16 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-16-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!zgPv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F432493f6-1cf0-45d7-847c-749f1a094948_1376x768.jpeg",
+      "post_date": "2026-12-16"
+    },
     "12-14": {
       "key": "12-14",
       "month": 12,
@@ -2730,86 +2774,41 @@
       "url": "https://culiojortazar.substack.com/p/efemerides-del-14-de-abril",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!-irU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7b2f8644-e44e-4475-8c22-0774de9aa98e_2816x1536.png",
       "post_date": "2026-04-14"
-    },
-    "04-13": {
-      "key": "04-13",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 13,
-      "title": "Efemérides del 13 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-13-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!JGlV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa08738a-7a64-4d6f-a60a-2b0c0686c778_2816x1536.png",
-      "post_date": "2026-04-13"
-    },
-    "04-12": {
-      "key": "04-12",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 12,
-      "title": "Efemérides del 12 de abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-12-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!-JaQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc0b5b69-2230-4b8d-8d55-963805625d6d_2816x1536.png",
-      "post_date": "2026-04-12"
-    },
-    "04-11": {
-      "key": "04-11",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 11,
-      "title": "Efemérides del 11 de abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-11-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!b52O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa59901bb-393d-49e2-81f1-8395d36406e4_2816x1536.png",
-      "post_date": "2026-04-11"
-    },
-    "04-10": {
-      "key": "04-10",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 10,
-      "title": "Efemérides del 10 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-10-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!6MHN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01088051-203c-4366-b2b6-58f61cc886a2_2816x1536.png",
-      "post_date": "2026-04-10"
-    },
-    "04-09": {
-      "key": "04-09",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 9,
-      "title": "Efemérides del 9 de abril",
-      "subtitle": "El saber no ocupa lugar",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-9-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!b9zp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3bb1ece1-f566-403a-906a-87b3d5fd7446_2816x1536.png",
-      "post_date": "2026-04-09"
-    },
-    "04-08": {
-      "key": "04-08",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 8,
-      "title": "Efemérides del 8 de abril",
-      "subtitle": "El saber no ocupa lugar",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-8-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!QRpd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7166bd2e-7864-48a3-b01d-7a85cda95192_2816x1536.png",
-      "post_date": "2026-04-08"
-    },
-    "04-07": {
-      "key": "04-07",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 7,
-      "title": "Efemérides del 7 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-7-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!2Wsh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F435a12bd-92c7-4494-ae06-79cf9d64e7af_2816x1536.png",
-      "post_date": "2026-04-07"
     }
   },
   "series": [
+    {
+      "id": "malditas-matematicas",
+      "titulo": "Malditas Matemáticas: La lista de Hilbert y los Problemas del Milenio",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Tres entregas sobre la lista de 23 problemas que David Hilbert lanzó en París en 1900 y su herencia en los siete Problemas del Milenio de un millón de dólares.",
+      "por_que_es_interesante": "Muestra cómo intentar resolver acertijos puramente abstractos terminó alumbrando la computación moderna, la criptografía y los límites mismos del conocimiento.",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!YrTJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3763c745-cd08-43cd-a31a-b94c87f87eda_1376x768.png",
+      "destacada": false,
+      "cantidad_articulos": 2,
+      "ultima_actualizacion": "2026-12-19",
+      "auto_detectada": false,
+      "articulos": [
+        {
+          "orden": 1,
+          "title": "Malditas Matemáticas: La lista de 1900",
+          "subtitle": "El desafío de 1900 que creó la computadora por accidente.",
+          "url": "https://culiojortazar.substack.com/p/malditas-matematicas-la-lista-de",
+          "post_date": "2026-12-18",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!YrTJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3763c745-cd08-43cd-a31a-b94c87f87eda_1376x768.png",
+          "wordcount": 1166
+        },
+        {
+          "orden": 2,
+          "title": "Malditas Matemáticas: Se busca vivo o demostrado",
+          "subtitle": "Infinitos de manicomio y la revancha de los apostadores",
+          "url": "https://culiojortazar.substack.com/p/malditas-matematicas-se-busca-vivo",
+          "post_date": "2026-12-19",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!VNIG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd656b4d-a1cb-4b82-b7c1-1fecf5351abb_1376x768.png",
+          "wordcount": 1154
+        }
+      ]
+    },
     {
       "id": "domar-el-azar",
       "titulo": "Domar el azar: Historia del seguro y la probabilidad",
@@ -3625,16 +3624,6 @@
     }
   ],
   "proximamente": [
-    {
-      "id": "prox-malditas-matematicas",
-      "titulo": "Malditas Matemáticas: La lista de Hilbert y los Problemas del Milenio",
-      "tipo": "Serie",
-      "eje_tematico": "Especiales y Ciencia",
-      "fecha_estreno": "2026-12-18",
-      "fecha_fin": "2026-12-20",
-      "entregas_previstas": 3,
-      "adelanto": "Del desafío de 1900 que terminó creando la computadora por accidente hasta los acertijos de un millón de dólares que todavía mantienen en jaque a la matemática."
-    },
     {
       "id": "prox-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
