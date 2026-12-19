@@ -1,11 +1,13 @@
 ![El Substack de Culio Jortázar](web/assets/banner.jpg)
 
-# Repositorio Interactivo — El Substack de Culio Jortázar (`@culiojortazar`)
+# Repositorio de Artículos — El Substack de Culio Jortázar (`@culiojortazar`)
 
-Sitio estático interactivo que centraliza:
-1. **Calendario de Efemérides (1 de abril al 31 de marzo):** selector por Mes y Día, botón «Hoy», exploración rápida por mes y enlaces directos a cada entrega en `https://culiojortazar.substack.com`.
-2. **Biblioteca de Series y Especiales:** artículos agrupados por unidad temática con miniatura, eje temático, breve descripción, «por qué vale la pena leerla», cantidad de entregas y enlaces a cada artículo.
-3. **Actualización automática:** GitHub Actions consulta dos veces al día el archivo público de Substack (`/api/v1/archive`), actualiza `web/catalog.json` y redespliega el sitio en GitHub Pages sin contraseñas ni cookies.
+Sitio estático interactivo dedicado exclusivamente a la **Biblioteca de Series y Artículos** de [culiojortazar.substack.com](https://culiojortazar.substack.com), con estética gemela (modo claro editorial Substack + modo oscuro estilo X.com) al [Calendario Interactivo de Efemérides](https://genesisfinal.github.io/calendario-efemerides/).
+
+- **Series y Artículos:** tarjetas agrupadas por colección temática con buscador insensible a tildes, filtro por eje temático, ficha modal con orden de lectura y botones para compartir.
+- **Lo que viene:** próximos estrenos programados con cuenta regresiva.
+- **Enlace cruzado:** botón directo `📅 Efemérides` en la cabecera hacia `https://genesisfinal.github.io/calendario-efemerides/`. Los enlaces heredados `#efemeride=MM-DD` redirigen automáticamente al Calendario.
+- **Sincronización:** `scripts/sync_catalog.py` actualiza `web/catalog.json` (manteniendo compatibilidad interna con el resto del workspace) y se ejecuta automáticamente desde la automatización diaria local junto con el Calendario.
 
 ## Ejecución local
 
