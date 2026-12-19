@@ -265,13 +265,20 @@
       )
       .join("");
 
+    const isSingle = s.cantidad_articulos === 1;
+    const shareLabel = isSingle ? "🔗 Compartir artículo" : "🔗 Compartir serie";
+    const whyLabel = isSingle ? "Por qué vale la pena leerlo" : "Por qué vale la pena leerla";
+    const listLabel = isSingle
+      ? "Artículo completo"
+      : `Entregas de la serie en orden de lectura (${s.cantidad_articulos})`;
+
     modalBody.innerHTML = `
       ${heroImg}
       <div class="modal-content-pad">
         <div class="modal-meta-row">
           <span class="badge-axis">${escapeHtml(s.eje_tematico)}</span>
           <span class="tab-badge">${s.cantidad_articulos} ${plural}</span>
-          <button type="button" class="btn btn-secondary btn-sm" id="btnShareSeries" style="margin-left:auto;">🔗 Compartir serie</button>
+          <button type="button" class="btn btn-secondary btn-sm" id="btnShareSeries" style="margin-left:auto;">${shareLabel}</button>
         </div>
         <h2 class="modal-title" id="modalTitle">${escapeHtml(s.titulo)}</h2>
 
@@ -279,11 +286,11 @@
         <p class="modal-desc">${escapeHtml(s.descripcion)}</p>
 
         <div class="why-box">
-          <p class="modal-section-label">Por qué vale la pena leerla</p>
+          <p class="modal-section-label">${whyLabel}</p>
           <p>${escapeHtml(s.por_que_es_interesante)}</p>
         </div>
 
-        <p class="modal-section-label">Entregas de la serie en orden de lectura (${s.cantidad_articulos})</p>
+        <p class="modal-section-label">${listLabel}</p>
         <ul class="article-list">
           ${articlesHtml}
         </ul>

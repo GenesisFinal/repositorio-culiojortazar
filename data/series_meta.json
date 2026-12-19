@@ -630,34 +630,227 @@
       }
     },
     {
-      "id": "cronicas-especiales-unitarias",
-      "titulo": "Crónicas e Investigaciones Especiales",
-      "eje_tematico": "Especiales y Ciencia",
-      "descripcion": "Artículos unitarios de largo aliento sobre hitos de la ciencia, la matemática, la medicina, rescates extremos, historia argentina y conflictos contemporáneos.",
-      "por_que_es_interesante": "Ideales para entrar al Substack en una sola lectura: desde el Último Teorema de Fermat y el calendario gregoriano hasta Favaloro, el Apolo 11, Shackleton y el RMS Titanic.",
+      "id": "unitario-paradoja-san-petersburgo",
+      "titulo": "La moneda que prometía el infinito.",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Trescientos años persiguiendo la Paradoja de San Petersburgo: un juego de cara o cruz con valor esperado infinito que nadie acepta pagar caro.",
+      "por_que_es_interesante": "Explica de forma rigurosa y amena por qué la esperanza matemática lineal no alcanza y cómo esta paradoja dio origen al concepto moderno de utilidad esperada y aversión al riesgo.",
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": [
-          "la-moneda-que-prometia-el-infinito",
-          "el-mito-del-pozo-que-buscaba-agua",
-          "chamatkarharuko-ratna-gema-de-los",
-          "la-trampa-de-los-siglos-redondos",
-          "el-margen-mas-caro-de-la-historia",
-          "el-senor-de-los-anillos-guia-geopolitica",
-          "ambulancias-billetes-marcados-y-metralla",
-          "siete-metros-de-roca-y-un-trozo-de",
-          "naufragio-rescate-y-la-odisea-secreta",
-          "anatomia-de-una-tragedia-anunciada",
-          "fuego-sobre-la-bahia-el-dia-que-el",
-          "la-paradoja-de-norrmalmstorg-el-nacimiento",
-          "la-odisea-del-yelcho-el-milagro-antartico",
-          "eva-peron-los-hechos-el-mito-y-la",
-          "la-llegada-del-hombre-a-la-luna",
-          "rene-geronimo-favaloro-1923-2000"
-        ]
+        "slugs": ["la-moneda-que-prometia-el-infinito"]
+      }
+    },
+    {
+      "id": "unitario-mito-pozo-agua",
+      "titulo": "El mito del pozo que buscaba agua",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Cómo un ingeniero formado en París y un atajo legal de veinticuatro horas fundaron el petróleo estatal argentino en Comodoro Rivadavia.",
+      "por_que_es_interesante": "Contrasta el relato escolar con los documentos históricos y muestra la trastienda técnica, burocrática y geopolítica del hallazgo petrolero de 1907.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["el-mito-del-pozo-que-buscaba-agua"]
+      }
+    },
+    {
+      "id": "unitario-gema-milagros",
+      "titulo": "Chamatkarharuko ratna - Gema de los milagros",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Una historia real o ficticia. ¿Importa? Crónica y reflexión alrededor de un relato extraordinario en la frontera entre el mito y el registro.",
+      "por_que_es_interesante": "Un ensayo narrativo distinto que invita a pensar cómo construimos la credibilidad de los relatos que perduran en la memoria colectiva.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["chamatkarharuko-ratna-gema-de-los"]
+      }
+    },
+    {
+      "id": "unitario-siglos-redondos",
+      "titulo": "La trampa de los siglos redondos: ¿por qué 1900 no tuvo 29 de febrero y 2000 sí?",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "La regla escolar del año bisiesto esconde dos filtros aritméticos, una reforma papal de 1582 y un error deliberado que todavía vive adentro de Microsoft Excel.",
+      "por_que_es_interesante": "Conecta astronomía, matemática elemental, historia papal y un bug histórico de software que seguimos arrastrando hoy en las planillas de cálculo.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["la-trampa-de-los-siglos-redondos"]
+      }
+    },
+    {
+      "id": "unitario-teorema-fermat",
+      "titulo": "El margen más caro de la historia: 358 años de cacería y siete años en un ático",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Un juez francés dejó una nota de 40 palabras sin resolver en 1637. Tres siglos y medio después, un matemático inglés fingió durante siete años trabajar en otra cosa para cerrarla en secreto.",
+      "por_que_es_interesante": "Relata la historia completa del Último Teorema de Fermat como un thriller intelectual de precisión, obsesión y tenacidad humana.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["el-margen-mas-caro-de-la-historia"]
+      }
+    },
+    {
+      "id": "unitario-senor-de-los-anillos",
+      "titulo": "El Señor de los Anillos: Guía geopolítica y narrativa para quienes nunca leerán los libros",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "descripcion": "Un análisis estructural sobre la corrupción del poder absoluto, la asimetría militar y el destino final de sus protagonistas según la obra de J. R. R. Tolkien.",
+      "por_que_es_interesante": "Traduce una de las mayores obras de la fantasía moderna a categorías de estrategia, incentivos, logística militar y poder político.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["el-senor-de-los-anillos-guia-geopolitica"]
+      }
+    },
+    {
+      "id": "unitario-policlinico-bancario",
+      "titulo": "Ambulancias, billetes marcados y metralla: El asalto al Policlínico Bancario",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Crónica forense del robo al Policlínico Bancario de 1963 y su lugar como punto de inflexión en el origen de la violencia política y la guerrilla urbana argentina.",
+      "por_que_es_interesante": "Reconstruye minuto a minuto un golpe criminal documentado que anticipó una década entera de radicalización política en la Argentina.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["ambulancias-billetes-marcados-y-metralla"]
+      }
+    },
+    {
+      "id": "unitario-33-mineros",
+      "titulo": "La epopeya de los 33 mineros de San José",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "descripcion": "Investigación sobre el derrumbe de la mina San José en 2010, los 69 días de encierro a 700 metros bajo tierra y la operación internacional de rescate.",
+      "por_que_es_interesante": "Combina geología, ingeniería de perforación y logística extrema con la dimensión humana de una supervivencia que mantuvo en vilo al mundo.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["siete-metros-de-roca-y-un-trozo-de"]
+      }
+    },
+    {
+      "id": "unitario-titanic",
+      "titulo": "Naufragio, rescate y la odisea secreta tras el hallazgo del RMS Titanic",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "descripcion": "De la colisión en el Atlántico Norte en 1912 a la misión secreta de la Marina estadounidense que permitió localizar los restos en 1985.",
+      "por_que_es_interesante": "Une la tragedia naval más célebre del siglo XX con la historia menos contada de Guerra Fría, oceanografía y búsqueda submarina.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["naufragio-rescate-y-la-odisea-secreta"]
+      }
+    },
+    {
+      "id": "unitario-lapa-3142",
+      "titulo": "Anatomía de una tragedia anunciada: La historia del vuelo 3142 de LAPA",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "descripcion": "Investigación sobre el siniestro del Aeroparque porteño en 1999: la cadena de fallas humanas, culturales, empresarias y regulatorias, y el posterior fallo judicial.",
+      "por_que_es_interesante": "Analiza con rigor forense cómo una seguidilla de omisiones normalizadas desembocó en una de las mayores catástrofes aéreas de la Argentina.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["anatomia-de-una-tragedia-anunciada"]
+      }
+    },
+    {
+      "id": "unitario-fuego-sobre-la-bahia",
+      "titulo": "Fuego sobre la bahía: El día que el IRA ejecutó a la Corona británica",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "descripcion": "Crónica del atentado contra lord Louis Mountbatten en 1979 y del trasfondo político, militar y social del conflicto de «The Troubles».",
+      "por_que_es_interesante": "Ilustra la brutalidad estratégica y el peso simbólico del conflicto norirlandés a través de una jornada que sacudió al Reino Unido.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["fuego-sobre-la-bahia-el-dia-que-el"]
+      }
+    },
+    {
+      "id": "unitario-norrmalmstorg",
+      "titulo": "La Paradoja de Norrmalmstorg: El Nacimiento del Síndrome de Estocolmo",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Crónica del asalto bancario de 1973 en Estocolmo durante seis días que dio nombre a uno de los conceptos más discutidos de la psicología y la criminología.",
+      "por_que_es_interesante": "Separa el hecho policial real del mito mediático posterior y explica cómo nació —y qué se debate sobre— el llamado síndrome de Estocolmo.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["la-paradoja-de-norrmalmstorg-el-nacimiento"]
+      }
+    },
+    {
+      "id": "unitario-odisea-yelcho",
+      "titulo": "La Odisea del Yelcho: El Milagro Antártico del Capitán Luis Pardo y Sir Ernest Shackleton",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "El rescate de los 22 náufragos del Endurance en isla Elefante en 1916 a bordo del pequeño escampavía chileno Yelcho, sin perder un solo hombre.",
+      "por_que_es_interesante": "Una historia real de liderazgo, navegación extrema y cooperación sudamericana en uno de los mares más hostiles del planeta.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["la-odisea-del-yelcho-el-milagro-antartico"]
+      }
+    },
+    {
+      "id": "unitario-eva-peron",
+      "titulo": "Eva Perón: los hechos, el mito y la disputa que no cesa",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "¿La primera gran grieta argentina luego de Unitarios y Federales? Un recorrido documentado por la vida, el poder político y la construcción simbólica de Evita.",
+      "por_que_es_interesante": "Aborda una de las figuras más polarizantes del siglo XX argentino separando evidencia verificable, acción estatal y mitologías cruzadas.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["eva-peron-los-hechos-el-mito-y-la"]
+      }
+    },
+    {
+      "id": "unitario-apolo-11",
+      "titulo": "La llegada del hombre a la luna",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "El día que la Tierra contuvo la respiración: un análisis técnico, geopolítico y socioeconómico de la hazaña del Apolo 11 en julio de 1969.",
+      "por_que_es_interesante": "Más allá de la épica espacial, desarma los presupuestos, la carrera con la Unión Soviética y los límites de ingeniería detrás del alunizaje.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["la-llegada-del-hombre-a-la-luna"]
+      }
+    },
+    {
+      "id": "unitario-favaloro",
+      "titulo": "René Gerónimo Favaloro (1923-2000): vida, obra e impacto en la ciencia, la medicina y la sociedad",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "El cirujano argentino que sistematizó el bypass coronario y transformó el tratamiento de la principal causa de muerte en el mundo.",
+      "por_que_es_interesante": "Recorre su formación rural, su paso por la Cleveland Clinic, el impacto global de su aporte médico y el desenlace de su regreso a la Argentina.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": ["rene-geronimo-favaloro-1923-2000"]
       }
     }
   ]

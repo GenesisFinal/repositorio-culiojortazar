@@ -380,8 +380,8 @@ def build_catalog(posts: list, meta: dict) -> dict:
         else:
             still_single.extend(grp)
 
-    if still_single:
-        series_buckets["cronicas-especiales-unitarias"].extend(still_single)
+    # Los artículos unitarios no listados en series_meta.json se emiten individualmente
+    # (1 artículo por tarjeta) en lugar de agruparse en una sola colección.
 
     series_out = []
     for sdef in series_defs:
@@ -471,17 +471,36 @@ def build_catalog(posts: list, meta: dict) -> dict:
             }
         )
 
-    tail_order = {"cronicas-especiales-unitarias": 0}
-    main_series = sorted(
-        [s for s in series_out if s["id"] not in tail_order],
-        key=lambda s: s["ultima_actualizacion"],
-        reverse=True,
-    )
-    tail_series = sorted(
-        [s for s in series_out if s["id"] in tail_order],
-        key=lambda s: tail_order[s["id"]],
-    )
-    series_out = main_series + tail_series
+    for p in still_single:
+        p_date = (p.get("post_date") or "")[:10]
+        p_sub = p.get("subtitle") or p.get("description") or ""
+        series_out.append(
+            {
+                "id": f"unitario-{slugify(p.get('slug') or p.get('title') or 'articulo')}",
+                "titulo": p.get("title") or "Artículo especial",
+                "eje_tematico": "Especiales y Ciencia",
+                "descripcion": p_sub or f"Artículo especial publicado en {meta['publication']['name']}.",
+                "por_que_es_interesante": "Detectado automáticamente desde el archivo de Substack como entrega unitaria.",
+                "miniatura": p.get("cover_image") or "",
+                "destacada": False,
+                "cantidad_articulos": 1,
+                "ultima_actualizacion": p_date,
+                "auto_detectada": True,
+                "articulos": [
+                    {
+                        "orden": 1,
+                        "title": p.get("title") or "",
+                        "subtitle": p_sub,
+                        "url": p.get("canonical_url") or "",
+                        "post_date": p_date,
+                        "cover_image": p.get("cover_image") or "",
+                        "wordcount": p.get("wordcount") or 0,
+                    }
+                ],
+            }
+        )
+
+    series_out.sort(key=lambda s: s["ultima_actualizacion"], reverse=True)
 
     published_slugs = {(p.get("slug") or "").lower() for p in posts}
     proximamente_out = []
