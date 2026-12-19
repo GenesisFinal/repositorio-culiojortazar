@@ -17,7 +17,9 @@
       "entregas_previstas": 1,
       "adelanto": "Trescientos años persiguiendo un juego de cara o cruz con valor esperado infinito que nadie acepta pagar caro: la paradoja que obligó a inventar la utilidad esperada.",
       "match_publicado": {
-        "slugs": ["la-moneda-que-prometia-el-infinito"],
+        "slugs": [
+          "la-moneda-que-prometia-el-infinito"
+        ],
         "slug_prefixes": []
       }
     },
@@ -30,7 +32,9 @@
       "entregas_previstas": 1,
       "adelanto": "Una investigación sobre el origen real de una de las leyendas técnicas y económicas más repetidas, contrastando el relato popular con la evidencia documental.",
       "match_publicado": {
-        "slugs": ["el-mito-del-pozo-que-buscaba-agua"],
+        "slugs": [
+          "el-mito-del-pozo-que-buscaba-agua"
+        ],
         "slug_prefixes": []
       }
     },
@@ -45,7 +49,9 @@
       "adelanto": "Del desafío de 1900 que terminó creando la computadora por accidente hasta los acertijos de un millón de dólares que todavía mantienen en jaque a la matemática.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["malditas-matematicas-"]
+        "slug_prefixes": [
+          "malditas-matematicas-"
+        ]
       }
     },
     {
@@ -59,7 +65,9 @@
       "adelanto": "Tres entregas que corren el velo cinematográfico del asalto al Banco Río de Acassuso (2006) para analizar su arquitectura operativa, los seguros, la causa judicial y las secuelas menos contadas.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["el-robo-del-siglo"]
+        "slug_prefixes": [
+          "el-robo-del-siglo"
+        ]
       }
     },
     {
@@ -73,7 +81,9 @@
       "adelanto": "Del robo al banco de Bariloche y el indulto del Devotazo a la Triple A, Automotores Orletti, el robo al Museo de Bellas Artes y el Estado paralelo argentino.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["anibal-gordon-la-franquicia-del-plomo"]
+        "slug_prefixes": [
+          "anibal-gordon-la-franquicia-del-plomo"
+        ]
       }
     },
     {
@@ -87,7 +97,9 @@
       "adelanto": "De las mesas de bonos a la máquina perfecta de Greenwich, la ceguera de la campana de Gauss, el viernes negro de Moscú y el rescate que anticipó 2008.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["cuando-dos-nobel-casi-quiebran-el"]
+        "slug_prefixes": [
+          "cuando-dos-nobel-casi-quiebran-el"
+        ]
       }
     },
     {
@@ -101,7 +113,9 @@
       "adelanto": "Dos genios del MIT, doce transistores para vencer a la ruleta, conteo de cartas en Las Vegas, veinte años invicto en Wall Street y la detección temprana del fraude de Madoff.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["la-computadora-en-el-zapato-"]
+        "slug_prefixes": [
+          "la-computadora-en-el-zapato-"
+        ]
       }
     },
     {
@@ -115,7 +129,9 @@
       "adelanto": "Pasaportes de la Cruz Roja, un cine de barrio en Olivos, un padre ciego, la emboscada en San Fernando, el vuelo desde Ezeiza y la crisis diplomática en la ONU.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["caceria-en-la-calle-garibaldi-"]
+        "slug_prefixes": [
+          "caceria-en-la-calle-garibaldi-"
+        ]
       }
     },
     {
@@ -129,7 +145,9 @@
       "adelanto": "Cómo cobrar hoy las ganancias imaginarias de veinte años, esconder deuda en sociedades con nombres de películas y arrastrar a la quiebra a una de las cinco grandes auditoras del mundo.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["enron-la-fabrica-de-humo-"]
+        "slug_prefixes": [
+          "enron-la-fabrica-de-humo-"
+        ]
       }
     },
     {
@@ -143,7 +161,9 @@
       "adelanto": "Seis catástrofes marítimas —Andrea Doria, Herald of Free Enterprise, Estonia, Prestige, Costa Concordia y El Faro— donde el mar cobró cada atajo de diseño y operación.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["grandes-naufragios-modernos-"]
+        "slug_prefixes": [
+          "grandes-naufragios-modernos-"
+        ]
       }
     },
     {
@@ -157,7 +177,9 @@
       "adelanto": "Volar una ciudad para cuadrar un inventario: decretos secretos, embarques clandestinos a Croacia y Ecuador, y las explosiones del 3 de noviembre de 1995 en la Fábrica Militar.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["rio-tercero-y-el-trafico-de-armas-"]
+        "slug_prefixes": [
+          "rio-tercero-y-el-trafico-de-armas-"
+        ]
       }
     },
     {
@@ -171,7 +193,9 @@
       "adelanto": "Un apagón en Oxford, máquinas de supervivencia, teoría de juegos evolutiva, el nacimiento de los memes y cinco décadas de debate científico tras el libro de Richard Dawkins.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["el-gen-egoista-cincuenta-anos-despues-"]
+        "slug_prefixes": [
+          "el-gen-egoista-cincuenta-anos-despues-"
+        ]
       }
     },
     {
@@ -185,7 +209,9 @@
       "adelanto": "El niño que corrigió un jornal a los tres años, descubrió planetas con mínimos cuadrados, administró fondos de viudas con rigor actuarial y murió silenciosamente millonario.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["vida-secretos-y-fortuna-de-carl-friedrich-gauss-"]
+        "slug_prefixes": [
+          "vida-secretos-y-fortuna-de-carl-friedrich-gauss-"
+        ]
       }
     },
     {
@@ -199,7 +225,9 @@
       "adelanto": "Un desembarco francés improvisado en Gales desató una corrida bancaria que forzó al Banco de Inglaterra a suspender la convertibilidad en oro durante veinticuatro años.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["el-dia-que-inglaterra-apago-el-oro-"]
+        "slug_prefixes": [
+          "el-dia-que-inglaterra-apago-el-oro-"
+        ]
       }
     },
     {
@@ -213,7 +241,9 @@
       "adelanto": "La jaula monetaria alemana en la que Londres se encerró sola y la jornada en que George Soros y Stanley Druckenmiller forzaron la salida británica del Sistema Monetario Europeo.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["quebrar-la-libra-esterlina-el-miercoles-"]
+        "slug_prefixes": [
+          "quebrar-la-libra-esterlina-el-miercoles-"
+        ]
       }
     },
     {
@@ -227,7 +257,9 @@
       "adelanto": "Ocho entregas desde los 600 cadetes de 1930, 1943, 1955, 1962, 1966 y 1976 hasta Malvinas, el Juicio a las Juntas de 1985 y el cierre definitivo del ciclo golpista en 1990.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["golpear-la-puerta-del-cuartel-"]
+        "slug_prefixes": [
+          "golpear-la-puerta-del-cuartel-"
+        ]
       }
     },
     {
@@ -241,7 +273,9 @@
       "adelanto": "Cómo dos familias armaron en 1908 un monopolio logístico de barcos, estancias y almacenes en la Patagonia que evolucionó hasta convertirse en uno de los gigantes del retail argentino.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["duenos-del-aislamiento-de-los-barcos"]
+        "slug_prefixes": [
+          "duenos-del-aislamiento-de-los-barcos"
+        ]
       }
     },
     {
@@ -255,7 +289,9 @@
       "adelanto": "La economía de la lana, el latifundio austral, el pacto incumplido de los estancieros y los fusilamientos de 1921 en Santa Cruz analizados desde sus causas económicas y políticas.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["velas-lana-y-mauser-"]
+        "slug_prefixes": [
+          "velas-lana-y-mauser-"
+        ]
       }
     },
     {
@@ -269,7 +305,9 @@
       "adelanto": "La madre láctea de Sunchales que quebró y los hijos que reinan: cómo del mismo tronco cooperativo nacieron la láctea en crisis, el gigante asegurador y la prepaga líder.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["el-mismo-apellido-tres-balances-"]
+        "slug_prefixes": [
+          "el-mismo-apellido-tres-balances-"
+        ]
       }
     },
     {
@@ -283,7 +321,121 @@
       "adelanto": "Cómo once cooperativas de pueblo desafiaron a las cerealeras multinacionales y construyeron un imperio agroindustrial, portuario y asegurador sin dueño individual.",
       "match_publicado": {
         "slugs": [],
-        "slug_prefixes": ["aca-el-gigante-sin-dueno-"]
+        "slug_prefixes": [
+          "aca-el-gigante-sin-dueno-"
+        ]
+      }
+    },
+    {
+      "id": "prox-primeras-burbujas-1637-1720",
+      "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2026-12-27",
+      "fecha_fin": "2026-12-29",
+      "entregas_previstas": 3,
+      "adelanto": "De los contratos futuros sin colateral en las tabernas de Haarlem (1637) al sistema monetario de John Law y el desplome del Mar del Sur en Londres que atrapó al propio Isaac Newton.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "burbujas-"
+        ]
+      }
+    },
+    {
+      "id": "prox-conquista-antartida",
+      "titulo": "El continente imposible — La conquista del Polo Sur y la geopolítica del hielo",
+      "tipo": "Serie",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "fecha_estreno": "2027-01-07",
+      "fecha_fin": "2027-01-14",
+      "entregas_previstas": 8,
+      "adelanto": "Ocho entregas técnicas, logísticas y geopolíticas sobre la conquista de la Antártida: desde los primeros veleros y el duelo Amundsen–Scott hasta Orcadas, la presencia argentina y el Tratado Antártico.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-continente-imposible-"
+        ]
+      }
+    },
+    {
+      "id": "prox-proyecto-huemul",
+      "titulo": "El sol embotellado — Proyecto Huemul, el espejismo que fundó el Balseiro",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-02-05",
+      "fecha_fin": "2027-02-08",
+      "entregas_previstas": 4,
+      "adelanto": "Cómo la Argentina de posguerra compró a puertas cerradas una promesa de fusión nuclear sin auditoría en el lago Nahuel Huapi, la inspección científica de 1952 y el salto institucional hacia el Instituto Balseiro e INVAP.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-sol-embotellado-"
+        ]
+      }
+    },
+    {
+      "id": "prox-botin-invisible",
+      "titulo": "El botín invisible — La guerra financiera detrás de los ejércitos",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-02-14",
+      "fecha_fin": "2027-02-19",
+      "entregas_previstas": 6,
+      "adelanto": "Del oro de Moscú (1936) y las letras MEFO a la neutralidad suiza, la Operación Bernhard, el arte saqueado y las cuentas dormidas de Safehaven: la guerra que se peleó en las bóvedas antes que en las trincheras.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-botin-invisible-"
+        ]
+      }
+    },
+    {
+      "id": "prox-yugulares-del-planeta",
+      "titulo": "Las yugulares del planeta y el peaje de los océanos",
+      "tipo": "Serie",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "fecha_estreno": "2027-05-07",
+      "fecha_fin": "2027-05-11",
+      "entregas_previstas": 5,
+      "adelanto": "Cinco cuellos de botella marítimos que mueven el comercio y la energía global: el Estrecho de Magallanes, Suez, Panamá, Ormuz, Malaca y el deshielo del Ártico, con la factura invisible de los seguros.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "las-yugulares-del-planeta-y-el-peaje-"
+        ]
+      }
+    },
+    {
+      "id": "prox-ferrocarriles-argentinos",
+      "titulo": "El país que corría sobre rieles — El esqueleto de hierro",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-05-14",
+      "fecha_fin": "2027-05-21",
+      "entregas_previstas": 8,
+      "adelanto": "Ocho entregas sobre el ferrocarril argentino desde 1854 hasta hoy: las tres trochas, el auge británico, la nacionalización, el Plan Larkin, los ramales cerrados, Once, los subsidios y el desafío del Paraná.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-pais-que-corria-sobre-rieles-"
+        ]
+      }
+    },
+    {
+      "id": "prox-pandemias-mundo",
+      "titulo": "El impuesto de la biología — Las pandemias que rediseñaron el mundo",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2027-05-30",
+      "fecha_fin": "2027-06-08",
+      "entregas_previstas": 10,
+      "adelanto": "Diez entregas que analizan las grandes crisis sanitarias como stress tests económicos, institucionales y actuariales: desde Roma y la Peste Negra hasta fiebre amarilla en Buenos Aires, 1918, viruela, VIH y COVID-19.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-impuesto-de-la-biologia-las-pandemias-"
+        ]
       }
     }
   ],
@@ -297,8 +449,14 @@
       "destacada": true,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["domar-el-azar", "domar-al-azar"],
-        "title_prefixes": ["domar el azar", "domar al azar"],
+        "slug_prefixes": [
+          "domar-el-azar",
+          "domar-al-azar"
+        ],
+        "title_prefixes": [
+          "domar el azar",
+          "domar al azar"
+        ],
         "slugs": []
       }
     },
@@ -311,8 +469,14 @@
       "destacada": true,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["grandes-tragedias-aereas", "copy-grandes-tragedias-aereas"],
-        "title_prefixes": ["grandes tragedias aéreas", "grandes tragedias aereas"],
+        "slug_prefixes": [
+          "grandes-tragedias-aereas",
+          "copy-grandes-tragedias-aereas"
+        ],
+        "title_prefixes": [
+          "grandes tragedias aéreas",
+          "grandes tragedias aereas"
+        ],
         "slugs": []
       }
     },
@@ -325,8 +489,13 @@
       "destacada": true,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["2008-la-crisis-de-la-subprime"],
-        "title_prefixes": ["2008 - la crisis de la subprime", "2008 — la crisis de la subprime"],
+        "slug_prefixes": [
+          "2008-la-crisis-de-la-subprime"
+        ],
+        "title_prefixes": [
+          "2008 - la crisis de la subprime",
+          "2008 — la crisis de la subprime"
+        ],
         "slugs": []
       }
     },
@@ -339,8 +508,13 @@
       "destacada": true,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["11-s-"],
-        "title_prefixes": ["11-s |", "11-s:"],
+        "slug_prefixes": [
+          "11-s-"
+        ],
+        "title_prefixes": [
+          "11-s |",
+          "11-s:"
+        ],
         "slugs": [
           "de-bojinka-a-los-misiles-guiados",
           "hamburgo-los-19-rastro-del-dinero",
@@ -361,8 +535,13 @@
       "destacada": true,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["segunda-guerra-mundial"],
-        "title_prefixes": ["segunda guerra mundial y el nazismo", "nazismo y la wwii"],
+        "slug_prefixes": [
+          "segunda-guerra-mundial"
+        ],
+        "title_prefixes": [
+          "segunda guerra mundial y el nazismo",
+          "nazismo y la wwii"
+        ],
         "slugs": [
           "el-nazismo-como-sistema",
           "la-genesis-del-holocausto",
@@ -386,8 +565,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["malditas-matematicas-"],
-        "title_prefixes": ["malditas matemáticas", "malditas matematicas"],
+        "slug_prefixes": [
+          "malditas-matematicas-"
+        ],
+        "title_prefixes": [
+          "malditas matemáticas",
+          "malditas matematicas"
+        ],
         "slugs": []
       }
     },
@@ -400,8 +584,12 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["el-robo-del-siglo"],
-        "title_prefixes": ["el robo del siglo"],
+        "slug_prefixes": [
+          "el-robo-del-siglo"
+        ],
+        "title_prefixes": [
+          "el robo del siglo"
+        ],
         "slugs": []
       }
     },
@@ -414,8 +602,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["anibal-gordon-"],
-        "title_prefixes": ["aníbal gordon", "anibal gordon"],
+        "slug_prefixes": [
+          "anibal-gordon-"
+        ],
+        "title_prefixes": [
+          "aníbal gordon",
+          "anibal gordon"
+        ],
         "slugs": []
       }
     },
@@ -428,8 +621,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["cuando-dos-nobel-casi-quiebran-el", "ltcm"],
-        "title_prefixes": ["cuando dos nobel casi quiebran el mundo"],
+        "slug_prefixes": [
+          "cuando-dos-nobel-casi-quiebran-el",
+          "ltcm"
+        ],
+        "title_prefixes": [
+          "cuando dos nobel casi quiebran el mundo"
+        ],
         "slugs": []
       }
     },
@@ -442,8 +640,12 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["la-computadora-en-el-zapato-"],
-        "title_prefixes": ["la computadora en el zapato"],
+        "slug_prefixes": [
+          "la-computadora-en-el-zapato-"
+        ],
+        "title_prefixes": [
+          "la computadora en el zapato"
+        ],
         "slugs": []
       }
     },
@@ -456,8 +658,15 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["caceria-en-la-calle-garibaldi-", "operacion-garibaldi-"],
-        "title_prefixes": ["operación garibaldi", "operacion garibaldi", "cacería en la calle garibaldi"],
+        "slug_prefixes": [
+          "caceria-en-la-calle-garibaldi-",
+          "operacion-garibaldi-"
+        ],
+        "title_prefixes": [
+          "operación garibaldi",
+          "operacion garibaldi",
+          "cacería en la calle garibaldi"
+        ],
         "slugs": []
       }
     },
@@ -470,8 +679,12 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["enron-"],
-        "title_prefixes": ["enron"],
+        "slug_prefixes": [
+          "enron-"
+        ],
+        "title_prefixes": [
+          "enron"
+        ],
         "slugs": []
       }
     },
@@ -484,8 +697,12 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["grandes-naufragios-"],
-        "title_prefixes": ["grandes naufragios"],
+        "slug_prefixes": [
+          "grandes-naufragios-"
+        ],
+        "title_prefixes": [
+          "grandes naufragios"
+        ],
         "slugs": []
       }
     },
@@ -498,8 +715,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["rio-tercero-y-el-trafico-de-armas-"],
-        "title_prefixes": ["río tercero", "rio tercero"],
+        "slug_prefixes": [
+          "rio-tercero-y-el-trafico-de-armas-"
+        ],
+        "title_prefixes": [
+          "río tercero",
+          "rio tercero"
+        ],
         "slugs": []
       }
     },
@@ -512,8 +734,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["el-gen-egoista-"],
-        "title_prefixes": ["el gen egoísta", "el gen egoista"],
+        "slug_prefixes": [
+          "el-gen-egoista-"
+        ],
+        "title_prefixes": [
+          "el gen egoísta",
+          "el gen egoista"
+        ],
         "slugs": []
       }
     },
@@ -526,8 +753,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["vida-secretos-y-fortuna-de-carl-friedrich-gauss-"],
-        "title_prefixes": ["el príncipe de los números", "el principe de los numeros"],
+        "slug_prefixes": [
+          "vida-secretos-y-fortuna-de-carl-friedrich-gauss-"
+        ],
+        "title_prefixes": [
+          "el príncipe de los números",
+          "el principe de los numeros"
+        ],
         "slugs": []
       }
     },
@@ -540,8 +772,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["el-dia-que-inglaterra-apago-el-oro-"],
-        "title_prefixes": ["el día que inglaterra apagó el oro", "el dia que inglaterra apago el oro"],
+        "slug_prefixes": [
+          "el-dia-que-inglaterra-apago-el-oro-"
+        ],
+        "title_prefixes": [
+          "el día que inglaterra apagó el oro",
+          "el dia que inglaterra apago el oro"
+        ],
         "slugs": []
       }
     },
@@ -554,8 +791,15 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["quebrar-la-libra-esterlina-", "miercoles-negro"],
-        "title_prefixes": ["quebrar la libra esterlina", "miércoles negro", "miercoles negro"],
+        "slug_prefixes": [
+          "quebrar-la-libra-esterlina-",
+          "miercoles-negro"
+        ],
+        "title_prefixes": [
+          "quebrar la libra esterlina",
+          "miércoles negro",
+          "miercoles negro"
+        ],
         "slugs": []
       }
     },
@@ -568,8 +812,16 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["golpear-la-puerta-del-cuartel-", "golpes-de-estado", "golpes-argentina"],
-        "title_prefixes": ["golpear la puerta del cuartel", "golpes de estado", "los golpes de estado"],
+        "slug_prefixes": [
+          "golpear-la-puerta-del-cuartel-",
+          "golpes-de-estado",
+          "golpes-argentina"
+        ],
+        "title_prefixes": [
+          "golpear la puerta del cuartel",
+          "golpes de estado",
+          "los golpes de estado"
+        ],
         "slugs": []
       }
     },
@@ -582,8 +834,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["duenos-del-aislamiento-de-los-barcos"],
-        "title_prefixes": ["dueños del aislamiento", "duenos del aislamiento"],
+        "slug_prefixes": [
+          "duenos-del-aislamiento-de-los-barcos"
+        ],
+        "title_prefixes": [
+          "dueños del aislamiento",
+          "duenos del aislamiento"
+        ],
         "slugs": []
       }
     },
@@ -596,8 +853,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["velas-lana-y-mauser-"],
-        "title_prefixes": ["velas, lana y mauser", "la patagonia trágica"],
+        "slug_prefixes": [
+          "velas-lana-y-mauser-"
+        ],
+        "title_prefixes": [
+          "velas, lana y mauser",
+          "la patagonia trágica"
+        ],
         "slugs": []
       }
     },
@@ -610,8 +872,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["el-mismo-apellido-tres-balances-"],
-        "title_prefixes": ["el mismo apellido, tres balances", "los tres sancor"],
+        "slug_prefixes": [
+          "el-mismo-apellido-tres-balances-"
+        ],
+        "title_prefixes": [
+          "el mismo apellido, tres balances",
+          "los tres sancor"
+        ],
         "slugs": []
       }
     },
@@ -624,8 +891,13 @@
       "destacada": false,
       "orden_articulos": "asc",
       "match": {
-        "slug_prefixes": ["aca-el-gigante-sin-dueno-"],
-        "title_prefixes": ["aca, el gigante sin dueño", "la multinacional sin dueño"],
+        "slug_prefixes": [
+          "aca-el-gigante-sin-dueno-"
+        ],
+        "title_prefixes": [
+          "aca, el gigante sin dueño",
+          "la multinacional sin dueño"
+        ],
         "slugs": []
       }
     },
@@ -640,7 +912,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["la-moneda-que-prometia-el-infinito"]
+        "slugs": [
+          "la-moneda-que-prometia-el-infinito"
+        ]
       }
     },
     {
@@ -654,7 +928,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["el-mito-del-pozo-que-buscaba-agua"]
+        "slugs": [
+          "el-mito-del-pozo-que-buscaba-agua"
+        ]
       }
     },
     {
@@ -668,7 +944,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["chamatkarharuko-ratna-gema-de-los"]
+        "slugs": [
+          "chamatkarharuko-ratna-gema-de-los"
+        ]
       }
     },
     {
@@ -682,7 +960,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["la-trampa-de-los-siglos-redondos"]
+        "slugs": [
+          "la-trampa-de-los-siglos-redondos"
+        ]
       }
     },
     {
@@ -696,7 +976,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["el-margen-mas-caro-de-la-historia"]
+        "slugs": [
+          "el-margen-mas-caro-de-la-historia"
+        ]
       }
     },
     {
@@ -710,7 +992,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["el-senor-de-los-anillos-guia-geopolitica"]
+        "slugs": [
+          "el-senor-de-los-anillos-guia-geopolitica"
+        ]
       }
     },
     {
@@ -724,7 +1008,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["ambulancias-billetes-marcados-y-metralla"]
+        "slugs": [
+          "ambulancias-billetes-marcados-y-metralla"
+        ]
       }
     },
     {
@@ -738,7 +1024,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["siete-metros-de-roca-y-un-trozo-de"]
+        "slugs": [
+          "siete-metros-de-roca-y-un-trozo-de"
+        ]
       }
     },
     {
@@ -752,7 +1040,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["naufragio-rescate-y-la-odisea-secreta"]
+        "slugs": [
+          "naufragio-rescate-y-la-odisea-secreta"
+        ]
       }
     },
     {
@@ -766,7 +1056,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["anatomia-de-una-tragedia-anunciada"]
+        "slugs": [
+          "anatomia-de-una-tragedia-anunciada"
+        ]
       }
     },
     {
@@ -780,7 +1072,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["fuego-sobre-la-bahia-el-dia-que-el"]
+        "slugs": [
+          "fuego-sobre-la-bahia-el-dia-que-el"
+        ]
       }
     },
     {
@@ -794,7 +1088,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["la-paradoja-de-norrmalmstorg-el-nacimiento"]
+        "slugs": [
+          "la-paradoja-de-norrmalmstorg-el-nacimiento"
+        ]
       }
     },
     {
@@ -808,7 +1104,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["la-odisea-del-yelcho-el-milagro-antartico"]
+        "slugs": [
+          "la-odisea-del-yelcho-el-milagro-antartico"
+        ]
       }
     },
     {
@@ -822,7 +1120,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["eva-peron-los-hechos-el-mito-y-la"]
+        "slugs": [
+          "eva-peron-los-hechos-el-mito-y-la"
+        ]
       }
     },
     {
@@ -836,7 +1136,9 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["la-llegada-del-hombre-a-la-luna"]
+        "slugs": [
+          "la-llegada-del-hombre-a-la-luna"
+        ]
       }
     },
     {
@@ -850,7 +1152,138 @@
       "match": {
         "slug_prefixes": [],
         "title_prefixes": [],
-        "slugs": ["rene-geronimo-favaloro-1923-2000"]
+        "slugs": [
+          "rene-geronimo-favaloro-1923-2000"
+        ]
+      }
+    },
+    {
+      "id": "primeras-burbujas-1637-1720",
+      "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Tres entregas forenses sobre las primeras grandes manías especulativas: los contratos a término sobre tulipanes en Haarlem, el esquema monetario de John Law y el colapso del Mar del Sur en Londres.",
+      "por_que_es_interesante": "Desarma los mecanismos financieros reales —derivados sin colateral, riesgo de contraparte y apalancamiento— que explican por qué ni la inteligencia más brillante inmuniza contra el pánico.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "burbujas-"
+        ],
+        "title_prefixes": [
+          "burbujas:"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "conquista-antartida",
+      "titulo": "El continente imposible — La conquista del Polo Sur y la geopolítica del hielo",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "descripcion": "Ocho entregas sobre cómo la humanidad aprendió a operar en la Antártida: expediciones navales, el duelo Amundsen–Scott, Shackleton, la presencia argentina desde 1904 y el Tratado Antártico.",
+      "por_que_es_interesante": "Evita los lugares comunes escolares para analizar la historia polar desde la logística extrema, la gestión del riesgo y la disputa diplomática por el último continente.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "el-continente-imposible-"
+        ],
+        "title_prefixes": [
+          "el continente imposible"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "proyecto-huemul",
+      "titulo": "El sol embotellado — Proyecto Huemul, el espejismo que fundó el Balseiro",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Cuatro entregas sobre el Proyecto Huemul (1948-1952): la promesa secreta de fusión nuclear en el lago Nahuel Huapi, la chequera sin auditoría, la revisión científica y el nacimiento del Instituto Balseiro e INVAP.",
+      "por_que_es_interesante": "Muestra qué ocurre cuando el secreto de Estado reemplaza a la revisión por pares, y cómo de un fiasco costoso nació una de las mayores instituciones científicas argentinas.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "el-sol-embotellado-"
+        ],
+        "title_prefixes": [
+          "el sol embotellado"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "botin-invisible",
+      "titulo": "El botín invisible — La guerra financiera detrás de los ejércitos",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Seis entregas sobre la trastienda monetaria de los conflictos europeos: el oro de Moscú, las letras MEFO, la neutralidad suiza, la Operación Bernhard, el arte saqueado y las cuentas de Safehaven.",
+      "por_que_es_interesante": "Cuenta la historia del siglo XX siguiendo los libros mayores, las bóvedas y las monedas de ocupación que sostuvieron —y definieron— la guerra real.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "el-botin-invisible-"
+        ],
+        "title_prefixes": [
+          "el botín invisible",
+          "el botin invisible"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "yugulares-del-planeta",
+      "titulo": "Las yugulares del planeta y el peaje de los océanos",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "descripcion": "Cinco entregas sobre los grandes estrechos y canales marítimos: Magallanes, Suez, Panamá, Ormuz, Malaca y el deshielo del Ártico, junto con el costo oculto de las primas de seguro.",
+      "por_que_es_interesante": "Conecta geografía física, ingeniería hidráulica, energía y riesgo marítimo para entender por qué un solo barco atravesado puede paralizar cadenas de suministro enteras.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "las-yugulares-del-planeta-y-el-peaje-"
+        ],
+        "title_prefixes": [
+          "las yugulares del planeta"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "ferrocarriles-argentinos",
+      "titulo": "El país que corría sobre rieles — El esqueleto de hierro",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Ocho entregas sobre la historia completa del ferrocarril argentino desde 1854 hasta la actualidad: garantías estatales, tres trochas, nacionalización, Plan Larkin, cierres, Once, subsidios y el embudo del Paraná.",
+      "por_que_es_interesante": "Reconstruye con datos y balances cómo el riel moldeó el mapa económico argentino y qué lecciones deja para diseñar una red logística viable.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "el-pais-que-corria-sobre-rieles-"
+        ],
+        "title_prefixes": [
+          "el país que corría sobre rieles",
+          "el pais que corria sobre rieles"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "pandemias-mundo",
+      "titulo": "El impuesto de la biología — Las pandemias que rediseñaron el mundo",
+      "eje_tematico": "Especiales y Ciencia",
+      "descripcion": "Diez entregas sobre las grandes crisis sanitarias desde la Antigüedad hasta 2026: Roma y Bizancio, Peste Negra, América, estadística epidemiológica, fiebre amarilla en Buenos Aires, 1918, viruela, VIH/Ébola y COVID-19.",
+      "por_que_es_interesante": "Trata cada pandemia como un stress test económico, institucional y actuarial que transformó salarios, Estados, medicina pública y gestión del riesgo de cola.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "el-impuesto-de-la-biologia-las-pandemias-"
+        ],
+        "title_prefixes": [
+          "el impuesto de la biología",
+          "el impuesto de la biologia"
+        ],
+        "slugs": []
       }
     }
   ]

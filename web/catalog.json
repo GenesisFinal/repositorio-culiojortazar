@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:50:46Z",
+  "updated_at": "2026-12-19T19:30:36Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -27,7 +27,7 @@
     "total_efemerides": 249,
     "total_series": 22,
     "total_articulos_series": 83,
-    "total_proximamente": 17
+    "total_proximamente": 24
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -3836,6 +3836,16 @@
   ],
   "proximamente": [
     {
+      "id": "prox-primeras-burbujas-1637-1720",
+      "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2026-12-27",
+      "fecha_fin": "2026-12-29",
+      "entregas_previstas": 3,
+      "adelanto": "De los contratos futuros sin colateral en las tabernas de Haarlem (1637) al sistema monetario de John Law y el desplome del Mar del Sur en Londres que atrapó al propio Isaac Newton."
+    },
+    {
       "id": "prox-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
       "tipo": "Serie",
@@ -3844,6 +3854,16 @@
       "fecha_fin": "2027-01-05",
       "entregas_previstas": 3,
       "adelanto": "Tres entregas que corren el velo cinematográfico del asalto al Banco Río de Acassuso (2006) para analizar su arquitectura operativa, los seguros, la causa judicial y las secuelas menos contadas."
+    },
+    {
+      "id": "prox-conquista-antartida",
+      "titulo": "El continente imposible — La conquista del Polo Sur y la geopolítica del hielo",
+      "tipo": "Serie",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "fecha_estreno": "2027-01-07",
+      "fecha_fin": "2027-01-14",
+      "entregas_previstas": 8,
+      "adelanto": "Ocho entregas técnicas, logísticas y geopolíticas sobre la conquista de la Antártida: desde los primeros veleros y el duelo Amundsen–Scott hasta Orcadas, la presencia argentina y el Tratado Antártico."
     },
     {
       "id": "prox-anibal-gordon",
@@ -3876,6 +3896,16 @@
       "adelanto": "Dos genios del MIT, doce transistores para vencer a la ruleta, conteo de cartas en Las Vegas, veinte años invicto en Wall Street y la detección temprana del fraude de Madoff."
     },
     {
+      "id": "prox-proyecto-huemul",
+      "titulo": "El sol embotellado — Proyecto Huemul, el espejismo que fundó el Balseiro",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-02-05",
+      "fecha_fin": "2027-02-08",
+      "entregas_previstas": 4,
+      "adelanto": "Cómo la Argentina de posguerra compró a puertas cerradas una promesa de fusión nuclear sin auditoría en el lago Nahuel Huapi, la inspección científica de 1952 y el salto institucional hacia el Instituto Balseiro e INVAP."
+    },
+    {
       "id": "prox-operacion-garibaldi",
       "titulo": "Operación Garibaldi: la captura de Adolf Eichmann",
       "tipo": "Serie",
@@ -3884,6 +3914,16 @@
       "fecha_fin": "2027-02-13",
       "entregas_previstas": 4,
       "adelanto": "Pasaportes de la Cruz Roja, un cine de barrio en Olivos, un padre ciego, la emboscada en San Fernando, el vuelo desde Ezeiza y la crisis diplomática en la ONU."
+    },
+    {
+      "id": "prox-botin-invisible",
+      "titulo": "El botín invisible — La guerra financiera detrás de los ejércitos",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-02-14",
+      "fecha_fin": "2027-02-19",
+      "entregas_previstas": 6,
+      "adelanto": "Del oro de Moscú (1936) y las letras MEFO a la neutralidad suiza, la Operación Bernhard, el arte saqueado y las cuentas dormidas de Safehaven: la guerra que se peleó en las bóvedas antes que en las trincheras."
     },
     {
       "id": "prox-enron-y-andersen",
@@ -3996,6 +4036,26 @@
       "adelanto": "La madre láctea de Sunchales que quebró y los hijos que reinan: cómo del mismo tronco cooperativo nacieron la láctea en crisis, el gigante asegurador y la prepaga líder."
     },
     {
+      "id": "prox-yugulares-del-planeta",
+      "titulo": "Las yugulares del planeta y el peaje de los océanos",
+      "tipo": "Serie",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "fecha_estreno": "2027-05-07",
+      "fecha_fin": "2027-05-11",
+      "entregas_previstas": 5,
+      "adelanto": "Cinco cuellos de botella marítimos que mueven el comercio y la energía global: el Estrecho de Magallanes, Suez, Panamá, Ormuz, Malaca y el deshielo del Ártico, con la factura invisible de los seguros."
+    },
+    {
+      "id": "prox-ferrocarriles-argentinos",
+      "titulo": "El país que corría sobre rieles — El esqueleto de hierro",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-05-14",
+      "fecha_fin": "2027-05-21",
+      "entregas_previstas": 8,
+      "adelanto": "Ocho entregas sobre el ferrocarril argentino desde 1854 hasta hoy: las tres trochas, el auge británico, la nacionalización, el Plan Larkin, los ramales cerrados, Once, los subsidios y el desafío del Paraná."
+    },
+    {
       "id": "prox-aca",
       "titulo": "ACA, el gigante sin dueño: la cooperativa que juega en Primera",
       "tipo": "Serie",
@@ -4004,6 +4064,16 @@
       "fecha_fin": "2027-05-28",
       "entregas_previstas": 2,
       "adelanto": "Cómo once cooperativas de pueblo desafiaron a las cerealeras multinacionales y construyeron un imperio agroindustrial, portuario y asegurador sin dueño individual."
+    },
+    {
+      "id": "prox-pandemias-mundo",
+      "titulo": "El impuesto de la biología — Las pandemias que rediseñaron el mundo",
+      "tipo": "Serie",
+      "eje_tematico": "Especiales y Ciencia",
+      "fecha_estreno": "2027-05-30",
+      "fecha_fin": "2027-06-08",
+      "entregas_previstas": 10,
+      "adelanto": "Diez entregas que analizan las grandes crisis sanitarias como stress tests económicos, institucionales y actuariales: desde Roma y la Peste Negra hasta fiebre amarilla en Buenos Aires, 1918, viruela, VIH y COVID-19."
     }
   ]
 }
