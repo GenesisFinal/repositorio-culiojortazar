@@ -55,6 +55,22 @@
       }
     },
     {
+      "id": "prox-primeras-burbujas-1637-1720",
+      "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2026-12-27",
+      "fecha_fin": "2026-12-29",
+      "entregas_previstas": 3,
+      "adelanto": "De los contratos futuros sin colateral en las tabernas de Haarlem (1637) al sistema monetario de John Law y el desplome del Mar del Sur en Londres que atrapó al propio Isaac Newton.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "burbujas-"
+        ]
+      }
+    },
+    {
       "id": "prox-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
       "tipo": "Serie",
@@ -67,6 +83,22 @@
         "slugs": [],
         "slug_prefixes": [
           "el-robo-del-siglo"
+        ]
+      }
+    },
+    {
+      "id": "prox-conquista-antartida",
+      "titulo": "El continente imposible — La conquista del Polo Sur y la geopolítica del hielo",
+      "tipo": "Serie",
+      "eje_tematico": "Geopolítica e Historia Contemporánea",
+      "fecha_estreno": "2027-01-07",
+      "fecha_fin": "2027-01-14",
+      "entregas_previstas": 8,
+      "adelanto": "Ocho entregas técnicas, logísticas y geopolíticas sobre la conquista de la Antártida: desde los primeros veleros y el duelo Amundsen–Scott hasta Orcadas, la presencia argentina y el Tratado Antártico.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-continente-imposible-"
         ]
       }
     },
@@ -119,6 +151,22 @@
       }
     },
     {
+      "id": "prox-proyecto-huemul",
+      "titulo": "El sol embotellado — Proyecto Huemul, el espejismo que fundó el Balseiro",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-02-05",
+      "fecha_fin": "2027-02-08",
+      "entregas_previstas": 4,
+      "adelanto": "Cómo la Argentina de posguerra compró a puertas cerradas una promesa de fusión nuclear sin auditoría en el lago Nahuel Huapi, la inspección científica de 1952 y el salto institucional hacia el Instituto Balseiro e INVAP.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-sol-embotellado-"
+        ]
+      }
+    },
+    {
       "id": "prox-operacion-garibaldi",
       "titulo": "Operación Garibaldi: la captura de Adolf Eichmann",
       "tipo": "Serie",
@@ -131,6 +179,22 @@
         "slugs": [],
         "slug_prefixes": [
           "caceria-en-la-calle-garibaldi-"
+        ]
+      }
+    },
+    {
+      "id": "prox-botin-invisible",
+      "titulo": "El botín invisible — La guerra financiera detrás de los ejércitos",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-02-14",
+      "fecha_fin": "2027-02-19",
+      "entregas_previstas": 6,
+      "adelanto": "Del oro de Moscú (1936) y las letras MEFO a la neutralidad suiza, la Operación Bernhard, el arte saqueado y las cuentas dormidas de Safehaven: la guerra que se peleó en las bóvedas antes que en las trincheras.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-botin-invisible-"
         ]
       }
     },
@@ -165,6 +229,22 @@
           "grandes-naufragios-modernos-"
         ]
       }
+    },
+    {
+      "id": "prox-el-relojero-contra-los-astronomos",
+      "titulo": "El relojero contra los astrónomos",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-03-11",
+      "entregas_previstas": 5,
+      "adelanto": "En octubre de 1707 cuatro buques de guerra británicos se despedazaron contra unos escollos que creían lejos por no saber qué hora era en Londres. El Parlamento respondió ofreciendo una fortuna que enfrentó a los cielos con los engranajes.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-relojero-contra-los-astronomos-"
+        ]
+      },
+      "fecha_fin": "2027-03-15"
     },
     {
       "id": "prox-rio-tercero",
@@ -311,86 +391,6 @@
       }
     },
     {
-      "id": "prox-aca",
-      "titulo": "ACA, el gigante sin dueño: la cooperativa que juega en Primera",
-      "tipo": "Serie",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "fecha_estreno": "2027-05-27",
-      "fecha_fin": "2027-05-28",
-      "entregas_previstas": 2,
-      "adelanto": "Cómo once cooperativas de pueblo desafiaron a las cerealeras multinacionales y construyeron un imperio agroindustrial, portuario y asegurador sin dueño individual.",
-      "match_publicado": {
-        "slugs": [],
-        "slug_prefixes": [
-          "aca-el-gigante-sin-dueno-"
-        ]
-      }
-    },
-    {
-      "id": "prox-primeras-burbujas-1637-1720",
-      "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
-      "tipo": "Serie",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "fecha_estreno": "2026-12-27",
-      "fecha_fin": "2026-12-29",
-      "entregas_previstas": 3,
-      "adelanto": "De los contratos futuros sin colateral en las tabernas de Haarlem (1637) al sistema monetario de John Law y el desplome del Mar del Sur en Londres que atrapó al propio Isaac Newton.",
-      "match_publicado": {
-        "slugs": [],
-        "slug_prefixes": [
-          "burbujas-"
-        ]
-      }
-    },
-    {
-      "id": "prox-conquista-antartida",
-      "titulo": "El continente imposible — La conquista del Polo Sur y la geopolítica del hielo",
-      "tipo": "Serie",
-      "eje_tematico": "Geopolítica e Historia Contemporánea",
-      "fecha_estreno": "2027-01-07",
-      "fecha_fin": "2027-01-14",
-      "entregas_previstas": 8,
-      "adelanto": "Ocho entregas técnicas, logísticas y geopolíticas sobre la conquista de la Antártida: desde los primeros veleros y el duelo Amundsen–Scott hasta Orcadas, la presencia argentina y el Tratado Antártico.",
-      "match_publicado": {
-        "slugs": [],
-        "slug_prefixes": [
-          "el-continente-imposible-"
-        ]
-      }
-    },
-    {
-      "id": "prox-proyecto-huemul",
-      "titulo": "El sol embotellado — Proyecto Huemul, el espejismo que fundó el Balseiro",
-      "tipo": "Serie",
-      "eje_tematico": "Historia Argentina y Crónica Forense",
-      "fecha_estreno": "2027-02-05",
-      "fecha_fin": "2027-02-08",
-      "entregas_previstas": 4,
-      "adelanto": "Cómo la Argentina de posguerra compró a puertas cerradas una promesa de fusión nuclear sin auditoría en el lago Nahuel Huapi, la inspección científica de 1952 y el salto institucional hacia el Instituto Balseiro e INVAP.",
-      "match_publicado": {
-        "slugs": [],
-        "slug_prefixes": [
-          "el-sol-embotellado-"
-        ]
-      }
-    },
-    {
-      "id": "prox-botin-invisible",
-      "titulo": "El botín invisible — La guerra financiera detrás de los ejércitos",
-      "tipo": "Serie",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "fecha_estreno": "2027-02-14",
-      "fecha_fin": "2027-02-19",
-      "entregas_previstas": 6,
-      "adelanto": "Del oro de Moscú (1936) y las letras MEFO a la neutralidad suiza, la Operación Bernhard, el arte saqueado y las cuentas dormidas de Safehaven: la guerra que se peleó en las bóvedas antes que en las trincheras.",
-      "match_publicado": {
-        "slugs": [],
-        "slug_prefixes": [
-          "el-botin-invisible-"
-        ]
-      }
-    },
-    {
       "id": "prox-yugulares-del-planeta",
       "titulo": "Las yugulares del planeta y el peaje de los océanos",
       "tipo": "Serie",
@@ -419,6 +419,22 @@
         "slugs": [],
         "slug_prefixes": [
           "el-pais-que-corria-sobre-rieles-"
+        ]
+      }
+    },
+    {
+      "id": "prox-aca",
+      "titulo": "ACA, el gigante sin dueño: la cooperativa que juega en Primera",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-05-27",
+      "fecha_fin": "2027-05-28",
+      "entregas_previstas": 2,
+      "adelanto": "Cómo once cooperativas de pueblo desafiaron a las cerealeras multinacionales y construyeron un imperio agroindustrial, portuario y asegurador sin dueño individual.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "aca-el-gigante-sin-dueno-"
         ]
       }
     },
@@ -1282,6 +1298,24 @@
         "title_prefixes": [
           "el impuesto de la biología",
           "el impuesto de la biologia"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "el-relojero-contra-los-astronomos",
+      "titulo": "El relojero contra los astrónomos",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "En octubre de 1707 cuatro buques de guerra británicos se despedazaron contra unos escollos que creían lejos por no saber qué hora era en Londres. El Parlamento respondió ofreciendo una fortuna que enfrentó a los cielos con los engranajes.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "el-relojero-contra-los-astronomos-"
+        ],
+        "title_prefixes": [
+          "el relojero contra los astrónomos"
         ],
         "slugs": []
       }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:30:36Z",
+  "updated_at": "2026-12-19T21:03:10Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -27,7 +27,7 @@
     "total_efemerides": 249,
     "total_series": 22,
     "total_articulos_series": 83,
-    "total_proximamente": 24
+    "total_proximamente": 25
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -3944,6 +3944,16 @@
       "fecha_fin": "2027-03-09",
       "entregas_previstas": 6,
       "adelanto": "Seis catástrofes marítimas —Andrea Doria, Herald of Free Enterprise, Estonia, Prestige, Costa Concordia y El Faro— donde el mar cobró cada atajo de diseño y operación."
+    },
+    {
+      "id": "prox-el-relojero-contra-los-astronomos",
+      "titulo": "El relojero contra los astrónomos",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-03-11",
+      "fecha_fin": "2027-03-15",
+      "entregas_previstas": 5,
+      "adelanto": "En octubre de 1707 cuatro buques de guerra británicos se despedazaron contra unos escollos que creían lejos por no saber qué hora era en Londres. El Parlamento respondió ofreciendo una fortuna que enfrentó a los cielos con los engranajes."
     },
     {
       "id": "prox-rio-tercero",
