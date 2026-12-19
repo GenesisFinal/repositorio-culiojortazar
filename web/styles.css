@@ -1138,6 +1138,35 @@ a:hover {
   display: none;
 }
 
+/* CALENDAR LINK CALLOUT */
+.btn-calendar {
+  background: #2b5d7a;
+  color: #ffffff;
+}
+
+.btn-calendar:hover {
+  background: #1f4660;
+}
+
+.efem-calendar-callout {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  padding: 13px 16px;
+  border-radius: 10px;
+  background: #eef4f8;
+  border: 1px solid #cddde8;
+}
+
+.efem-calendar-callout-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
 /* FOOTER */
 .site-footer {
   border-top: 1px solid var(--border);
