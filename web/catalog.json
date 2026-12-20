@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:37:46Z",
+  "updated_at": "2026-12-20T22:13:54Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -27,7 +27,7 @@
     "total_efemerides": 250,
     "total_series": 22,
     "total_articulos_series": 84,
-    "total_proximamente": 26
+    "total_proximamente": 28
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -4114,6 +4114,26 @@
       "fecha_fin": "2027-06-20",
       "entregas_previstas": 11,
       "adelanto": "Cómo medir cuarenta y tres años de economía sin propaganda, nostalgia ni trampas estadísticas: cinco reglas contables y la fotografía exacta del país que recibió Raúl Alfonsín el 10 de diciembre de 1983."
+    },
+    {
+      "id": "prox-nadie-audita-al-que-gana",
+      "titulo": "Nadie audita al que gana",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-06-23",
+      "fecha_fin": "2027-06-28",
+      "entregas_previstas": 6,
+      "adelanto": "En 1992, la banca británica más respetada de Londres le entregó en Singapur a un joven de veinticinco años las llaves de la mesa de operaciones y de su propia contabilidad."
+    },
+    {
+      "id": "prox-la-nube-esta-mojada",
+      "titulo": "La nube está mojada",
+      "tipo": "Serie",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "fecha_estreno": "2027-07-01",
+      "fecha_fin": "2027-07-06",
+      "entregas_previstas": 6,
+      "adelanto": "Casi todo el tráfico digital del planeta y más de US$10 billones diarios en pagos cruzan por el fondo del mar. Todo empezó en 1858, cuando un empresario papelero, un físico brillante y el barco más grande del mundo aprendieron a domesticar el Atlántico."
     }
   ]
 }

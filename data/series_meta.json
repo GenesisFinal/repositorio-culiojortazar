@@ -469,6 +469,38 @@
         ]
       },
       "fecha_fin": "2027-06-20"
+    },
+    {
+      "id": "prox-nadie-audita-al-que-gana",
+      "titulo": "Nadie audita al que gana",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-06-23",
+      "entregas_previstas": 6,
+      "adelanto": "En 1992, la banca británica más respetada de Londres le entregó en Singapur a un joven de veinticinco años las llaves de la mesa de operaciones y de su propia contabilidad.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "nadie-audita-al-que-gana-"
+        ]
+      },
+      "fecha_fin": "2027-06-28"
+    },
+    {
+      "id": "prox-la-nube-esta-mojada",
+      "titulo": "La nube está mojada",
+      "tipo": "Serie",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "fecha_estreno": "2027-07-01",
+      "entregas_previstas": 6,
+      "adelanto": "Casi todo el tráfico digital del planeta y más de US$10 billones diarios en pagos cruzan por el fondo del mar. Todo empezó en 1858, cuando un empresario papelero, un físico brillante y el barco más grande del mundo aprendieron a domesticar el Atlántico.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "la-nube-esta-mojada-"
+        ]
+      },
+      "fecha_fin": "2027-07-06"
     }
   ],
   "series": [
@@ -1350,6 +1382,42 @@
         ],
         "title_prefixes": [
           "el inventario del poder"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "nadie-audita-al-que-gana",
+      "titulo": "Nadie audita al que gana",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "En 1992, la banca británica más respetada de Londres le entregó en Singapur a un joven de veinticinco años las llaves de la mesa de operaciones y de su propia contabilidad.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "nadie-audita-al-que-gana-"
+        ],
+        "title_prefixes": [
+          "nadie audita al que gana"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "la-nube-esta-mojada",
+      "titulo": "La nube está mojada",
+      "eje_tematico": "Ingeniería Forense y Catástrofes",
+      "descripcion": "Casi todo el tráfico digital del planeta y más de US$10 billones diarios en pagos cruzan por el fondo del mar. Todo empezó en 1858, cuando un empresario papelero, un físico brillante y el barco más grande del mundo aprendieron a domesticar el Atlántico.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "la-nube-esta-mojada-"
+        ],
+        "title_prefixes": [
+          "la nube está mojada"
         ],
         "slugs": []
       }
