@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:03:10Z",
+  "updated_at": "2026-12-20T12:15:49Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,10 +23,10 @@
     3
   ],
   "stats": {
-    "total_posts": 333,
-    "total_efemerides": 249,
+    "total_posts": 335,
+    "total_efemerides": 250,
     "total_series": 22,
-    "total_articulos_series": 83,
+    "total_articulos_series": 84,
     "total_proximamente": 25
   },
   "ejes_tematicos": [
@@ -37,6 +37,17 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "12-20": {
+      "key": "12-20",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 20,
+      "title": "Efemérides del 20 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-20-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!cJfT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F469f2169-211d-4375-81bb-e76a9f18458f_1376x768.jpeg",
+      "post_date": "2026-12-20"
+    },
     "12-19": {
       "key": "12-19",
       "month": 12,
@@ -80,6 +91,17 @@
       "url": "https://culiojortazar.substack.com/p/efemerides-del-16-de-diciembre",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!zgPv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F432493f6-1cf0-45d7-847c-749f1a094948_1376x768.jpeg",
       "post_date": "2026-12-16"
+    },
+    "12-15": {
+      "key": "12-15",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 15,
+      "title": "Efemérides del 15 de diciembre",
+      "subtitle": "El saber no ocupa lugar",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-15-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!X55f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ed2ed29-ead2-4346-a415-84861bb70e03_1376x768.jpeg",
+      "post_date": "2026-12-15"
     },
     "12-14": {
       "key": "12-14",
@@ -179,17 +201,6 @@
       "url": "https://culiojortazar.substack.com/p/efemerides-del-6-de-diciembre",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!Y13c!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcf4fbee-ae52-468e-bdfd-172853f46bce_1376x768.jpeg",
       "post_date": "2026-12-06"
-    },
-    "12-15": {
-      "key": "12-15",
-      "month": 12,
-      "month_name": "Diciembre",
-      "day": 15,
-      "title": "Efemérides del 15 de diciembre",
-      "subtitle": "El saber no ocupa lugar",
-      "url": "https://culiojortazar.substack.com/p/efemerides-del-15-de-diciembre",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!X55f!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ed2ed29-ead2-4346-a415-84861bb70e03_1376x768.jpeg",
-      "post_date": "2026-12-05"
     },
     "12-05": {
       "key": "12-05",
@@ -1497,7 +1508,7 @@
       "title": "Efemérides del 9 de agosto",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-9-de-agosto",
-      "cover_image": "",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!SkUi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f1953f9-f103-44e8-aa3c-7d8897647b41_1376x774.jpeg",
       "post_date": "2026-08-09"
     },
     "08-08": {
@@ -2786,8 +2797,8 @@
       "por_que_es_interesante": "Muestra cómo intentar resolver acertijos puramente abstractos terminó alumbrando la computación moderna, la criptografía y los límites mismos del conocimiento.",
       "miniatura": "https://substackcdn.com/image/fetch/$s_!YrTJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3763c745-cd08-43cd-a31a-b94c87f87eda_1376x768.png",
       "destacada": false,
-      "cantidad_articulos": 2,
-      "ultima_actualizacion": "2026-12-19",
+      "cantidad_articulos": 3,
+      "ultima_actualizacion": "2026-12-20",
       "auto_detectada": false,
       "articulos": [
         {
@@ -2807,6 +2818,15 @@
           "post_date": "2026-12-19",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!VNIG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd656b4d-a1cb-4b82-b7c1-1fecf5351abb_1376x768.png",
           "wordcount": 1154
+        },
+        {
+          "orden": 3,
+          "title": "Malditas Matemáticas: Los acertijos que rompieron un siglo",
+          "subtitle": "Claves bancarias y el ermitaño que rechazó un millón de dólares",
+          "url": "https://culiojortazar.substack.com/p/malditas-matematicas-los-acertijos",
+          "post_date": "2026-12-20",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!uX_l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2e7af05-729c-44e8-9373-73e8927188d3_1376x768.png",
+          "wordcount": 1179
         }
       ]
     },
