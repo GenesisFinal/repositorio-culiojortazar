@@ -453,6 +453,22 @@
           "el-impuesto-de-la-biologia-las-pandemias-"
         ]
       }
+    },
+    {
+      "id": "prox-el-inventario-del-poder",
+      "titulo": "El inventario del poder",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-06-10",
+      "entregas_previstas": 11,
+      "adelanto": "Cómo medir cuarenta y tres años de economía sin propaganda, nostalgia ni trampas estadísticas: cinco reglas contables y la fotografía exacta del país que recibió Raúl Alfonsín el 10 de diciembre de 1983.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "el-inventario-del-poder-"
+        ]
+      },
+      "fecha_fin": "2027-06-20"
     }
   ],
   "series": [
@@ -1316,6 +1332,24 @@
         ],
         "title_prefixes": [
           "el relojero contra los astrónomos"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "el-inventario-del-poder",
+      "titulo": "El inventario del poder",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Cómo medir cuarenta y tres años de economía sin propaganda, nostalgia ni trampas estadísticas: cinco reglas contables y la fotografía exacta del país que recibió Raúl Alfonsín el 10 de diciembre de 1983.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "el-inventario-del-poder-"
+        ],
+        "title_prefixes": [
+          "el inventario del poder"
         ],
         "slugs": []
       }

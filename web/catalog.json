@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T12:15:49Z",
+  "updated_at": "2026-12-20T12:17:14Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -27,7 +27,7 @@
     "total_efemerides": 250,
     "total_series": 22,
     "total_articulos_series": 84,
-    "total_proximamente": 25
+    "total_proximamente": 26
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -4104,6 +4104,16 @@
       "fecha_fin": "2027-06-08",
       "entregas_previstas": 10,
       "adelanto": "Diez entregas que analizan las grandes crisis sanitarias como stress tests económicos, institucionales y actuariales: desde Roma y la Peste Negra hasta fiebre amarilla en Buenos Aires, 1918, viruela, VIH y COVID-19."
+    },
+    {
+      "id": "prox-el-inventario-del-poder",
+      "titulo": "El inventario del poder",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-06-10",
+      "fecha_fin": "2027-06-20",
+      "entregas_previstas": 11,
+      "adelanto": "Cómo medir cuarenta y tres años de economía sin propaganda, nostalgia ni trampas estadísticas: cinco reglas contables y la fotografía exacta del país que recibió Raúl Alfonsín el 10 de diciembre de 1983."
     }
   ]
 }
