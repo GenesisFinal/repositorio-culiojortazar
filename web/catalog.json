@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:13:54Z",
+  "updated_at": "2026-12-21T12:34:07Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,8 +23,8 @@
     3
   ],
   "stats": {
-    "total_posts": 335,
-    "total_efemerides": 250,
+    "total_posts": 336,
+    "total_efemerides": 251,
     "total_series": 22,
     "total_articulos_series": 84,
     "total_proximamente": 28
@@ -37,6 +37,17 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "12-21": {
+      "key": "12-21",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 21,
+      "title": "Efemérides del 21 de diciembre",
+      "subtitle": "El saber no ocupa lugar",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-21-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!evyX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2af63890-95ef-4a7b-b546-62e3722256e6_1376x768.jpeg",
+      "post_date": "2026-12-21"
+    },
     "12-20": {
       "key": "12-20",
       "month": 12,
@@ -1013,7 +1024,7 @@
       "title": "Efemérides del 23 de septiembre",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-23-de-septiembre",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!lSG4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4dbbd3b-bd01-47dd-b90f-31cb9d0ee451_1376x768.jpeg",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!1z_e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14080a95-dea8-4bf5-8b8f-bcfc80b5738d_1376x774.jpeg",
       "post_date": "2026-09-23"
     },
     "09-22": {
@@ -1057,7 +1068,7 @@
       "title": "Efemérides del 19 de septiembre",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-19-de-septiembre",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!0e-w!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4a2e0936-aef2-4665-bb88-08ed720f1348_1376x768.jpeg",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!YrUF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05e6bc5e-ee4b-4b6c-b160-cd07cbdecff9_1376x774.jpeg",
       "post_date": "2026-09-19"
     },
     "09-18": {
@@ -1189,7 +1200,7 @@
       "title": "Efemérides del 7 de septiembre",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-7-de-septiembre",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Kwb6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79c2444b-623f-438e-8808-ad925f668a47_1376x768.jpeg",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Wtam!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb98ddc83-be0e-43c1-b813-0bc0b93f5aa6_1376x774.jpeg",
       "post_date": "2026-09-07"
     },
     "09-06": {
