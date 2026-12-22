@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T03:56:06Z",
+  "updated_at": "2026-12-22T03:56:20Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -27,7 +27,7 @@
     "total_efemerides": 251,
     "total_series": 22,
     "total_articulos_series": 84,
-    "total_proximamente": 28
+    "total_proximamente": 29
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -3866,6 +3866,16 @@
     }
   ],
   "proximamente": [
+    {
+      "id": "prox-escandalo-de-las-carnes-1935",
+      "titulo": "El escándalo de las carnes de 1935 terminó a los tiros",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2026-12-23",
+      "fecha_fin": "2026-12-26",
+      "entregas_previstas": 4,
+      "adelanto": "En 1932, el cierre comercial del Imperio Británico dejó a la ganadería argentina al borde de la asfixia frente a un único comprador posible. El acuerdo firmado en Londres en mayo de 1933 salvó la exportación a corto plazo, pero institucionalizó un cartel extranjero que partió en dos al campo y al Estado."
+    },
     {
       "id": "prox-primeras-burbujas-1637-1720",
       "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",

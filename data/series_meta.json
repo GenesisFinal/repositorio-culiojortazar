@@ -55,6 +55,22 @@
       }
     },
     {
+      "id": "prox-escandalo-de-las-carnes-1935",
+      "titulo": "El escándalo de las carnes de 1935 terminó a los tiros",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2026-12-23",
+      "entregas_previstas": 4,
+      "adelanto": "En 1932, el cierre comercial del Imperio Británico dejó a la ganadería argentina al borde de la asfixia frente a un único comprador posible. El acuerdo firmado en Londres en mayo de 1933 salvó la exportación a corto plazo, pero institucionalizó un cartel extranjero que partió en dos al campo y al Estado.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "escandalo-de-las-carnes-1935-"
+        ]
+      },
+      "fecha_fin": "2026-12-26"
+    },
+    {
       "id": "prox-primeras-burbujas-1637-1720",
       "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
       "tipo": "Serie",
@@ -1418,6 +1434,24 @@
         ],
         "title_prefixes": [
           "la nube está mojada"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "escandalo-de-las-carnes-1935",
+      "titulo": "El escándalo de las carnes de 1935 terminó a los tiros",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "En 1932, el cierre comercial del Imperio Británico dejó a la ganadería argentina al borde de la asfixia frente a un único comprador posible. El acuerdo firmado en Londres en mayo de 1933 salvó la exportación a corto plazo, pero institucionalizó un cartel extranjero que partió en dos al campo y al Estado.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": true,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "escandalo-de-las-carnes-1935-"
+        ],
+        "title_prefixes": [
+          "el escándalo de las carnes de 1935 terminó a los tiros"
         ],
         "slugs": []
       }
