@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:38:35Z",
+  "updated_at": "2026-12-23T23:10:41Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,11 +23,11 @@
     3
   ],
   "stats": {
-    "total_posts": 337,
-    "total_efemerides": 252,
-    "total_series": 22,
-    "total_articulos_series": 84,
-    "total_proximamente": 29
+    "total_posts": 339,
+    "total_efemerides": 253,
+    "total_series": 23,
+    "total_articulos_series": 85,
+    "total_proximamente": 28
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -37,6 +37,17 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "12-23": {
+      "key": "12-23",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 23,
+      "title": "Efemérides del 23 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-23-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!X89L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F933a27fe-8ee7-40bb-b3e7-7bf190190e66_1376x768.jpeg",
+      "post_date": "2026-12-23"
+    },
     "12-22": {
       "key": "12-22",
       "month": 12,
@@ -1618,7 +1629,7 @@
       "title": "Efemérides del 1 de Agosto",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-1-de-agosto",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Rqd3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2e3c4610-396e-4206-bdb8-fb7adb4bd4f6_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!tIoq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3c07e36f-b180-490b-8d80-a60f6be6ee57_1376x774.jpeg",
       "post_date": "2026-08-01"
     },
     "07-31": {
@@ -1728,7 +1739,7 @@
       "title": "Efemérides del 22 de julio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-22-de-julio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!C4Lj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc35e49d-4459-4c94-85d9-abdeacd7f60a_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!VrIQ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37c58d04-0042-4d36-8880-e7a6c787e8d7_1376x774.jpeg",
       "post_date": "2026-07-22"
     },
     "07-21": {
@@ -1739,7 +1750,7 @@
       "title": "Efemérides del 21 de julio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-21-de-julio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!2ihA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33a41e3d-58dc-484d-a6ff-40c91f6fea30_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!RP4D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2643f883-18be-4f6e-a7d3-3ba5d70d9753_1376x774.jpeg",
       "post_date": "2026-07-21"
     },
     "07-20": {
@@ -2812,6 +2823,29 @@
   },
   "series": [
     {
+      "id": "escandalo-de-las-carnes-1935",
+      "titulo": "El escándalo de las carnes de 1935 terminó a los tiros",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "En 1932, el cierre comercial del Imperio Británico dejó a la ganadería argentina al borde de la asfixia frente a un único comprador posible. El acuerdo firmado en Londres en mayo de 1933 salvó la exportación a corto plazo, pero institucionalizó un cartel extranjero que partió en dos al campo y al Estado.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!Oyku!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72e74370-e28f-46d8-95e3-f267029d4875_1376x774.jpeg",
+      "destacada": true,
+      "cantidad_articulos": 1,
+      "ultima_actualizacion": "2026-12-23",
+      "auto_detectada": false,
+      "articulos": [
+        {
+          "orden": 1,
+          "title": "El escándalo de las carnes de 1935 terminó a los tiros - 1 de 4",
+          "subtitle": "El callejón de Ottawa y el Pacto Roca-Runciman",
+          "url": "https://culiojortazar.substack.com/p/escandalo-de-las-carnes-1935-1",
+          "post_date": "2026-12-23",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!Oyku!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72e74370-e28f-46d8-95e3-f267029d4875_1376x774.jpeg",
+          "wordcount": 2507
+        }
+      ]
+    },
+    {
       "id": "malditas-matematicas",
       "titulo": "Malditas Matemáticas: La lista de Hilbert y los Problemas del Milenio",
       "eje_tematico": "Especiales y Ciencia",
@@ -3877,16 +3911,6 @@
     }
   ],
   "proximamente": [
-    {
-      "id": "prox-escandalo-de-las-carnes-1935",
-      "titulo": "El escándalo de las carnes de 1935 terminó a los tiros",
-      "tipo": "Serie",
-      "eje_tematico": "Historia Argentina y Crónica Forense",
-      "fecha_estreno": "2026-12-23",
-      "fecha_fin": "2026-12-26",
-      "entregas_previstas": 4,
-      "adelanto": "En 1932, el cierre comercial del Imperio Británico dejó a la ganadería argentina al borde de la asfixia frente a un único comprador posible. El acuerdo firmado en Londres en mayo de 1933 salvó la exportación a corto plazo, pero institucionalizó un cartel extranjero que partió en dos al campo y al Estado."
-    },
     {
       "id": "prox-primeras-burbujas-1637-1720",
       "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
