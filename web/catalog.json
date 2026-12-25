@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:32:25Z",
+  "updated_at": "2026-12-25T12:05:34Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -27,7 +27,7 @@
     "total_efemerides": 254,
     "total_series": 23,
     "total_articulos_series": 86,
-    "total_proximamente": 28
+    "total_proximamente": 30
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -3942,6 +3942,16 @@
       "adelanto": "De los contratos futuros sin colateral en las tabernas de Haarlem (1637) al sistema monetario de John Law y el desplome del Mar del Sur en Londres que atrapó al propio Isaac Newton."
     },
     {
+      "id": "prox-la-falsificacion-autentica",
+      "titulo": "La falsificación auténtica",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-01-01",
+      "fecha_fin": "2027-01-02",
+      "entregas_previstas": 2,
+      "adelanto": "En diciembre de 1924, un intermediario holandés entró en la imprenta oficial de Londres con un contrato en francés y sellos consulares falsos. Convenció a la firma más prestigiosa de Gran Bretaña de imprimir 580.000 billetes de 500 escudos con las planchas originales, el papel oficial y la tinta legítima del Banco de Portugal."
+    },
+    {
       "id": "prox-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
       "tipo": "Serie",
@@ -3970,6 +3980,16 @@
       "fecha_fin": "2027-01-21",
       "entregas_previstas": 7,
       "adelanto": "Del robo al banco de Bariloche y el indulto del Devotazo a la Triple A, Automotores Orletti, el robo al Museo de Bellas Artes y el Estado paralelo argentino."
+    },
+    {
+      "id": "prox-la-fabrica-que-se-comio-a-si-misma",
+      "titulo": "La fábrica que se comió a sí misma",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-01-23",
+      "fecha_fin": "2027-01-24",
+      "entregas_previstas": 2,
+      "adelanto": "Una ordenanza porteña de higiene sobre el amasado del pan puso en marcha en 1911 la mayor aventura metalmecánica de Sudamérica. Entre surtidores de YPF, heladeras en cuotas, la Siambretta y el taxi Di Tella 1500, la fábrica construyó un ecosistema industrial y cultural sin precedentes en la Argentina."
     },
     {
       "id": "prox-ltcm-1998",

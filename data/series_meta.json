@@ -87,6 +87,22 @@
       }
     },
     {
+      "id": "prox-la-falsificacion-autentica",
+      "titulo": "La falsificación auténtica",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-01-01",
+      "entregas_previstas": 2,
+      "adelanto": "En diciembre de 1924, un intermediario holandés entró en la imprenta oficial de Londres con un contrato en francés y sellos consulares falsos. Convenció a la firma más prestigiosa de Gran Bretaña de imprimir 580.000 billetes de 500 escudos con las planchas originales, el papel oficial y la tinta legítima del Banco de Portugal.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "la-falsificacion-autentica-"
+        ]
+      },
+      "fecha_fin": "2027-01-02"
+    },
+    {
       "id": "prox-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
       "tipo": "Serie",
@@ -133,6 +149,22 @@
           "anibal-gordon-la-franquicia-del-plomo"
         ]
       }
+    },
+    {
+      "id": "prox-la-fabrica-que-se-comio-a-si-misma",
+      "titulo": "La fábrica que se comió a sí misma",
+      "tipo": "Serie",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "fecha_estreno": "2027-01-23",
+      "entregas_previstas": 2,
+      "adelanto": "Una ordenanza porteña de higiene sobre el amasado del pan puso en marcha en 1911 la mayor aventura metalmecánica de Sudamérica. Entre surtidores de YPF, heladeras en cuotas, la Siambretta y el taxi Di Tella 1500, la fábrica construyó un ecosistema industrial y cultural sin precedentes en la Argentina.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "la-fabrica-que-se-comio-a-si-misma-"
+        ]
+      },
+      "fecha_fin": "2027-01-24"
     },
     {
       "id": "prox-ltcm-1998",
@@ -1452,6 +1484,42 @@
         ],
         "title_prefixes": [
           "el escándalo de las carnes de 1935 terminó a los tiros"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "la-falsificacion-autentica",
+      "titulo": "La falsificación auténtica",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "En diciembre de 1924, un intermediario holandés entró en la imprenta oficial de Londres con un contrato en francés y sellos consulares falsos. Convenció a la firma más prestigiosa de Gran Bretaña de imprimir 580.000 billetes de 500 escudos con las planchas originales, el papel oficial y la tinta legítima del Banco de Portugal.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "la-falsificacion-autentica-"
+        ],
+        "title_prefixes": [
+          "la falsificación auténtica"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "la-fabrica-que-se-comio-a-si-misma",
+      "titulo": "La fábrica que se comió a sí misma",
+      "eje_tematico": "Historia Argentina y Crónica Forense",
+      "descripcion": "Una ordenanza porteña de higiene sobre el amasado del pan puso en marcha en 1911 la mayor aventura metalmecánica de Sudamérica. Entre surtidores de YPF, heladeras en cuotas, la Siambretta y el taxi Di Tella 1500, la fábrica construyó un ecosistema industrial y cultural sin precedentes en la Argentina.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "la-fabrica-que-se-comio-a-si-misma-"
+        ],
+        "title_prefixes": [
+          "la fábrica que se comió a sí misma"
         ],
         "slugs": []
       }
