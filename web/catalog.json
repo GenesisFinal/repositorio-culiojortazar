@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:32:27Z",
+  "updated_at": "2026-12-26T12:31:41Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,10 +23,10 @@
     3
   ],
   "stats": {
-    "total_posts": 343,
-    "total_efemerides": 255,
+    "total_posts": 345,
+    "total_efemerides": 256,
     "total_series": 23,
-    "total_articulos_series": 87,
+    "total_articulos_series": 88,
     "total_proximamente": 30
   },
   "ejes_tematicos": [
@@ -37,6 +37,17 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "12-26": {
+      "key": "12-26",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 26,
+      "title": "Efemérides del 26 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-26-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!W1hg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e473780-bdae-4635-bfe0-47f008f0f1f4_1376x768.jpeg",
+      "post_date": "2026-12-26"
+    },
     "12-25": {
       "key": "12-25",
       "month": 12,
@@ -2608,7 +2619,7 @@
       "title": "Efemérides del 5 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-5-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!JlJu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31e972f0-614b-45b6-9519-a566486a463b_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!EU5z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1f41eda-a461-4557-b467-093864f86619_1376x774.jpeg",
       "post_date": "2026-05-05"
     },
     "05-04": {
@@ -2619,7 +2630,7 @@
       "title": "Efemérides del 4 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-4-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!23AU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ec86db6-3d34-40f0-9818-18b630aafd04_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!GAO8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7ffa8a1-d647-4cb9-a3aa-f83520250a7e_1376x774.jpeg",
       "post_date": "2026-05-04"
     },
     "05-03": {
@@ -2630,7 +2641,7 @@
       "title": "Efemérides del 3 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-3-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!bxwG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc72a8f7e-022b-4111-a9f5-9d135964983f_2528x1692.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!JAzG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d7e4469-2e4c-4ef7-8249-30c4bcfbba58_1376x774.jpeg",
       "post_date": "2026-05-03"
     },
     "05-02": {
@@ -2641,7 +2652,7 @@
       "title": "Efemérides del 2 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-2-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!_D1d!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93e6d73c-ed03-4023-a329-89f49c41974d_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!XmWh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65f2b97d-84de-47c3-be29-dc87ab11c826_1376x774.jpeg",
       "post_date": "2026-05-02"
     },
     "05-01": {
@@ -2652,7 +2663,7 @@
       "title": "Efemérides del 1 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-1-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!v3DO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39b2e155-e1a7-4402-b768-ee4e32895001_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!3oqX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffdec4b43-fac3-4ff5-a43e-8695f965724b_1376x774.jpeg",
       "post_date": "2026-05-01"
     },
     "04-30": {
@@ -2663,7 +2674,7 @@
       "title": "Efemérides del 30 de Abril",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-30-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Me7y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c1b4331-bd0e-4366-a63c-a865f6cd9920_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!1Yce!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feebbc897-2e38-4809-afec-a80f7ce71f02_1376x774.jpeg",
       "post_date": "2026-04-30"
     },
     "04-29": {
@@ -2852,8 +2863,8 @@
       "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
       "miniatura": "https://substackcdn.com/image/fetch/$s_!Oyku!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72e74370-e28f-46d8-95e3-f267029d4875_1376x774.jpeg",
       "destacada": true,
-      "cantidad_articulos": 3,
-      "ultima_actualizacion": "2026-12-25",
+      "cantidad_articulos": 4,
+      "ultima_actualizacion": "2026-12-26",
       "auto_detectada": false,
       "articulos": [
         {
@@ -2882,6 +2893,15 @@
           "post_date": "2026-12-25",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!x1EM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5776562-f7f5-4ab3-b0ca-edbb36fc6e56_1376x774.jpeg",
           "wordcount": 2310
+        },
+        {
+          "orden": 4,
+          "title": "El escándalo de las carnes de 1935 terminó a los tiros - 4 de 4",
+          "subtitle": "El crimen en el Senado y el eco del siglo XXI",
+          "url": "https://culiojortazar.substack.com/p/escandalo-de-las-carnes-1935-4",
+          "post_date": "2026-12-26",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!SOz9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e2a6114-0dbb-4c7f-99bd-4ff0f7496480_1376x774.jpeg",
+          "wordcount": 2296
         }
       ]
     },
