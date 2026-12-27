@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:31:41Z",
+  "updated_at": "2026-12-27T12:31:37Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -23,11 +23,11 @@
     3
   ],
   "stats": {
-    "total_posts": 345,
-    "total_efemerides": 256,
-    "total_series": 23,
-    "total_articulos_series": 88,
-    "total_proximamente": 30
+    "total_posts": 347,
+    "total_efemerides": 257,
+    "total_series": 24,
+    "total_articulos_series": 89,
+    "total_proximamente": 29
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -37,6 +37,17 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "12-27": {
+      "key": "12-27",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 27,
+      "title": "Efemérides del 27 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-27-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!xlYz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f368186-2309-485e-bbf7-10f8495b12f1_1376x768.jpeg",
+      "post_date": "2026-12-27"
+    },
     "12-26": {
       "key": "12-26",
       "month": 12,
@@ -2509,7 +2520,7 @@
       "title": "Efemérides del 15 de mayo",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-15-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!ItuO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9ebb453-0e9d-4b66-ba4b-cfa53d1bc370_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!tH6J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4771ba25-3351-4dd1-b611-ce65a5edbb38_1376x774.jpeg",
       "post_date": "2026-05-15"
     },
     "05-14": {
@@ -2520,7 +2531,7 @@
       "title": "Efemérides del 14 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-14-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Kzcm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6365c09-0d88-44c4-8d9e-59708ebcff65_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!-ANO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c706af9-02ce-4d25-8bcc-3506b06b6183_1376x774.jpeg",
       "post_date": "2026-05-14"
     },
     "05-13": {
@@ -2531,7 +2542,7 @@
       "title": "Efemérides del 13 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-13-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!tNQI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd7b7087f-3dd3-439a-8171-6931e8ef8e75_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!5Loa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feaa77f1b-487c-4cbe-beda-86205ef0c15e_1376x774.jpeg",
       "post_date": "2026-05-12"
     },
     "05-12": {
@@ -2542,7 +2553,7 @@
       "title": "Efemérides del 12 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-12-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!ktt2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F145e2687-9f37-4e66-b8c8-d53981b164a0_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!URam!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F283c744f-5e9b-4b70-975e-237160a45bd8_1376x774.jpeg",
       "post_date": "2026-05-11"
     },
     "05-11": {
@@ -2553,7 +2564,7 @@
       "title": "Efemérides del 11 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-11-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!hkFx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fac6279fd-a520-41a4-b52a-0625b09029c6_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!wD2E!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F656da284-4eea-4291-9c9f-56cd3c95eaa5_1376x774.jpeg",
       "post_date": "2026-05-11"
     },
     "05-10": {
@@ -2564,7 +2575,7 @@
       "title": "Efemérides del 10 de mayo",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-10-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!a9o6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F15669c05-f670-442b-8a4a-f36eae5f484b_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!P7S3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0114f4c1-975b-4e1f-9b73-4a8d1466bf4c_1376x774.jpeg",
       "post_date": "2026-05-10"
     },
     "05-09": {
@@ -2575,7 +2586,7 @@
       "title": "Efemérides del 9 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-9-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Prdc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcc82b87b-f414-46d1-80bd-989b99839c95_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!z_8O!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fba7dc2e5-685f-403a-9dce-a23b6e8b6026_1376x774.jpeg",
       "post_date": "2026-05-09"
     },
     "05-08": {
@@ -2586,7 +2597,7 @@
       "title": "Efemérides del 8 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-8-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!aeMc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F057abd26-46f8-4752-972a-3f8cef160447_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!17zS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36aff746-0a03-4884-a804-f274d2692594_1376x774.jpeg",
       "post_date": "2026-05-08"
     },
     "05-07": {
@@ -2597,7 +2608,7 @@
       "title": "Efemérides del 7 de Mayo",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-7-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!JEVL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F66f69787-85cf-4851-ab60-2b3abfd63f59_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!ZP4I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc8192880-016a-4a5b-a541-4f237508214d_1376x774.jpeg",
       "post_date": "2026-05-07"
     },
     "05-06": {
@@ -2608,7 +2619,7 @@
       "title": "Efemérides del 6 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-6-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!F74n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F14112759-9469-4369-aa70-2e10617e86ff_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Z6yJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd252a1d-f878-4c6d-9ef8-acfea925b9e9_1376x774.jpeg",
       "post_date": "2026-05-06"
     },
     "05-05": {
@@ -2855,6 +2866,29 @@
     }
   },
   "series": [
+    {
+      "id": "primeras-burbujas-1637-1720",
+      "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Tres entregas forenses sobre las primeras grandes manías especulativas: los contratos a término sobre tulipanes en Haarlem, el esquema monetario de John Law y el colapso del Mar del Sur en Londres.",
+      "por_que_es_interesante": "Desarma los mecanismos financieros reales —derivados sin colateral, riesgo de contraparte y apalancamiento— que explican por qué ni la inteligencia más brillante inmuniza contra el pánico.",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!XLCY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9fcd38-0aed-45d2-b5d9-a37ed3bc03c7_1376x774.png",
+      "destacada": true,
+      "cantidad_articulos": 1,
+      "ultima_actualizacion": "2026-12-27",
+      "auto_detectada": false,
+      "articulos": [
+        {
+          "orden": 1,
+          "title": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720) - 1 de 3",
+          "subtitle": "El bulbo de viento en las tabernas de Haarlem y Ámsterdam",
+          "url": "https://culiojortazar.substack.com/p/burbujas-1",
+          "post_date": "2026-12-27",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!XLCY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9fcd38-0aed-45d2-b5d9-a37ed3bc03c7_1376x774.png",
+          "wordcount": 1531
+        }
+      ]
+    },
     {
       "id": "escandalo-de-las-carnes-1935",
       "titulo": "El escándalo de las carnes de 1935 terminó a los tiros",
@@ -3971,16 +4005,6 @@
     }
   ],
   "proximamente": [
-    {
-      "id": "prox-primeras-burbujas-1637-1720",
-      "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
-      "tipo": "Serie",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "fecha_estreno": "2026-12-27",
-      "fecha_fin": "2026-12-29",
-      "entregas_previstas": 3,
-      "adelanto": "De los contratos futuros sin colateral en las tabernas de Haarlem (1637) al sistema monetario de John Law y el desplome del Mar del Sur en Londres que atrapó al propio Isaac Newton."
-    },
     {
       "id": "prox-la-falsificacion-autentica",
       "titulo": "La falsificación auténtica",
