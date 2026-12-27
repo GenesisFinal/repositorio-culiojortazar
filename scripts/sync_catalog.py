@@ -70,43 +70,60 @@ MONTH_NAMES = {
 EDITORIAL_MONTH_ORDER = [4, 5, 6, 7, 8, 9, 10, 11, 12, 1, 2, 3]
 
 
-def fetch_all_posts_archive(publication_url: str, max_pages: int = 80) -> list:
-    """Descarga todos los posts publicados vía /api/v1/archive con paginación por cursor."""
-    base = f"{publication_url.rstrip('/')}/api/v1/archive?sort=new"
+DEFAULT_EFEMERIDES_SECTION_ID = 533745
+
+
+def fetch_all_posts_archive(
+    publication_url: str,
+    max_pages: int = 80,
+    section_ids: list[int] | None = None,
+) -> list:
+    """Descarga todos los posts publicados vía /api/v1/archive (raíz + secciones) con cursor."""
+    root = publication_url.rstrip("/")
+    base_urls = [f"{root}/api/v1/archive?sort=new"]
+    for sid in section_ids or []:
+        if sid is not None:
+            base_urls.append(f"{root}/api/v1/archive?sort=new&section_id={sid}")
+
     headers = {
         "User-Agent": USER_AGENT,
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "es-AR,es;q=0.9,en;q=0.8",
-        "Referer": f"{publication_url.rstrip('/')}/archive",
+        "Referer": f"{root}/archive",
     }
     all_posts = []
-    seen_ids = set()
-    cursor = None
-    page = 0
+    posts_by_id = {}
 
-    while page < max_pages:
-        url = base + (f"&cursor={urllib.parse.quote(cursor)}" if cursor else "")
-        req = urllib.request.Request(url, headers=headers)
-        try:
-            with urllib.request.urlopen(req, timeout=25) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-        except urllib.error.HTTPError as e:
-            if e.code == 429:
-                time.sleep(2.5)
-                continue
-            raise
+    for base in base_urls:
+        cursor = None
+        page = 0
+        while page < max_pages:
+            url = base + (f"&cursor={urllib.parse.quote(cursor)}" if cursor else "")
+            req = urllib.request.Request(url, headers=headers)
+            try:
+                with urllib.request.urlopen(req, timeout=25) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+            except urllib.error.HTTPError as e:
+                if e.code == 429:
+                    time.sleep(2.5)
+                    continue
+                raise
 
-        posts = data.get("posts", [])
-        if not posts:
-            break
+            posts = data.get("posts", [])
+            if not posts:
+                break
 
-        for p in posts:
-            pid = p.get("id")
-            if pid in seen_ids:
-                continue
-            seen_ids.add(pid)
-            all_posts.append(
-                {
+            for p in posts:
+                pid = p.get("id")
+                sec_name = p.get("section_name") or ""
+                sec_id = p.get("section_id")
+                if pid in posts_by_id:
+                    if sec_name and not posts_by_id[pid].get("section_name"):
+                        posts_by_id[pid]["section_name"] = sec_name
+                    if sec_id is not None and posts_by_id[pid].get("section_id") is None:
+                        posts_by_id[pid]["section_id"] = sec_id
+                    continue
+                item = {
                     "id": pid,
                     "title": (p.get("title") or "").strip(),
                     "subtitle": (p.get("subtitle") or "").strip(),
@@ -114,84 +131,110 @@ def fetch_all_posts_archive(publication_url: str, max_pages: int = 80) -> list:
                     "slug": (p.get("slug") or "").strip(),
                     "post_date": p.get("post_date") or "",
                     "canonical_url": p.get("canonical_url")
-                    or f"{publication_url.rstrip('/')}/p/{p.get('slug', '')}",
+                    or f"{root}/p/{p.get('slug', '')}",
                     "cover_image": p.get("cover_image") or "",
                     "wordcount": p.get("wordcount") or 0,
-                    "section_name": p.get("section_name") or "",
+                    "section_id": sec_id,
+                    "section_name": sec_name,
                     "tags": [
                         t.get("name")
                         for t in (p.get("postTags") or [])
                         if isinstance(t, dict) and t.get("name")
                     ],
                 }
-            )
+                posts_by_id[pid] = item
+                all_posts.append(item)
 
-        cursor = data.get("nextCursor")
-        page += 1
-        if not cursor:
-            break
-        time.sleep(0.15)
+            cursor = data.get("nextCursor")
+            page += 1
+            if not cursor:
+                break
+            time.sleep(0.15)
 
     return all_posts
 
 
-def fetch_recent_posts_rss(publication_url: str) -> list:
-    """Fallback público: descarga los últimos ~20 posts desde /feed (RSS 2.0)."""
-    feed_url = f"{publication_url.rstrip('/')}/feed"
-    req = urllib.request.Request(
-        feed_url,
-        headers={
-            "User-Agent": "FeedFetcher-SubstackRepo/1.0 (+https://github.com/GenesisFinal/repositorio-culiojortazar)",
-            "Accept": "application/rss+xml, application/xml, text/xml, */*",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        xml_bytes = resp.read()
+def fetch_recent_posts_rss(
+    publication_url: str,
+    section_ids: list[int] | None = None,
+) -> list:
+    """Fallback público: descarga los últimos posts desde /feed y /feed?sectionId=<id>."""
+    root_url = publication_url.rstrip("/")
+    feed_urls = [f"{root_url}/feed"]
+    for sid in section_ids or []:
+        if sid is not None:
+            feed_urls.append(f"{root_url}/feed?sectionId={sid}")
 
-    root = ET.fromstring(xml_bytes)
     posts = []
-    for idx, item in enumerate(root.findall("./channel/item")):
-        title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").strip()
-        desc = (item.findtext("description") or "").strip()
-        pub_raw = (item.findtext("pubDate") or "").strip()
+    seen_slugs = set()
+    succeeded = 0
+    last_err = None
 
-        iso_date = ""
-        if pub_raw:
-            try:
-                dt = email.utils.parsedate_to_datetime(pub_raw)
-                iso_date = dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            except Exception:
-                iso_date = ""
-
-        slug = ""
-        m = re.search(r"/p/([^/?#]+)", link)
-        if m:
-            slug = m.group(1).strip()
-
-        cover = ""
-        enc = item.find("enclosure")
-        if enc is not None and enc.attrib.get("url"):
-            cover = enc.attrib["url"]
-
-        if not slug:
+    for feed_url in feed_urls:
+        try:
+            req = urllib.request.Request(
+                feed_url,
+                headers={
+                    "User-Agent": "FeedFetcher-SubstackRepo/1.0 (+https://github.com/GenesisFinal/repositorio-culiojortazar)",
+                    "Accept": "application/rss+xml, application/xml, text/xml, */*",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                xml_bytes = resp.read()
+            root = ET.fromstring(xml_bytes)
+            succeeded += 1
+        except Exception as err:
+            print(f"[warn] Falló RSS {feed_url}: {err}")
+            last_err = err
             continue
 
-        posts.append(
-            {
-                "id": 900000000 - idx,
-                "title": title,
-                "subtitle": desc,
-                "description": desc,
-                "slug": slug,
-                "post_date": iso_date,
-                "canonical_url": link,
-                "cover_image": cover,
-                "wordcount": 0,
-                "section_name": "",
-                "tags": [],
-            }
-        )
+        for item in root.findall("./channel/item"):
+            title = (item.findtext("title") or "").strip()
+            link = (item.findtext("link") or "").strip()
+            desc = (item.findtext("description") or "").strip()
+            pub_raw = (item.findtext("pubDate") or "").strip()
+
+            iso_date = ""
+            if pub_raw:
+                try:
+                    dt = email.utils.parsedate_to_datetime(pub_raw)
+                    iso_date = dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                except Exception:
+                    iso_date = ""
+
+            slug = ""
+            m = re.search(r"/p/([^/?#]+)", link)
+            if m:
+                slug = m.group(1).strip()
+
+            cover = ""
+            enc = item.find("enclosure")
+            if enc is not None and enc.attrib.get("url"):
+                cover = enc.attrib["url"]
+
+            if not slug or slug in seen_slugs:
+                continue
+            seen_slugs.add(slug)
+
+            posts.append(
+                {
+                    "id": 900000000 - len(posts),
+                    "title": title,
+                    "subtitle": desc,
+                    "description": desc,
+                    "slug": slug,
+                    "post_date": iso_date,
+                    "canonical_url": link,
+                    "cover_image": cover,
+                    "wordcount": 0,
+                    "section_id": None,
+                    "section_name": "",
+                    "tags": [],
+                }
+            )
+
+    if succeeded == 0 and last_err is not None:
+        raise last_err
     return posts
 
 
@@ -557,6 +600,8 @@ def main():
         meta = json.load(f)
 
     pub_url = meta["publication"]["url"]
+    efem_section_id = meta.get("publication", {}).get("efemerides_section_id", DEFAULT_EFEMERIDES_SECTION_ID)
+    section_ids = [efem_section_id] if efem_section_id is not None else []
     posts = None
 
     if use_cache and os.path.exists(RAW_CACHE_PATH):
@@ -566,8 +611,8 @@ def main():
     else:
         if not force_rss:
             try:
-                print(f"[sync] Consultando archivo completo de {pub_url} ...")
-                posts = fetch_all_posts_archive(pub_url)
+                print(f"[sync] Consultando archivo completo de {pub_url} (secciones={section_ids}) ...")
+                posts = fetch_all_posts_archive(pub_url, section_ids=section_ids)
                 os.makedirs(os.path.dirname(RAW_CACHE_PATH), exist_ok=True)
                 with open(RAW_CACHE_PATH, "w", encoding="utf-8") as f:
                     json.dump(posts, f, ensure_ascii=False, indent=2)
@@ -578,7 +623,7 @@ def main():
         if posts is None:
             existing = extract_posts_from_existing_catalog(CATALOG_OUT_PATH)
             try:
-                fresh = fetch_recent_posts_rss(pub_url)
+                fresh = fetch_recent_posts_rss(pub_url, section_ids=section_ids)
                 posts = merge_posts(existing, fresh)
                 print(
                     f"[rss] Fusionados {len(fresh)} posts recientes de /feed con "
@@ -592,6 +637,25 @@ def main():
                 raise
 
     catalog = build_catalog(posts, meta)
+    # Salvaguarda anti-borrado si Substack dejara de devolver efemérides
+    if os.path.exists(CATALOG_OUT_PATH):
+        try:
+            with open(CATALOG_OUT_PATH, "r", encoding="utf-8") as f:
+                prev_catalog = json.load(f)
+            prev_efem = int((prev_catalog.get("stats") or {}).get("total_efemerides") or 0)
+            new_efem = int((catalog.get("stats") or {}).get("total_efemerides") or 0)
+            if prev_efem >= 100 and new_efem < 50:
+                print(
+                    f"[error] Salvaguarda activada: total_efemerides cayó de {prev_efem} a {new_efem}. "
+                    f"No se sobreescribe {CATALOG_OUT_PATH}.",
+                    file=sys.stderr,
+                )
+                sys.exit(1)
+        except SystemExit:
+            raise
+        except Exception:
+            pass
+
     os.makedirs(os.path.dirname(CATALOG_OUT_PATH), exist_ok=True)
     with open(CATALOG_OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(catalog, f, ensure_ascii=False, indent=2)

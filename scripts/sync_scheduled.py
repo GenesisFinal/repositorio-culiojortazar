@@ -15,6 +15,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from typing import Any
@@ -27,7 +28,54 @@ META_PATH = os.path.join(REPO_DIR, "data", "series_meta.json")
 CATALOG_PATH = os.path.join(REPO_DIR, "web", "catalog.json")
 SYNC_CATALOG_SCRIPT = os.path.join(SCRIPT_DIR, "sync_catalog.py")
 
+BRAVE_EXECUTABLE = "/Applications/Brave Browser.app/Contents/MacOS/Brave Browser"
+DEFAULT_PROFILE_DIR = os.path.expanduser("~/.config/tuiteador_substack_profile")
+SUBSTACK_BASE_URL = "https://culiojortazar.substack.com"
+SUBSTACK_SCHEDULED_URL = f"{SUBSTACK_BASE_URL}/publish/posts/scheduled"
+DEFAULT_OUT_PATH = os.path.join(WORKSPACE_DIR, "scratch", "scheduled_substack.json")
+EXIT_AUTH_REQUIRED = 2
+
 TZ_ART = timezone(timedelta(hours=-3))
+STATE_DIR = os.path.expanduser("~/.config/tuiteador_sync_state")
+STATUS_PATH = os.path.join(STATE_DIR, "substack_scheduled_sync.json")
+
+
+def today_art_str() -> str:
+    return datetime.now(TZ_ART).strftime("%Y-%m-%d")
+
+
+def _load_status() -> dict[str, Any]:
+    try:
+        with open(STATUS_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
+    except Exception:
+        return {}
+
+
+def is_done_for_date(date_str: str) -> bool:
+    st = _load_status()
+    return st.get("date") == date_str and st.get("ok") is True
+
+
+def write_status(ok: bool, note: str = "") -> None:
+    today = today_art_str()
+    if not ok and is_done_for_date(today):
+        # Preservar éxito previo del mismo día para no disparar reintentos innecesarios
+        return
+    os.makedirs(STATE_DIR, exist_ok=True)
+    os.chmod(STATE_DIR, 0o700)
+    payload: dict[str, Any] = {
+        "date": today,
+        "ok": bool(ok),
+        "updated_at": datetime.now(TZ_ART).isoformat(timespec="seconds"),
+    }
+    if note:
+        payload["note"] = note
+    tmp_path = f"{STATUS_PATH}.tmp.{os.getpid()}"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    os.replace(tmp_path, STATUS_PATH)
 
 AXIS_KEYWORDS: list[tuple[str, list[str]]] = [
     (
@@ -112,7 +160,7 @@ def to_art_date(raw: str) -> str:
 
 
 def is_efemeride(post: dict[str, Any]) -> bool:
-    t = (post.get("title") or "").strip().lower()
+    t = (post.get("title") or post.get("draft_title") or "").strip().lower()
     s = (post.get("slug") or "").strip().lower()
     return "efemérides del" in t or "efemerides del" in t or s.startswith("efemerides-")
 
@@ -229,17 +277,286 @@ def run_cmd(args: list[str], cwd: str = REPO_DIR, check: bool = True) -> subproc
     return subprocess.run(args, cwd=cwd, text=True, capture_output=True, check=check)
 
 
+def _ensure_private_dir(path: str) -> None:
+    os.makedirs(path, exist_ok=True)
+    os.chmod(path, 0o700)
+
+
+def _looks_like_auth_or_captcha(url: str, title: str, body_snippet: str) -> str | None:
+    u = (url or "").lower()
+    t = (title or "").lower()
+    b = (body_snippet or "").lower()
+
+    if "/sign-in" in u or "/login" in u or "substack.com/sign-in" in u:
+        return f"redirección a inicio de sesión ({url})"
+    if not u.startswith(f"{SUBSTACK_BASE_URL}/publish"):
+        return f"URL fuera de /publish ({url})"
+
+    indicators = (
+        "just a moment",
+        "verify you are human",
+        "attention required",
+        "cf-turnstile",
+        "hcaptcha",
+        "recaptcha",
+        "captcha",
+        "sign in to substack",
+        "iniciar sesión",
+    )
+    for marker in indicators:
+        if marker in t or marker in b:
+            return f"verificación/login detectado ({marker})"
+    return None
+
+
+def _require_brave_and_playwright() -> Any:
+    if not os.path.exists(BRAVE_EXECUTABLE):
+        print(f"[error] No se encontró Brave Browser en: {BRAVE_EXECUTABLE}", file=sys.stderr)
+        sys.exit(1)
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("[error] Playwright no está instalado en este Python. Instalalo con `pip install playwright`.", file=sys.stderr)
+        sys.exit(1)
+    return sync_playwright
+
+
+def login_brave_session(profile_dir: str, timeout_sec: int = 300) -> None:
+    """Abre Brave en modo visible para iniciar sesión una vez y persistir cookies en profile_dir."""
+    sync_playwright = _require_brave_and_playwright()
+    _ensure_private_dir(profile_dir)
+
+    print(f"[login] Abriendo Brave con perfil persistente en: {profile_dir}", flush=True)
+    print("[login] Iniciá sesión en Substack en la ventana que se abrió. El script cerrará la ventana al detectar sesión activa.", flush=True)
+
+    with sync_playwright() as p:
+        ctx = p.chromium.launch_persistent_context(
+            user_data_dir=profile_dir,
+            executable_path=BRAVE_EXECUTABLE,
+            headless=False,
+            viewport={"width": 1280, "height": 860},
+        )
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto(SUBSTACK_SCHEDULED_URL, wait_until="domcontentloaded", timeout=30000)
+
+            deadline = time.time() + timeout_sec
+            while time.time() < deadline:
+                try:
+                    if page.url.startswith(f"{SUBSTACK_BASE_URL}/publish"):
+                        res = page.evaluate(
+                            """async () => {
+                                const resp = await fetch("/api/v1/post_management/scheduled?limit=1&offset=0&order_by=trigger_at&order_direction=asc", {
+                                    method: "GET",
+                                    credentials: "include",
+                                    headers: { "Accept": "application/json" }
+                                });
+                                let data = null;
+                                try { data = await resp.json(); } catch (e) {}
+                                return { status: resp.status, data };
+                            }"""
+                        )
+                        data = res.get("data")
+                        if res.get("status") == 200 and (isinstance(data, list) or (isinstance(data, dict) and "posts" in data)):
+                            print("[ok] Sesión de Substack verificada y guardada en el perfil de Brave.", flush=True)
+                            time.sleep(1.0)
+                            return
+                except Exception:
+                    pass
+                time.sleep(2.0)
+
+            print(
+                f"[auth] Tiempo de espera agotado ({timeout_sec}s) sin detectar sesión activa de Substack.",
+                file=sys.stderr,
+            )
+            sys.exit(EXIT_AUTH_REQUIRED)
+        finally:
+            ctx.close()
+
+
+def _extract_raw_trigger(post: dict[str, Any]) -> str:
+    if post.get("trigger_at"):
+        return str(post["trigger_at"])
+    triggers = post.get("postTriggers")
+    if isinstance(triggers, list) and triggers:
+        first = triggers[0]
+        if isinstance(first, dict) and first.get("trigger_at"):
+            return str(first["trigger_at"])
+    if post.get("post_date"):
+        return str(post["post_date"])
+    return ""
+
+
+def fetch_scheduled_via_brave(profile_dir: str, out_path: str) -> list[dict[str, Any]]:
+    """Lee posts programados de Substack en modo estrictamente solo lectura usando Brave headless."""
+    sync_playwright = _require_brave_and_playwright()
+    _ensure_private_dir(profile_dir)
+
+    all_posts: list[dict[str, Any]] = []
+    with sync_playwright() as p:
+        ctx = p.chromium.launch_persistent_context(
+            user_data_dir=profile_dir,
+            executable_path=BRAVE_EXECUTABLE,
+            headless=True,
+            viewport={"width": 1280, "height": 800},
+        )
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.goto(SUBSTACK_SCHEDULED_URL, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(2000)
+
+            reason = _looks_like_auth_or_captcha(
+                page.url,
+                page.title(),
+                page.content()[:8000],
+            )
+            if reason:
+                print(
+                    f"[auth] Sesión de Substack vencida o requiere verificación/CAPTCHA ({reason}). "
+                    "Renovala ejecutando: python3 repositorio_substack/scripts/sync_scheduled.py --login-brave",
+                    file=sys.stderr,
+                )
+                sys.exit(EXIT_AUTH_REQUIRED)
+
+            offset = 0
+            limit = 25
+            for _ in range(100):
+                url = (
+                    f"/api/v1/post_management/scheduled?limit={limit}"
+                    f"&offset={offset}&order_by=trigger_at&order_direction=asc"
+                )
+                res = page.evaluate(
+                    """async (apiUrl) => {
+                        const resp = await fetch(apiUrl, {
+                            method: "GET",
+                            credentials: "include",
+                            headers: { "Accept": "application/json" }
+                        });
+                        const text = await resp.text();
+                        return { status: resp.status, text };
+                    }""",
+                    url,
+                )
+                status = res.get("status", 0)
+                if status in (401, 403):
+                    print(
+                        f"[auth] Sesión de Substack vencida o requiere verificación/CAPTCHA (HTTP {status}). "
+                        "Renovala ejecutando: python3 repositorio_substack/scripts/sync_scheduled.py --login-brave",
+                        file=sys.stderr,
+                    )
+                    sys.exit(EXIT_AUTH_REQUIRED)
+                if status != 200:
+                    print(f"[error] Substack respondió HTTP {status} en {url}", file=sys.stderr)
+                    sys.exit(1)
+
+                try:
+                    payload = json.loads(res.get("text") or "")
+                except json.JSONDecodeError:
+                    print(
+                        "[auth] Sesión de Substack vencida o requiere verificación/CAPTCHA (respuesta no JSON). "
+                        "Renovala ejecutando: python3 repositorio_substack/scripts/sync_scheduled.py --login-brave",
+                        file=sys.stderr,
+                    )
+                    sys.exit(EXIT_AUTH_REQUIRED)
+
+                batch = payload.get("posts", []) if isinstance(payload, dict) else (payload if isinstance(payload, list) else [])
+                if not batch:
+                    break
+                all_posts.extend(batch)
+                if len(batch) < limit:
+                    break
+                offset += limit
+        finally:
+            ctx.close()
+
+    cleaned: list[dict[str, Any]] = []
+    seen_ids: set[Any] = set()
+    for p in all_posts:
+        if not isinstance(p, dict) or is_efemeride(p):
+            continue
+        pid = p.get("id")
+        if pid is not None and pid in seen_ids:
+            continue
+        slug = (p.get("slug") or "").strip()
+        title = (p.get("title") or p.get("draft_title") or "").strip()
+        subtitle = p.get("subtitle") if p.get("subtitle") is not None else p.get("draft_subtitle")
+        date_art = to_art_date(_extract_raw_trigger(p))
+        if pid is not None:
+            seen_ids.add(pid)
+        cleaned.append(
+            {
+                "id": pid,
+                "slug": slug,
+                "title": title,
+                "subtitle": subtitle,
+                "trigger_at": date_art,
+            }
+        )
+
+    out_dir = os.path.dirname(os.path.abspath(out_path))
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
+    with open(out_path, "w", encoding="utf-8") as f:
+        json.dump(cleaned, f, ensure_ascii=False, indent=2)
+
+    print(
+        f"[fetch_brave] Posts programados leídos: {len(all_posts)} | "
+        f"Temáticos (no efemérides) guardados en {out_path}: {len(cleaned)}",
+        flush=True,
+    )
+    return cleaned
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Sincroniza «Lo que viene» desde posts programados en Substack")
-    parser.add_argument("--input", required=True, help="Ruta al JSON con posts programados")
+    parser.add_argument("--input", default=None, help="Ruta al JSON con posts programados")
+    parser.add_argument("--fetch-brave", action="store_true", help="Lee posts programados vía Brave headless (solo lectura)")
+    parser.add_argument("--login-brave", action="store_true", help="Abre Brave visible para iniciar sesión en Substack y persistir cookies")
+    parser.add_argument("--out", default=DEFAULT_OUT_PATH, help="Ruta donde guardar el JSON al usar --fetch-brave")
+    parser.add_argument("--profile-dir", default=DEFAULT_PROFILE_DIR, help="Directorio del perfil persistente de Brave")
     parser.add_argument("--push", action="store_true", help="Hacer commit y push a origin/main si hubo cambios")
     parser.add_argument("--dry-run", action="store_true", help="Solo mostrar cambios propuestos sin escribir disco")
+    parser.add_argument(
+        "--check-status",
+        action="store_true",
+        help="Sale con código 0 si hoy (ART) ya finalizó correctamente; 1 si está pendiente o falló.",
+    )
+    parser.add_argument("--quiet", action="store_true", help="No imprime salida al usar --check-status.")
+    parser.add_argument("--date", default=None, help="Fecha YYYY-MM-DD (ART) opcional para --check-status.")
     args = parser.parse_args()
 
-    with open(args.input, "r", encoding="utf-8") as f:
-        raw_posts = json.load(f)
+    if args.check_status:
+        target_date = args.date or today_art_str()
+        done = is_done_for_date(target_date)
+        if not args.quiet:
+            print(f"[status] {target_date}: {'DONE' if done else 'PENDING'}")
+        sys.exit(0 if done else 1)
+
+    if args.login_brave:
+        login_brave_session(args.profile_dir)
+        return
+
+    if bool(args.input) == bool(args.fetch_brave):
+        parser.error("Indicá exactamente una fuente: --input <archivo.json> o --fetch-brave")
+
+    if args.fetch_brave:
+        try:
+            raw_posts = fetch_scheduled_via_brave(args.profile_dir, args.out)
+        except SystemExit as exc:
+            if not args.dry_run and exc.code not in (None, 0):
+                write_status(False, note=f"fetch_brave exit={exc.code}")
+            raise
+        except Exception as exc:
+            if not args.dry_run:
+                write_status(False, note=f"fetch_brave error={exc}")
+            raise
+    else:
+        with open(args.input, "r", encoding="utf-8") as f:
+            raw_posts = json.load(f)
     if not isinstance(raw_posts, list):
         print("[error] El JSON de entrada debe ser una lista de posts.", file=sys.stderr)
+        if not args.dry_run:
+            write_status(False, note="invalid json input")
         sys.exit(1)
 
     if args.push and not args.dry_run:
@@ -433,6 +750,8 @@ def main() -> None:
         print(f"  - {line}", flush=True)
 
     if not changes_log:
+        if not args.dry_run:
+            write_status(True, note="sin novedades")
         print("[ok] Sin novedades en la programación futura.")
         return
 
@@ -449,6 +768,7 @@ def main() -> None:
     res = subprocess.run([sys.executable, SYNC_CATALOG_SCRIPT, "--from-cache"], cwd=REPO_DIR)
     if res.returncode != 0:
         print(f"[error] sync_catalog.py falló con código {res.returncode}", file=sys.stderr)
+        write_status(False, note=f"sync_catalog exit={res.returncode}")
         sys.exit(res.returncode)
 
     if args.push:
@@ -457,14 +777,19 @@ def main() -> None:
         run_cmd(["git", "add", "data/series_meta.json", "web/catalog.json"])
         status = run_cmd(["git", "status", "--porcelain", "data/series_meta.json", "web/catalog.json"]).stdout.strip()
         if not status:
+            write_status(True, note="sin diferencias para commitear")
             print("[ok] Sin diferencias para commitear.")
             return
         run_cmd(["git", "commit", "-m", commit_msg])
         push_res = run_cmd(["git", "push", "origin", "main"], check=False)
         if push_res.returncode != 0:
             print(f"[error] Falló git push:\n{push_res.stdout}\n{push_res.stderr}", file=sys.stderr)
+            write_status(False, note=f"git push exit={push_res.returncode}")
             sys.exit(push_res.returncode)
+        write_status(True, note="cambios publicados")
         print(f"[ok] Cambios publicados en GitHub ({commit_msg}).")
+    else:
+        write_status(True, note="actualizado local sin push")
 
 
 if __name__ == "__main__":
