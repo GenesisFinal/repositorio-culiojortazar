@@ -1,12 +1,14 @@
 {
-  "updated_at": "2026-12-27T12:31:59Z",
+  "updated_at": "2026-12-28T16:10:39Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
     "handle": "@culiojortazar",
     "url": "https://culiojortazar.substack.com",
     "subscribe_url": "https://culiojortazar.substack.com/subscribe",
-    "cafecito_url": "https://cafecito.app/culiojortazar"
+    "cafecito_url": "https://cafecito.app/culiojortazar",
+    "efemerides_section_id": 533745,
+    "efemerides_section_url": "https://culiojortazar.substack.com/s/efemerides"
   },
   "editorial_month_order": [
     4,
@@ -23,10 +25,10 @@
     3
   ],
   "stats": {
-    "total_posts": 347,
-    "total_efemerides": 257,
+    "total_posts": 349,
+    "total_efemerides": 258,
     "total_series": 24,
-    "total_articulos_series": 89,
+    "total_articulos_series": 90,
     "total_proximamente": 29
   },
   "ejes_tematicos": [
@@ -37,6 +39,39 @@
     "Ingeniería Forense y Catástrofes"
   ],
   "efemerides": {
+    "10-02": {
+      "key": "10-02",
+      "month": 10,
+      "month_name": "Octubre",
+      "day": 2,
+      "title": "Efeméride del 2 de octubre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemeride-del-2-de-octubre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!IV1v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F459f0777-2444-42c7-abfa-f7ad665ad712_1376x768.jpeg",
+      "post_date": "2026-10-02"
+    },
+    "04-22": {
+      "key": "04-22",
+      "month": 4,
+      "month_name": "Abril",
+      "day": 22,
+      "title": "Efeméreides del 22 de Abril",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemereides-del-22-de-abril",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!40eW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d0b9953-4bee-45f1-84c4-02e116af97fe_2816x1536.png",
+      "post_date": "2026-04-22"
+    },
+    "12-28": {
+      "key": "12-28",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 28,
+      "title": "Efemérides del 28 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-28-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!9iHV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a3fe470-119e-4124-9640-566e7a8bee9c_1376x768.jpeg",
+      "post_date": "2026-12-28"
+    },
     "12-27": {
       "key": "12-27",
       "month": 12,
@@ -982,17 +1017,6 @@
       "url": "https://culiojortazar.substack.com/p/efemerides-del-3-de-octubre",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!JEei!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F529b37e5-fdb3-4497-9aec-dc690cde0778_1376x768.jpeg",
       "post_date": "2026-10-03"
-    },
-    "10-02": {
-      "key": "10-02",
-      "month": 10,
-      "month_name": "Octubre",
-      "day": 2,
-      "title": "Efeméride del 2 de octubre",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemeride-del-2-de-octubre",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!IV1v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F459f0777-2444-42c7-abfa-f7ad665ad712_1376x768.jpeg",
-      "post_date": "2026-10-02"
     },
     "10-01": {
       "key": "10-01",
@@ -2432,7 +2456,7 @@
       "title": "Efemérides del 23 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-23-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!1HzD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F82cf55f1-39cd-44a2-8c45-250503fc4b56_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!TZAN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6335837-5c3b-4794-a4b7-8a11883c4538_1376x774.jpeg",
       "post_date": "2026-05-22"
     },
     "05-22": {
@@ -2443,7 +2467,7 @@
       "title": "Efemérides del 22 de mayo",
       "subtitle": "El saber ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-22-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!mn15!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F112a676b-c481-4d12-8a5b-7f005bc24a6b_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!6-xP!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b0348bd-c88e-47f6-9eaa-756ed4922f61_1376x774.jpeg",
       "post_date": "2026-05-22"
     },
     "05-21": {
@@ -2454,7 +2478,7 @@
       "title": "Efemérides del 21 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-21-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!ZVdZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa92e2e41-1ed0-415b-be2c-653b8bbc6968_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!9e2M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F430cdb80-284a-443e-b979-f43a7f5cc7ab_1376x774.jpeg",
       "post_date": "2026-05-21"
     },
     "05-20": {
@@ -2465,7 +2489,7 @@
       "title": "Efemérides del 20 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-20-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!W5aO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc2dfc53f-8f92-4cdc-9bd8-477bccb8b1db_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!doBi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F770e3460-bbd0-4cff-a227-354b201f436f_1376x774.jpeg",
       "post_date": "2026-05-19"
     },
     "05-19": {
@@ -2476,7 +2500,7 @@
       "title": "Efemérides del 19 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-19-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!s_4T!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ee48e0e-7c5a-436c-8e15-6b62bb99d229_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Lb4R!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4386c632-bec5-48a8-82b2-48c1f8c6fd2f_1376x774.jpeg",
       "post_date": "2026-05-19"
     },
     "05-18": {
@@ -2487,7 +2511,7 @@
       "title": "Efemérides del 18 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-18-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!a8UW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8eab978-c7bb-4bbe-a678-63fe552a98c1_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!4ank!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F065ee974-51f8-4cff-8856-1d2f3af85b73_1376x774.jpeg",
       "post_date": "2026-05-18"
     },
     "05-17": {
@@ -2498,7 +2522,7 @@
       "title": "Efemérides el 17 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-el-17-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!oIBA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F98ecc046-eb25-4830-a1c6-663d22d6066a_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!pgmZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7d74dbdd-225c-48aa-9da2-b03b7079fe2c_1376x774.jpeg",
       "post_date": "2026-05-17"
     },
     "05-16": {
@@ -2509,7 +2533,7 @@
       "title": "Efemérides del 16 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-16-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!bB8u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5bea032c-2339-44d7-a3a3-a553593bcd7b_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!pOXx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8cc7c1e-e315-4fcd-8e03-1ec534e5c5a0_1376x774.jpeg",
       "post_date": "2026-05-16"
     },
     "05-15": {
@@ -2765,17 +2789,6 @@
       "cover_image": "https://substackcdn.com/image/fetch/$s_!6yp0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4208f14-6137-4799-a08e-5cbabd4c6ae8_1376x774.jpeg",
       "post_date": "2026-04-23"
     },
-    "04-22": {
-      "key": "04-22",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 22,
-      "title": "Efeméreides del 22 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemereides-del-22-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!40eW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d0b9953-4bee-45f1-84c4-02e116af97fe_2816x1536.png",
-      "post_date": "2026-04-22"
-    },
     "04-21": {
       "key": "04-21",
       "month": 4,
@@ -2874,8 +2887,8 @@
       "por_que_es_interesante": "Desarma los mecanismos financieros reales —derivados sin colateral, riesgo de contraparte y apalancamiento— que explican por qué ni la inteligencia más brillante inmuniza contra el pánico.",
       "miniatura": "https://substackcdn.com/image/fetch/$s_!XLCY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9fcd38-0aed-45d2-b5d9-a37ed3bc03c7_1376x774.png",
       "destacada": true,
-      "cantidad_articulos": 1,
-      "ultima_actualizacion": "2026-12-27",
+      "cantidad_articulos": 2,
+      "ultima_actualizacion": "2026-12-28",
       "auto_detectada": false,
       "articulos": [
         {
@@ -2886,6 +2899,15 @@
           "post_date": "2026-12-27",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!XLCY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9fcd38-0aed-45d2-b5d9-a37ed3bc03c7_1376x774.png",
           "wordcount": 1531
+        },
+        {
+          "orden": 2,
+          "title": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720) - 2 de 3",
+          "subtitle": "John Law, el prófugo por duelo que se quedó con el banco central de Francia",
+          "url": "https://culiojortazar.substack.com/p/burbujas-2",
+          "post_date": "2026-12-28",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!-EvC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59dfadaa-aba7-41eb-9d29-38546f0552c2_1376x774.png",
+          "wordcount": 1491
         }
       ]
     },
