@@ -89,6 +89,21 @@
       }
     },
     {
+      "id": "prox-agua-de-pozo-a-precio-de-leyenda",
+      "titulo": "Agua de pozo a precio de leyenda - La verdadera historia de Ponce de León y la Fuente de la Juventud",
+      "tipo": "Especial unitario",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2026-12-31",
+      "entregas_previstas": 1,
+      "adelanto": "Tres mil años antes de las planillas de cálculo, los mercaderes inventaron cómo repartir la ruina en alta mar. Al día siguiente nació el primer estafador de seguros.",
+      "match_publicado": {
+        "slugs": [
+          "agua-de-pozo-a-precio-de-leyenda"
+        ],
+        "slug_prefixes": []
+      }
+    },
+    {
       "id": "prox-la-falsificacion-autentica",
       "titulo": "La falsificación auténtica",
       "tipo": "Serie",
@@ -183,6 +198,22 @@
           "cuando-dos-nobel-casi-quiebran-el"
         ]
       }
+    },
+    {
+      "id": "prox-plata-de-papel-reglas-de-plomo",
+      "titulo": "Plata de papel, reglas de plomo",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-01-29",
+      "entregas_previstas": 2,
+      "adelanto": "Convencidos de que la inflación devoraría el valor del dólar, tres herederos petroleros de Texas y sus socios internacionales ejecutaron la apuesta más agresiva del siglo XX sobre un metal real. En lugar de liquidar contratos por diferencia en papel, exigieron entrega física, fletaron aviones a Suiza y llevaron la onza de seis a casi cincuenta dólares.",
+      "match_publicado": {
+        "slugs": [],
+        "slug_prefixes": [
+          "plata-de-papel-reglas-de-plomo-"
+        ]
+      },
+      "fecha_fin": "2027-01-30"
     },
     {
       "id": "prox-thorp-y-shannon",
@@ -1522,6 +1553,40 @@
         ],
         "title_prefixes": [
           "la fábrica que se comió a sí misma"
+        ],
+        "slugs": []
+      }
+    },
+    {
+      "id": "agua-de-pozo-a-precio-de-leyenda",
+      "titulo": "Agua de pozo a precio de leyenda - La verdadera historia de Ponce de León y la Fuente de la Juventud",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Tres mil años antes de las planillas de cálculo, los mercaderes inventaron cómo repartir la ruina en alta mar. Al día siguiente nació el primer estafador de seguros.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [],
+        "title_prefixes": [],
+        "slugs": [
+          "agua-de-pozo-a-precio-de-leyenda"
+        ]
+      }
+    },
+    {
+      "id": "plata-de-papel-reglas-de-plomo",
+      "titulo": "Plata de papel, reglas de plomo",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Convencidos de que la inflación devoraría el valor del dólar, tres herederos petroleros de Texas y sus socios internacionales ejecutaron la apuesta más agresiva del siglo XX sobre un metal real. En lugar de liquidar contratos por diferencia en papel, exigieron entrega física, fletaron aviones a Suiza y llevaron la onza de seis a casi cincuenta dólares.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "destacada": false,
+      "orden_articulos": "asc",
+      "match": {
+        "slug_prefixes": [
+          "plata-de-papel-reglas-de-plomo-"
+        ],
+        "title_prefixes": [
+          "plata de papel, reglas de plomo"
         ],
         "slugs": []
       }

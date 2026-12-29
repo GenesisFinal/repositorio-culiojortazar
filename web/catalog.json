@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:10:39Z",
+  "updated_at": "2026-12-29T03:01:51Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -29,7 +29,7 @@
     "total_efemerides": 258,
     "total_series": 24,
     "total_articulos_series": 90,
-    "total_proximamente": 29
+    "total_proximamente": 31
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -4028,6 +4028,16 @@
   ],
   "proximamente": [
     {
+      "id": "prox-agua-de-pozo-a-precio-de-leyenda",
+      "titulo": "Agua de pozo a precio de leyenda - La verdadera historia de Ponce de León y la Fuente de la Juventud",
+      "tipo": "Especial unitario",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2026-12-31",
+      "fecha_fin": "",
+      "entregas_previstas": 1,
+      "adelanto": "Tres mil años antes de las planillas de cálculo, los mercaderes inventaron cómo repartir la ruina en alta mar. Al día siguiente nació el primer estafador de seguros."
+    },
+    {
       "id": "prox-la-falsificacion-autentica",
       "titulo": "La falsificación auténtica",
       "tipo": "Serie",
@@ -4086,6 +4096,16 @@
       "fecha_fin": "2027-01-27",
       "entregas_previstas": 3,
       "adelanto": "De las mesas de bonos a la máquina perfecta de Greenwich, la ceguera de la campana de Gauss, el viernes negro de Moscú y el rescate que anticipó 2008."
+    },
+    {
+      "id": "prox-plata-de-papel-reglas-de-plomo",
+      "titulo": "Plata de papel, reglas de plomo",
+      "tipo": "Serie",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "fecha_estreno": "2027-01-29",
+      "fecha_fin": "2027-01-30",
+      "entregas_previstas": 2,
+      "adelanto": "Convencidos de que la inflación devoraría el valor del dólar, tres herederos petroleros de Texas y sus socios internacionales ejecutaron la apuesta más agresiva del siglo XX sobre un metal real. En lugar de liquidar contratos por diferencia en papel, exigieron entrega física, fletaron aviones a Suiza y llevaron la onza de seis a casi cincuenta dólares."
     },
     {
       "id": "prox-thorp-y-shannon",
