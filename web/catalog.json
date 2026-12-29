@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:01:51Z",
+  "updated_at": "2026-12-29T12:32:48Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -25,10 +25,10 @@
     3
   ],
   "stats": {
-    "total_posts": 349,
-    "total_efemerides": 258,
+    "total_posts": 351,
+    "total_efemerides": 259,
     "total_series": 24,
-    "total_articulos_series": 90,
+    "total_articulos_series": 91,
     "total_proximamente": 31
   },
   "ejes_tematicos": [
@@ -60,6 +60,17 @@
       "url": "https://culiojortazar.substack.com/p/efemereides-del-22-de-abril",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!40eW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d0b9953-4bee-45f1-84c4-02e116af97fe_2816x1536.png",
       "post_date": "2026-04-22"
+    },
+    "12-29": {
+      "key": "12-29",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 29,
+      "title": "Efemérides del 29 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-29-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!E_gc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffaec8905-7338-4b7b-a186-5ce53fa45e87_1376x768.jpeg",
+      "post_date": "2026-12-29"
     },
     "12-28": {
       "key": "12-28",
@@ -2335,7 +2346,7 @@
       "title": "Efemérides del 3 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-3-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!ZItF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda535715-27e5-44cc-8d9f-ed31b2cad24d_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!h8jo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3da63f69-107b-48bc-8cfa-6dc9ecc9cc1d_1376x774.jpeg",
       "post_date": "2026-06-03"
     },
     "06-02": {
@@ -2346,7 +2357,7 @@
       "title": "Efemérides del 2 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-2-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!SMoo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F72dfcc93-dc38-4310-b77a-222228b2b7ce_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!ZqDg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1019c01f-8ce0-4b35-b243-9f8042b874b8_1376x774.jpeg",
       "post_date": "2026-06-01"
     },
     "06-01": {
@@ -2357,7 +2368,7 @@
       "title": "Efemérides del 1 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-1-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!QU3N!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7694a3f1-4506-4ed5-bb72-c0a59cc5af07_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!oB00!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5298d349-51ca-4c77-9340-dc14d54d51b1_1376x774.jpeg",
       "post_date": "2026-05-31"
     },
     "05-31": {
@@ -2368,7 +2379,7 @@
       "title": "Efemérides del 31 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-31-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!L8Me!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2113b806-30e6-4f92-a460-4be5a3aebdb1_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!aQjK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F787c551c-07b6-459a-a6a0-143d5513cc0f_1376x774.jpeg",
       "post_date": "2026-05-31"
     },
     "05-30": {
@@ -2390,7 +2401,7 @@
       "title": "Efemérides del 29 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-29-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!6XVT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb07125d9-7383-4f70-b662-130e9c6fdb4e_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Ftqx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ddc7266-da0e-4781-9131-354b3f1c4b5d_1376x774.jpeg",
       "post_date": "2026-05-29"
     },
     "05-28": {
@@ -2401,7 +2412,7 @@
       "title": "Efemérides del 28 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-28-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!qum6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ee83d84-c8f0-42d3-bf2a-f4e16f3159d8_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!TqHt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe7cf9eb9-fe6d-4b02-aef7-6161250a8832_1376x774.jpeg",
       "post_date": "2026-05-28"
     },
     "05-27": {
@@ -2412,7 +2423,7 @@
       "title": "Efemérides del 27 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-27-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!SJAG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc903c1c4-e8eb-4e5b-9d96-6fb1b2beced9_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!bR3k!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F09bf43ba-7757-4ba6-b88f-e60612ca7b22_1376x774.jpeg",
       "post_date": "2026-05-27"
     },
     "05-26": {
@@ -2423,7 +2434,7 @@
       "title": "Efemérides del 26 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-26-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!2hoh!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff5d9a2aa-d6fa-44eb-912d-6bc41a0dc9c4_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!OMTl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2b91937-ef0a-44e8-88c6-8a4d5b899d7f_1376x774.jpeg",
       "post_date": "2026-05-25"
     },
     "05-25": {
@@ -2434,7 +2445,7 @@
       "title": "Efemérides del 25 de Mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-25-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!YKNx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7054b002-6241-4d8c-83a6-1f434d087870_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!n4E8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F272196f3-5951-45fa-a653-ecf062e9fa44_1376x774.jpeg",
       "post_date": "2026-05-24"
     },
     "05-24": {
@@ -2445,7 +2456,7 @@
       "title": "Efemérides del 24 de mayo",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-24-de-mayo",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!qURo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb1b73660-067e-4690-830f-b8cf5ed786c9_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Nv8Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a474994-8971-4446-a823-eeb97ac939c8_1376x774.jpeg",
       "post_date": "2026-05-23"
     },
     "05-23": {
@@ -2887,8 +2898,8 @@
       "por_que_es_interesante": "Desarma los mecanismos financieros reales —derivados sin colateral, riesgo de contraparte y apalancamiento— que explican por qué ni la inteligencia más brillante inmuniza contra el pánico.",
       "miniatura": "https://substackcdn.com/image/fetch/$s_!XLCY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda9fcd38-0aed-45d2-b5d9-a37ed3bc03c7_1376x774.png",
       "destacada": true,
-      "cantidad_articulos": 2,
-      "ultima_actualizacion": "2026-12-28",
+      "cantidad_articulos": 3,
+      "ultima_actualizacion": "2026-12-29",
       "auto_detectada": false,
       "articulos": [
         {
@@ -2908,6 +2919,15 @@
           "post_date": "2026-12-28",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!-EvC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59dfadaa-aba7-41eb-9d29-38546f0552c2_1376x774.png",
           "wordcount": 1491
+        },
+        {
+          "orden": 3,
+          "title": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720) - 3 de 3",
+          "subtitle": "El Mar del Sur y el día que Isaac Newton perdió la brújula en Londres",
+          "url": "https://culiojortazar.substack.com/p/burbujas-3",
+          "post_date": "2026-12-29",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!IiAn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4f0c409c-7d49-4fd8-b9c1-70f8cfa548d5_1376x774.png",
+          "wordcount": 1485
         }
       ]
     },
