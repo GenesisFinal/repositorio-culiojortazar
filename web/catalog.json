@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:32:48Z",
+  "updated_at": "2026-12-30T23:12:40Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -25,8 +25,8 @@
     3
   ],
   "stats": {
-    "total_posts": 351,
-    "total_efemerides": 259,
+    "total_posts": 352,
+    "total_efemerides": 260,
     "total_series": 24,
     "total_articulos_series": 91,
     "total_proximamente": 31
@@ -60,6 +60,17 @@
       "url": "https://culiojortazar.substack.com/p/efemereides-del-22-de-abril",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!40eW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d0b9953-4bee-45f1-84c4-02e116af97fe_2816x1536.png",
       "post_date": "2026-04-22"
+    },
+    "12-30": {
+      "key": "12-30",
+      "month": 12,
+      "month_name": "Diciembre",
+      "day": 30,
+      "title": "Efemérides del 30 de diciembre",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-30-de-diciembre",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!eeD4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31b7fe1c-d06c-4291-b8a8-c4d84f7a4566_1376x768.jpeg",
+      "post_date": "2026-12-30"
     },
     "12-29": {
       "key": "12-29",
@@ -2258,7 +2269,7 @@
       "title": "Efemérides del 11 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-11-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!fcxp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56f2c7c0-e818-41ba-a3af-ef66e295be82_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!mR1P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9f7ba58-be09-412a-9a34-90c6694d49ab_1376x774.jpeg",
       "post_date": "2026-06-10"
     },
     "06-10": {
@@ -2269,7 +2280,7 @@
       "title": "Efemérides del 10 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-10-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!QOO1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6b8d5f18-73f1-42d0-8e8a-1427f1936122_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!wHcj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F364a2b86-e03a-4209-b12f-b6e6c3b0e9f9_1376x774.jpeg",
       "post_date": "2026-06-09"
     },
     "06-09": {
@@ -2280,7 +2291,7 @@
       "title": "Efemérides del 9 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-9-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!aTJk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7586cd22-3043-4578-8245-943def09e599_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!HSYY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6f07612-31ab-4369-9524-6edc2b72ea14_1376x774.jpeg",
       "post_date": "2026-06-08"
     },
     "06-08": {
@@ -2291,7 +2302,7 @@
       "title": "Efemérides del 8 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-8-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Ghga!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f387190-38bc-406b-b3e1-2ec8d8408f39_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!ccje!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc11460e-d6d1-4541-926b-44764bdf099b_1376x774.jpeg",
       "post_date": "2026-06-07"
     },
     "06-07": {
@@ -2313,7 +2324,7 @@
       "title": "Efemérides del 6 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-6-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!u8kU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbc16ffcc-cff1-4e8a-8a93-294eb551894c_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!ybjc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F79edbce9-d5b7-4b41-9fd4-1006f2297d46_1376x774.jpeg",
       "post_date": "2026-06-06"
     },
     "06-05": {
@@ -2335,7 +2346,7 @@
       "title": "Efemérides del 4 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-4-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!-tXW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffece51a4-bec9-401c-a803-a1bdd7b0d71f_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!qGFe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9df45d8e-469e-4b22-b9e8-3b4120aa27e7_1376x774.jpeg",
       "post_date": "2026-06-03"
     },
     "06-03": {
