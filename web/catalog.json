@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:31:38Z",
+  "updated_at": "2027-01-01T12:45:24Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -25,11 +25,11 @@
     3
   ],
   "stats": {
-    "total_posts": 353,
-    "total_efemerides": 261,
-    "total_series": 24,
-    "total_articulos_series": 91,
-    "total_proximamente": 31
+    "total_posts": 356,
+    "total_efemerides": 262,
+    "total_series": 26,
+    "total_articulos_series": 93,
+    "total_proximamente": 29
   },
   "ejes_tematicos": [
     "Especiales y Ciencia",
@@ -60,6 +60,17 @@
       "url": "https://culiojortazar.substack.com/p/efemereides-del-22-de-abril",
       "cover_image": "https://substackcdn.com/image/fetch/$s_!40eW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d0b9953-4bee-45f1-84c4-02e116af97fe_2816x1536.png",
       "post_date": "2026-04-22"
+    },
+    "01-01": {
+      "key": "01-01",
+      "month": 1,
+      "month_name": "Enero",
+      "day": 1,
+      "title": "Efemérides del 1 de enero",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-1-de-enero",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!zoae!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F745c5268-8bde-4a6e-b27e-e15497e11408_1376x768.jpeg",
+      "post_date": "2027-01-01"
     },
     "12-31": {
       "key": "12-31",
@@ -2159,7 +2170,7 @@
       "title": "Efemérides del 22 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-22-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!eZRy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0196d72a-f454-4ea4-a70d-bb485b33dd65_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!Xcw2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc1cf2281-95eb-4cb8-8b00-9967386e1cd9_1376x774.jpeg",
       "post_date": "2026-06-22"
     },
     "06-21": {
@@ -2170,7 +2181,7 @@
       "title": "Efemérides del 21 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-21-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!yR07!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd86f1aa-677e-4d6c-ae09-f9e51bcad95b_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!fLLy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc436699e-ef04-495d-9bd8-4b7881dbf622_1376x774.jpeg",
       "post_date": "2026-06-21"
     },
     "06-20": {
@@ -2192,7 +2203,7 @@
       "title": "Efemérides del 19 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-19-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Sa3l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca855645-c355-48ba-8815-736285b60308_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!EaH6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdcfd3010-c8dc-4e1d-9fe6-0b2f311263d4_1376x774.jpeg",
       "post_date": "2026-06-19"
     },
     "06-18": {
@@ -2203,7 +2214,7 @@
       "title": "Efemérides del 18 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-18-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!3BgE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F816e72d2-4883-4908-b674-3bb812d97da4_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!sIDs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3554b22c-417e-4c6b-a099-625e6604b36c_1376x774.jpeg",
       "post_date": "2026-06-18"
     },
     "06-17": {
@@ -2214,7 +2225,7 @@
       "title": "Efemérides del 17 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-17-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!oM93!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff716cc06-4ed1-4caf-acc9-c4cc7d621bbc_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!mHcL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0eb8a800-9df3-4e86-a8f8-594633d1b330_1376x774.jpeg",
       "post_date": "2026-06-17"
     },
     "06-16": {
@@ -2225,7 +2236,7 @@
       "title": "Efemérides del 16 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-16-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!pREk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1058c54a-aa72-4475-ba80-92d56d03e673_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!fJVR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa618ede2-9c9f-424a-aea4-04f21fb6da92_1376x774.jpeg",
       "post_date": "2026-06-16"
     },
     "06-15": {
@@ -2236,7 +2247,7 @@
       "title": "Efemérides del 15 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-15-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!Jpfc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fec9842a5-e36a-4ac9-b0d6-074d7316e8fa_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!vrgN!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56abae6a-d1dd-4476-b065-4b82dcd38320_1376x774.jpeg",
       "post_date": "2026-06-15"
     },
     "06-14": {
@@ -2912,6 +2923,52 @@
     }
   },
   "series": [
+    {
+      "id": "la-falsificacion-autentica",
+      "titulo": "La falsificación auténtica",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "En diciembre de 1924, un intermediario holandés entró en la imprenta oficial de Londres con un contrato en francés y sellos consulares falsos. Convenció a la firma más prestigiosa de Gran Bretaña de imprimir 580.000 billetes de 500 escudos con las planchas originales, el papel oficial y la tinta legítima del Banco de Portugal.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!p9Ta!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F180fe899-7497-42b2-a210-ee97a53f6656_1376x774.jpeg",
+      "destacada": false,
+      "cantidad_articulos": 1,
+      "ultima_actualizacion": "2027-01-01",
+      "auto_detectada": false,
+      "articulos": [
+        {
+          "orden": 1,
+          "title": "La falsificación auténtica - El escándalo del Banco de Portugal (1925) - 1 de 2",
+          "subtitle": "Las planchas reales",
+          "url": "https://culiojortazar.substack.com/p/la-falsificacion-autentica-1",
+          "post_date": "2027-01-01",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!p9Ta!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F180fe899-7497-42b2-a210-ee97a53f6656_1376x774.jpeg",
+          "wordcount": 2253
+        }
+      ]
+    },
+    {
+      "id": "agua-de-pozo-a-precio-de-leyenda",
+      "titulo": "Agua de pozo a precio de leyenda - La verdadera historia de Ponce de León y la Fuente de la Juventud",
+      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
+      "descripcion": "Tres mil años antes de las planillas de cálculo, los mercaderes inventaron cómo repartir la ruina en alta mar. Al día siguiente nació el primer estafador de seguros.",
+      "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
+      "miniatura": "https://substackcdn.com/image/fetch/$s_!Yx-b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed03f6f3-9536-40a4-b224-e6c49ecfa09c_1376x774.jpeg",
+      "destacada": false,
+      "cantidad_articulos": 1,
+      "ultima_actualizacion": "2026-12-31",
+      "auto_detectada": false,
+      "articulos": [
+        {
+          "orden": 1,
+          "title": "Agua de pozo a precio de leyenda - La verdadera historia de Ponce de León y la Fuente de la Juventud",
+          "subtitle": "Un contrato firmado en Burgos en 1512, una chicana política escrita veintitrés años después, una consonante mal leída y un pozo de Florida que hoy sigue cobrando entrada en dólares.",
+          "url": "https://culiojortazar.substack.com/p/agua-de-pozo-a-precio-de-leyenda",
+          "post_date": "2026-12-31",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!Yx-b!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed03f6f3-9536-40a4-b224-e6c49ecfa09c_1376x774.jpeg",
+          "wordcount": 2274
+        }
+      ]
+    },
     {
       "id": "primeras-burbujas-1637-1720",
       "titulo": "Burbujas: De los tulipanes al día que Newton se fundió en la bolsa (1637-1720)",
@@ -4027,7 +4084,7 @@
       "eje_tematico": "Especiales y Ciencia",
       "descripcion": "El día que la Tierra contuvo la respiración: un análisis técnico, geopolítico y socioeconómico de la hazaña del Apolo 11 en julio de 1969.",
       "por_que_es_interesante": "Más allá de la épica espacial, desarma los presupuestos, la carrera con la Unión Soviética y los límites de ingeniería detrás del alunizaje.",
-      "miniatura": "https://substackcdn.com/image/fetch/$s_!hrtF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2d65b2b-e9f4-428c-8eaa-cdfb9e2ace52_2816x1536.png",
+      "miniatura": "https://substack-post-media.s3.amazonaws.com/public/images/e3a91165-f9e7-47db-9ea7-c7a8272e35d5_1376x774.jpeg",
       "destacada": false,
       "cantidad_articulos": 1,
       "ultima_actualizacion": "2026-07-21",
@@ -4039,7 +4096,7 @@
           "subtitle": "El día que la Tierra contuvo la respiración: Un análisis técnico, geopolítico y socioeconómico de la hazaña del Apolo 11",
           "url": "https://culiojortazar.substack.com/p/la-llegada-del-hombre-a-la-luna",
           "post_date": "2026-07-21",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!hrtF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2d65b2b-e9f4-428c-8eaa-cdfb9e2ace52_2816x1536.png",
+          "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/e3a91165-f9e7-47db-9ea7-c7a8272e35d5_1376x774.jpeg",
           "wordcount": 6142
         }
       ]
@@ -4069,26 +4126,6 @@
     }
   ],
   "proximamente": [
-    {
-      "id": "prox-agua-de-pozo-a-precio-de-leyenda",
-      "titulo": "Agua de pozo a precio de leyenda - La verdadera historia de Ponce de León y la Fuente de la Juventud",
-      "tipo": "Especial unitario",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "fecha_estreno": "2026-12-31",
-      "fecha_fin": "",
-      "entregas_previstas": 1,
-      "adelanto": "Tres mil años antes de las planillas de cálculo, los mercaderes inventaron cómo repartir la ruina en alta mar. Al día siguiente nació el primer estafador de seguros."
-    },
-    {
-      "id": "prox-la-falsificacion-autentica",
-      "titulo": "La falsificación auténtica",
-      "tipo": "Serie",
-      "eje_tematico": "Finanzas, Riesgo y Probabilidad",
-      "fecha_estreno": "2027-01-01",
-      "fecha_fin": "2027-01-02",
-      "entregas_previstas": 2,
-      "adelanto": "En diciembre de 1924, un intermediario holandés entró en la imprenta oficial de Londres con un contrato en francés y sellos consulares falsos. Convenció a la firma más prestigiosa de Gran Bretaña de imprimir 580.000 billetes de 500 escudos con las planchas originales, el papel oficial y la tinta legítima del Banco de Portugal."
-    },
     {
       "id": "prox-robo-del-siglo",
       "titulo": "El Robo del Siglo (con otro enfoque)",
