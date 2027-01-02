@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:45:56Z",
+  "updated_at": "2027-01-02T12:31:46Z",
   "publication": {
     "name": "El Substack de Culio Jortázar",
     "author": "Culio Jortázar",
@@ -25,10 +25,10 @@
     3
   ],
   "stats": {
-    "total_posts": 356,
-    "total_efemerides": 262,
+    "total_posts": 358,
+    "total_efemerides": 263,
     "total_series": 26,
-    "total_articulos_series": 93,
+    "total_articulos_series": 94,
     "total_proximamente": 29
   },
   "ejes_tematicos": [
@@ -50,16 +50,16 @@
       "cover_image": "https://substackcdn.com/image/fetch/$s_!IV1v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F459f0777-2444-42c7-abfa-f7ad665ad712_1376x768.jpeg",
       "post_date": "2026-10-02"
     },
-    "04-22": {
-      "key": "04-22",
-      "month": 4,
-      "month_name": "Abril",
-      "day": 22,
-      "title": "Efeméreides del 22 de Abril",
-      "subtitle": "El saber no ocupa lugar.",
-      "url": "https://culiojortazar.substack.com/p/efemereides-del-22-de-abril",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!40eW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d0b9953-4bee-45f1-84c4-02e116af97fe_2816x1536.png",
-      "post_date": "2026-04-22"
+    "01-02": {
+      "key": "01-02",
+      "month": 1,
+      "month_name": "Enero",
+      "day": 2,
+      "title": "Efemérides del 2 de enero",
+      "subtitle": "El saber no ocupa lugar",
+      "url": "https://culiojortazar.substack.com/p/efemerides-del-2-de-enero",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!BeBO!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff2b23eee-9a74-481d-90c2-100b1220e2bb_1376x768.jpeg",
+      "post_date": "2027-01-02"
     },
     "01-01": {
       "key": "01-01",
@@ -2060,7 +2060,7 @@
       "title": "Efemérides del 3 de julio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-3-de-julio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!vLyG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6106e8ad-0ce4-46df-9a7a-7b66aa7876ca_923x564.jpeg",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!HbKl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdddbc9fc-31e1-4707-a52e-ae0c81e12ffd_1376x774.jpeg",
       "post_date": "2026-07-03"
     },
     "07-01": {
@@ -2082,7 +2082,7 @@
       "title": "Efemérides del 30 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-30-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!oXi8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe99bf11e-2126-4ba1-8ea6-89766d8fa556_1376x768.jpeg",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!yL_U!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f7d334f-1d97-41c6-a2e9-f3d69fe508ab_1376x774.jpeg",
       "post_date": "2026-06-30"
     },
     "06-29": {
@@ -2093,7 +2093,7 @@
       "title": "Efemérides del 29 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-29-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!9926!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f326de4-b467-489d-860b-692765689471_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!ZIMj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F672df724-403b-4a34-a5c5-9061d5473e49_1376x774.jpeg",
       "post_date": "2026-06-29"
     },
     "06-28": {
@@ -2104,7 +2104,7 @@
       "title": "Efemérides del 28 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-28-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!dA9Q!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe79b1080-c404-4a04-aa5e-7b30113b0b36_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!ToO4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe3238295-051a-4207-94f3-3e5601ac0613_1376x774.jpeg",
       "post_date": "2026-06-28"
     },
     "06-27": {
@@ -2115,7 +2115,7 @@
       "title": "Efemérides del 27 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-27-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!thBZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8cc6457-a674-4f12-9a37-4135ce7e7f7f_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!0iDL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F333fd077-9da5-4592-a80a-2da0037ee84f_1376x774.jpeg",
       "post_date": "2026-06-27"
     },
     "06-26": {
@@ -2126,7 +2126,7 @@
       "title": "Efemérides del 26 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-26-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!N2Vs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2ebc148b-4cb3-48b7-9d4f-9292c74e2b5f_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!TIxE!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f880825-8040-43e6-b4b4-e8c1a6b5c956_1376x774.jpeg",
       "post_date": "2026-06-26"
     },
     "06-25": {
@@ -2137,7 +2137,7 @@
       "title": "Efemérides del 25 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-25-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!SqSS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F88c3bf2b-65c2-423e-88f8-c1039620e61b_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!QYGm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7ecf5a53-35be-4765-a5ef-46ddd32b805a_1376x774.jpeg",
       "post_date": "2026-06-25"
     },
     "06-24": {
@@ -2148,7 +2148,7 @@
       "title": "Efemérides del 24 de junio",
       "subtitle": "El saber no ocupa lugar.",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-24-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!eLbU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcfb02236-d1b8-438f-aa4d-5868bc58c6df_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!W9FJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f7a9a91-d6ff-473f-bcca-7c494005887c_1376x774.jpeg",
       "post_date": "2026-06-24"
     },
     "06-23": {
@@ -2159,7 +2159,7 @@
       "title": "Efemérides del 23 de junio",
       "subtitle": "El saber no ocupa lugar",
       "url": "https://culiojortazar.substack.com/p/efemerides-del-23-de-junio",
-      "cover_image": "https://substackcdn.com/image/fetch/$s_!aoHe!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05a44412-6bec-4513-8b10-5de558b888db_2816x1536.png",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!0s2Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1612d85-04b7-4906-8885-7b6da2541f5b_1376x774.jpeg",
       "post_date": "2026-06-23"
     },
     "06-22": {
@@ -2833,6 +2833,17 @@
       "cover_image": "https://substackcdn.com/image/fetch/$s_!6yp0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa4208f14-6137-4799-a08e-5cbabd4c6ae8_1376x774.jpeg",
       "post_date": "2026-04-23"
     },
+    "04-22": {
+      "key": "04-22",
+      "month": 4,
+      "month_name": "Abril",
+      "day": 22,
+      "title": "Efemérides del 22 de Abril",
+      "subtitle": "El saber no ocupa lugar.",
+      "url": "https://culiojortazar.substack.com/p/efemereides-del-22-de-abril",
+      "cover_image": "https://substackcdn.com/image/fetch/$s_!40eW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1d0b9953-4bee-45f1-84c4-02e116af97fe_2816x1536.png",
+      "post_date": "2026-04-22"
+    },
     "04-21": {
       "key": "04-21",
       "month": 4,
@@ -2931,8 +2942,8 @@
       "por_que_es_interesante": "Agregada automáticamente desde las publicaciones programadas en Substack.",
       "miniatura": "https://substackcdn.com/image/fetch/$s_!p9Ta!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F180fe899-7497-42b2-a210-ee97a53f6656_1376x774.jpeg",
       "destacada": false,
-      "cantidad_articulos": 1,
-      "ultima_actualizacion": "2027-01-01",
+      "cantidad_articulos": 2,
+      "ultima_actualizacion": "2027-01-02",
       "auto_detectada": false,
       "articulos": [
         {
@@ -2943,6 +2954,15 @@
           "post_date": "2027-01-01",
           "cover_image": "https://substackcdn.com/image/fetch/$s_!p9Ta!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F180fe899-7497-42b2-a210-ee97a53f6656_1376x774.jpeg",
           "wordcount": 2253
+        },
+        {
+          "orden": 2,
+          "title": "La falsificación auténtica - El escándalo del Banco de Portugal (1925) - 2 de 2",
+          "subtitle": "Dos billetes con el mismo número y la paradoja monetaria",
+          "url": "https://culiojortazar.substack.com/p/la-falsificacion-autentica-2",
+          "post_date": "2027-01-02",
+          "cover_image": "https://substackcdn.com/image/fetch/$s_!3zIc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff625f76e-3213-41e5-8f12-bcc9156fe54b_1376x774.jpeg",
+          "wordcount": 2134
         }
       ]
     },
@@ -4061,7 +4081,7 @@
       "eje_tematico": "Historia Argentina y Crónica Forense",
       "descripcion": "¿La primera gran grieta argentina luego de Unitarios y Federales? Un recorrido documentado por la vida, el poder político y la construcción simbólica de Evita.",
       "por_que_es_interesante": "Aborda una de las figuras más polarizantes del siglo XX argentino separando evidencia verificable, acción estatal y mitologías cruzadas.",
-      "miniatura": "https://substackcdn.com/image/fetch/$s_!YxrS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13107e5e-7b36-48cf-9b72-07c8c5f378b5_1024x559.png",
+      "miniatura": "https://substack-post-media.s3.amazonaws.com/public/images/2c17381d-914d-44a8-852b-1345c481d1d5_1376x774.jpeg",
       "destacada": false,
       "cantidad_articulos": 1,
       "ultima_actualizacion": "2026-07-26",
@@ -4073,7 +4093,7 @@
           "subtitle": "¿La primera gran grieta Argentina luego de Unitarios y Federales?",
           "url": "https://culiojortazar.substack.com/p/eva-peron-los-hechos-el-mito-y-la",
           "post_date": "2026-07-26",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!YxrS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F13107e5e-7b36-48cf-9b72-07c8c5f378b5_1024x559.png",
+          "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/2c17381d-914d-44a8-852b-1345c481d1d5_1376x774.jpeg",
           "wordcount": 3681
         }
       ]
@@ -4107,7 +4127,7 @@
       "eje_tematico": "Especiales y Ciencia",
       "descripcion": "El cirujano argentino que sistematizó el bypass coronario y transformó el tratamiento de la principal causa de muerte en el mundo.",
       "por_que_es_interesante": "Recorre su formación rural, su paso por la Cleveland Clinic, el impacto global de su aporte médico y el desenlace de su regreso a la Argentina.",
-      "miniatura": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
+      "miniatura": "https://substack-post-media.s3.amazonaws.com/public/images/ac881ce2-ff0f-4302-97e1-d113232a8170_1376x774.jpeg",
       "destacada": false,
       "cantidad_articulos": 1,
       "ultima_actualizacion": "2026-07-12",
@@ -4119,7 +4139,7 @@
           "subtitle": "El cirujano argentino que sistematizó el bypass coronario y transformó el tratamiento de la principal causa de muerte en el mundo.",
           "url": "https://culiojortazar.substack.com/p/rene-geronimo-favaloro-1923-2000",
           "post_date": "2026-07-12",
-          "cover_image": "https://substackcdn.com/image/fetch/$s_!BTnn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c9d4f54-fcfe-40d0-bd18-373a31d7385e_2738x1536.png",
+          "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/ac881ce2-ff0f-4302-97e1-d113232a8170_1376x774.jpeg",
           "wordcount": 3334
         }
       ]
